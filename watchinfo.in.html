@@ -21,17 +21,21 @@ has seven ways to get glucose values on your watch.</p>
 <p style="line-height: 100%; margin-bottom: 0cm"><span lang="en-US">When
 </span><span lang="en-US"><i>Notify</i></span> <span lang="en-US">is
 turned on, an Android notification is created every time a new
-glucose value arrives. On some watches notifications are only sent to
+glucose value arrives.</p>
+<p>To do the same under
+iOS, you need to turn on the Fixed arrows glucose notifications in
+left menu→Settings and see that in the iOS notification settings
+for Juggluco “Notification Centre” is checked.</p><p>On some watches notifications are only sent to
 the watch when a new notification is created, for them you have to
 turn on </span><span lang="en-US"><i><b>Separate</b></i></span><span lang="en-US">.
 For these watches you also have to switch on </span><span lang="en-US"><i>Separate</i></span>
 <span lang="en-US">to receive alarm notifications on the watch.</span></p>
-<h2 class="western">Watchdrip</h2>
+<h2 class="western">Watchdrip <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">By switching this
 on, Juggluco sends glucose values to <a href="https://bigdigital.home.blog/2022/06/16/watchdrip-a-new-application-for-xdrip-watch-integration">Watchdrip+</a>.
 Watchdrip+ sends watch faces, showing glucose values, to
 MiBand/Amazfit watches.</p>
-<h2 class="western">GadgetBridge</h2>
+<h2 class="western">GadgetBridge <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p><a href="https://gadgetbridge.org/">GadgetBridge</a> makes it
 possible to display weather information on MiBand/Amazfit watches.
 With the Gadgetbridge option turned on, will Juggluco send glucose
@@ -62,7 +66,7 @@ displays always the most recent glucose value. Kerfstok can also
 record all activities supported by Garmin and can display speed and
 distance. See Watch-&gt;Kerfstok Status-&gt; Help and
 <a href="https://www.juggluco.nl/Kerfstok">https://www.juggluco.nl/Kerfstok</a></span></p>
-<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Broadcast</a></h2>
+<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Broadcast</a> <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Apps can receive
 glucose values from one of the glucose broadcasts sent by Juggluco
 and send these glucose values to a watch. For example G-Watch
@@ -99,6 +103,8 @@ values just after it is available. Data fields and watch faces would
 be the ideal solution, but restrictions imposed by Garmin make them
 of little value. </span>
 </p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> The web server and Garmin xDrip watch apps that use it work only while Juggluco is in the foreground and the screen is on.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm"><span lang="en-US">Previously
 you could use the web server in Juggluco with a watch face</span> <span lang="en-US">for
 </span><span lang="en-US"><b>Fitbit</b></span><span lang="en-US">:

@@ -70,6 +70,8 @@ https://myname.herokuapp.com:6789</span><span lang="en-US">)</span></p>
 могуць атрымліваць глюкозу з лакальнага
 хоста на порт 17580. URL-адрас сервера
 Nightscout: http://127.0.0.1:17580</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Вэб-сервер працуе толькі тады, калі Juggluco на пярэднім плане і экран уключаны.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm">Акрамя таго,
 некаторыя паслядоўнікі Nightscout могуць
 выкарыстоўваць яго. xDrip, Diabox і праграма
@@ -402,6 +404,8 @@ IP</b>&quot;, каб праверыць IP. Калі выбрана
 калі вы хочаце, каб гэта прыкладанне
 працавала як дзеркальнае прыкладанне.
 </p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Злучэнне для атрымання даных працуе толькі тады, калі Juggluco на пярэднім плане і экран уключаны.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0.05cm">Калі вы
 хочаце, каб гэта ўстройства было
 адпраўшчыкам дадзеных, вы павінны
@@ -590,7 +594,7 @@ Android Juggluco дакранаецца (у разблакаваным
 <string name="battery" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/battery.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/battery.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/battery.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/battery.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/battery.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/battery.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/battery.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/battery.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/battery.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/battery.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/battery.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/battery.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/battery.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/battery.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/battery.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/battery.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/battery.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/battery.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/battery.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/battery.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/battery.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western"><font face="Liberation Serif, serif"><font size="6" style="font-size: 24pt"><b>Заўсёды
-працаваць</b></font></font></h1>
+працаваць</b></font></font> <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p style="line-height: 100%; margin-bottom: 0in"><span lang="be-BY">Звычайна,
 калі прылада Android не выкарыстоўваецца,
 яно пераходзіць у спячы рэжым, каб
@@ -650,7 +654,7 @@ Bluetooth. Каб пераканацца, што толькі адна
 з прылад кантактуе з датчыкам, «</span><span lang="be-BY"><i>Датчык
 праз Bluetooth</i></span><span lang="be-BY">» аўтаматычна
 адключаецца, калі значэнні патоку
-паступаюць праз IP/TCP.<br/>
+паступаюць праз IP/TCP. <br><sup><small><font face="monospace">[iOS]</font></small></sup> Злучэнне для атрымання даных працуе толькі тады, калі Juggluco на пярэднім плане і экран уключаны. Калі Juggluco падключаны непасрэдна да датчыка, злучэнне для адпраўкі даных працягвае працаваць у фонавым рэжыме: кожнае значэнне глюкозы адпраўляецца адразу пасля атрымання. <br/>
 На гэтым экране
 пасля </span><span lang="be-BY"><i>wlan</i></span> <span lang="be-BY">паказваецца
 лакальны IP-адрас </span><span lang="be-BY"><i>wlan</i></span>
@@ -751,7 +755,7 @@ Juggluco на эмулятары атрымлівае дадзеныя
 <string name="disturbhelp" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/disturbhelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/disturbhelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/disturbhelp.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/disturbhelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/disturbhelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/disturbhelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/disturbhelp.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/disturbhelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/disturbhelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/disturbhelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/disturbhelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/disturbhelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/disturbhelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/disturbhelp.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/disturbhelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/disturbhelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/disturbhelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/disturbhelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/disturbhelp.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/disturbhelp.html?lang=en">en</a>&emsp;&emsp;</p><h1>Доступ &quot;<i>Не
-турбаваць</i>&quot;</h1>
+турбаваць</i>&quot; <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p>На некаторых прыладах будзільнікі не
 працуюць у рэжыме &quot;Не турбаваць&quot;.
 З дапамогай «Трывожыць» вы можаце
@@ -776,7 +780,8 @@ Juggluco будзе адключаць &quot;Не турбаваць&quot;
 </string>
 <string name="flashpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/flashpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/flashpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/flashpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/flashpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/flashpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/flashpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/flashpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/flashpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/flashpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/flashpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/flashpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/flashpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/flashpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/flashpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/flashpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/flashpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/flashpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/flashpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/flashpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/flashpermission.html?lang=en">en</a>&emsp;&emsp;</p><p style="line-height: 100%; margin-bottom: 0cm">
+<p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/flashpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/flashpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/flashpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/flashpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/flashpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/flashpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/flashpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/flashpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/flashpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/flashpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/flashpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/flashpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/flashpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/flashpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/flashpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/flashpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/flashpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/flashpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/flashpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/flashpermission.html?lang=en">en</a>&emsp;&emsp;</p>
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="line-height: 100%; margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> 
 Часам сцвярджаюць, што выкарыстанне
 ўспышкі патрабуе дазволу камеры на
 некаторых смартфонах. З-за гэтага
@@ -789,7 +794,8 @@ Juggluco прасіў такі дазвол у папярэдніх
 Flash, вы можаце паспрабаваць уключыць
 яго.<br/>
 Вы можаце зноў адключыць яго ў
-наладах Android для Juggluco.</p>
+наладах Android для Juggluco.</p></blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm"><br/>
 
 </p>
@@ -799,12 +805,15 @@ Flash, вы можаце паспрабаваць уключыць
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/floatingconfig.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/floatingconfig.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/floatingconfig.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/floatingconfig.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/floatingconfig.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/floatingconfig.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/floatingconfig.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/floatingconfig.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/floatingconfig.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/floatingconfig.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/floatingconfig.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/floatingconfig.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/floatingconfig.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/floatingconfig.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/floatingconfig.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/floatingconfig.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/floatingconfig.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/floatingconfig.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">Плавучая
 глюкоза</h1>
-<p>Тут вы можаце ўсталяваць памер шрыфта,
+<p>Тут вы можаце ўсталяваць памер шрыфта <sup><small><font face="monospace">[Android]</font></small></sup>,
 а таксама колер пярэдняга і задняга
 плана плаваючай глюкозы. Вы таксама
 можаце зрабіць фон <b>П</b><b>разрыстым</b>,
 каб зрабіць яго нябачным.</p>
-<p><b>Дакрананне</b>: калі ўстаноўлена, вы
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Памер, празрыстасць і дотык даступныя толькі ў Android; iOS выкарыстоўвае рэжым «карцінка ў карцінцы».</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Дакрананне</b>: калі ўстаноўлена, вы
 можаце рухаць плаваючую глюкозу пальцам
 і выдаляць яе доўгім націскам. Калі
 сэнсарны не наладжаны, сэнсарны ўвод
@@ -813,11 +822,13 @@ Flash, вы можаце паспрабаваць уключыць
 праграму пад плаваючай глюкозай. Вы
 таксама можаце зрабіць плаваючую глюкозу
 недатыкальнай, <b>двойчы націснуўшы</b>
-на яе.</p>
+на яе.</p></blockquote>
+
 <p>Пасля ўводу <b>памеру шрыфта</b> трэба
 націснуць кнопку «Enter», «Гатова» або
 «✓» на праграмнай клавіятуры.</p>
-<p>Вы можаце ўключаць і выключаць плаваючую
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Вы можаце ўключаць і выключаць плаваючую
 глюкозу з дапамогай сцяжка «<i>Плаваючая
 глюкоза</i>» ў наладах. Вы таксама можаце
 адключыць «<i>Плаваючае значэнне глюкозы</i>»,
@@ -825,20 +836,25 @@ Flash, вы можаце паспрабаваць уключыць
 значэнне глюкозы. Напрыклад, калі вы
 ўсталявалі такі вялікі памер шрыфта,
 што больш не можаце ўводзіць меншы памер
-шрыфта на праграмнай клавіятуры.</p>
-<p>Для адлюстравання паверх іншых праграм
+шрыфта на праграмнай клавіятуры.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Для адлюстравання паверх іншых праграм
 Juggluco патрабуецца спецыяльны дазвол. У
 WearOS і Android Automotive вам трэба выкарыстоўваць
-adb, каб даць гэты дазвол:</p>
+adb, каб даць гэты дазвол:</p></blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm"><b>adb shell pm
 grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW</b></p>
-<p style="line-height: 100%; margin-bottom: 0cm; background: transparent">
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="line-height: 100%; margin-bottom: 0cm; background: transparent"><sup><small><font face="monospace">[Android]</font></small></sup> 
 На некаторых гадзінніках (напрыклад,
 TicWatch Pro) вы таксама можаце дазволіць
 гэта з дапамогай: Налады
 Android/WearOS-&gt;Прыкладанні і апавяшчэнні-&gt;Інфармацыя
 аб праграме-&gt;Juggluco-&gt;Дадаткова-&gt;Паказаць
-над іншымі праграмамі.</p>
+над іншымі праграмамі.</p></blockquote>
+
 ]]>
 </string>
 <string name="garminconfig" >
@@ -904,6 +920,8 @@ Libreview, але ідэнтыфікатар папярэдняга
 праз NFC. Такім чынам Juggluco адпраўляе даныя
 ў іншы ўліковы запіс Libreview, які выкарыстоўвае
 праграма Abbotts Libre 3.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Перад сканаваннем праз NFC выберыце NFC у левым меню.</blockquote>
+
 ]]>
 </string>
 <string name="getlib" >
@@ -988,7 +1006,7 @@ NFC) і атрымліваць (праз Bluetooth) значэнні
 праграма запускаецца ў першы раз, вы
 можаце (пасля ініцыялізацыі) сканаваць
 датчык Freestyle Libre 2, прыклаўшы яго да
-датчыка NFC у вашым смартфоне. Пасля
+датчыка NFC у вашым смартфоне. <sup><small><font face="monospace">[iOS]</font></small></sup> Перад сканаваннем праз NFC выберыце NFC у левым меню.  Пасля
 гэтага Juggluco будзе спрабаваць падключыць
 Bluetooth з датчыкамі Freestyle Libre 2 і кожную
 хвіліну атрымліваць значэнне глюкозы
@@ -1143,7 +1161,7 @@ Juggluco атрымаў дастаткова значэнняў
 Датчык<br><br>
 Налады<br><br>
 Аб Juggluco<br><br>
-Зачыніць</tt></p>
+Зачыніць <sup><small><font face="monospace">[Android]</font></small></sup></tt></p>
 <p style="line-height: 115%; margin-bottom: 0cm"><span lang="be-BY">У
 меню злева вы можаце знайсці </span><font color="#4f81bd"><font face="Cambria, serif"><span lang="be-BY"><b>Налады</b></span></font></font><span lang="be-BY">,
 каб усталяваць адзінку вымярэння глюкозы
@@ -1161,7 +1179,7 @@ UI </b></span></font></font><span lang="be-BY">вызначае, ці
 з датчыкам. Дакраніцеся да </span><font color="#4f81bd"><font face="Cambria, serif"><span lang="be-BY"><b>Меню</b></span></font></font><span lang="be-BY">,
 каб паказаць усе згаданыя меню адначасова
 такім чынам, каб іх можна было прачытаць
-у рэжыме зваротнай сувязі. </span><font color="#4f81bd"><font face="Cambria, serif"><span lang="be-BY"><b>Зачыніць</b></span></font></font><span lang="be-BY">
+у рэжыме зваротнай сувязі. </span><font color="#4f81bd"><font face="Cambria, serif"><span lang="be-BY"><b>Зачыніць <sup><small><font face="monospace">[Android]</font></small></sup></b></span></font></font><span lang="be-BY">
 можна выкарыстоўваць для выхаду з
 Juggluco.</span></p>
 ]]>
@@ -1479,7 +1497,8 @@ Libre 3 павінен быць актываваны з дапамогай
 </string>
 <string name="locationpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/locationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/locationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/locationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/locationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/locationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/locationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/locationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/locationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/locationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/locationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/locationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/locationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/locationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/locationpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/locationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/locationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/locationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/locationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/locationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/locationpermission.html?lang=en">en</a>&emsp;&emsp;</p><p style="line-height: 100%; margin-bottom: 0cm">
+<p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/locationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/locationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/locationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/locationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/locationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/locationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/locationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/locationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/locationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/locationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/locationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/locationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/locationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/locationpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/locationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/locationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/locationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/locationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/locationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/locationpermission.html?lang=en">en</a>&emsp;&emsp;</p>
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="line-height: 100%; margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> 
 Раней Juggluco патрабаваўся дазвол на
 вызначэнне месцазнаходжання, каб знайсці
 адрас прылады Bluetooth датчыкаў FreeStyle Libre
@@ -1490,7 +1509,8 @@ Libre 3 павінен быць актываваны з дапамогай
 Juggluco па-ранейшаму
 выкарыстоўвае стары метад на Android 6, 7 і
 7.1, і для іх па-ранейшаму патрабуецца
-дазвол на вызначэнне месцазнаходжання.</p>
+дазвол на вызначэнне месцазнаходжання.</p></blockquote>
+
 ]]>
 </string>
 <string name="mealhelp" >
@@ -1526,7 +1546,8 @@ Juggluco па-ранейшаму
 </string>
 <string name="nearbypermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/nearbypermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/nearbypermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/nearbypermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/nearbypermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/nearbypermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/nearbypermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/nearbypermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/nearbypermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/nearbypermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/nearbypermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/nearbypermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/nearbypermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/nearbypermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/nearbypermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/nearbypermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/nearbypermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/nearbypermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/nearbypermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/nearbypermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nearbypermission.html?lang=en">en</a>&emsp;&emsp;</p><p style="line-height: 100%; margin-bottom: 0cm">
+<p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/nearbypermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/nearbypermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/nearbypermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/nearbypermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/nearbypermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/nearbypermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/nearbypermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/nearbypermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/nearbypermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/nearbypermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/nearbypermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/nearbypermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/nearbypermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/nearbypermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/nearbypermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/nearbypermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/nearbypermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/nearbypermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/nearbypermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nearbypermission.html?lang=en">en</a>&emsp;&emsp;</p>
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="line-height: 100%; margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> 
 Android 12 мае некалькі новых дазволаў
 Bluetooth, якія патрабуюць ад вас выразнай
 згоды на выкарыстанне Bluetooth. Старыя
@@ -1536,7 +1557,8 @@ Bluetooth, якія патрабуюць ад вас выразнай
 дазвол на ПРЫЛАДЫ ПОБЛІЗ, Juggluco не зможа
 атрымліваць значэнні глюкозы праз
 Bluetooth ад датчыкаў Freestyle Libre 2. Але, магчыма,
-старыя дазволы ўсё яшчэ працуюць.</p>
+старыя дазволы ўсё яшчэ працуюць.</p></blockquote>
+
 ]]>
 </string>
 <string name="newlabelhelp" >
@@ -1584,7 +1606,8 @@ Bluetooth ад датчыкаў Freestyle Libre 2. Але, магчыма,
 </string>
 <string name="notificationpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/notificationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/notificationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/notificationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/notificationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/notificationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/notificationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/notificationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/notificationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/notificationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/notificationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/notificationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/notificationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/notificationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/notificationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/notificationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/notificationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/notificationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/notificationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/notificationpermission.html?lang=en">en</a>&emsp;&emsp;</p><p>Android 13 патрабуе, каб
+<p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/notificationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/notificationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/notificationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/notificationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/notificationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/notificationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/notificationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/notificationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/notificationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/notificationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/notificationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/notificationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/notificationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/notificationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/notificationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/notificationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/notificationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/notificationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/notificationpermission.html?lang=en">en</a>&emsp;&emsp;</p>
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Android 13 патрабуе, каб
 вы давалі дазвол на гэтыя апавяшчэнні,
 перш чым вы нават даведаецеся, якія
 апавяшчэнні адпраўляюцца. Juggluco мае
@@ -1593,7 +1616,8 @@ Bluetooth ад датчыкаў Freestyle Libre 2. Але, магчыма,
 у сувязі з першапланавай службай, якая
 павінна заставацца актыўнай у фонавым
 рэжыме. Для правільнай працы Juggluco вам
-лепш даць Juggluco гэты дазвол.</p>
+лепш даць Juggluco гэты дазвол.</p></blockquote>
+
 <p>Вы можаце лёгка ўключыць і выключыць
 апавяшчэнні ў наладах Android App-Info -&gt;
 Апавяшчэння для Juggluco.</p>
@@ -2017,7 +2041,7 @@ Libreview у вызначаны час.</p>
 <h2 class="western">Nfc гук</h2>
 <p>Выдаваць гук падчас сканавання ў
 дадатак да вібрацыі.</p>
-<h2 class="western">Сканаванне запускае праграму</h2>
+<h2 class="western">Сканаванне запускае праграму <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Калі пазначана, гэта праграма будзе
 запускацца пры сканаванні датчыка праз
 NFC, нават калі гэта праграма не
@@ -2032,6 +2056,8 @@ NFC, нават калі гэта праграма не
 праграмы на пярэднім плане. Адключэнне
 ў гэтым дадатку дазволіць такім чынам
 актываваць як мінімум адно прылажэнне.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Перад сканаваннем праз NFC выберыце NFC у левым меню.</blockquote>
+
 <p>Калі ў вас ёсць каранёвы доступ, вы
 таксама можаце адключыць актывацыю NFC
 праграмы Librelink ад Abbott (не працуе з Libre3):</p>
@@ -2076,7 +2102,7 @@ Librelink для сканавання, калі ён знаходзіцца
 уліковага запісу, які выкарыстоўваецца
 падчас актывацыі датчыка Freestyle Libre 3.
 Націсніце, каб змяніць налады.</p>
-<h2 class="western">Tрансляцыя ў xDrip</h2>
+<h2 class="western">Tрансляцыя ў xDrip <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Выкарыстоўвайце выпраўленую трансляцыю
 Libre (першапачаткова адпраўленую з
 выпраўленай нямецкай праграмы Librelink
@@ -2122,7 +2148,7 @@ xDrip</i>&quot; у меню злева ў раздзеле
 xDrip, таму вам трэба адключыць &quot;<i>вэб-сервер
 xDrip</i>&quot; у самім xDrip, калі вы хочаце
 выкарыстоўваць порт у Juggluco.</p>
-<h2 class="western">Трансляцыя ў AAPS</h2>
+<h2 class="western">Трансляцыя ў AAPS <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Адпраўляйце тую ж трансляцыю, што і
 ўключана ў xDrip, праз «Настройкі-&gt;Налады
 між праграмамі-&gt;Лакальная трансляцыя»
@@ -2136,7 +2162,7 @@ xDrip</i>&quot; у самім xDrip, калі вы хочаце
 android:name=&quot;tk.glucodata&quot;/&gt; <br/>
 &lt;/queries&gt; 
 </p>
-<h2 class="western">Glucodata broadcast</h2>
+<h2 class="western">Glucodata broadcast <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p><span lang="be-BY">Новая трансляцыя, якая мае
 тыя ж функцыі, што і трансляцыя xDrip.
 Просты прыклад прыкладання, якое запісвае
@@ -2152,9 +2178,11 @@ android:name=&quot;tk.glucodata&quot;/&gt; <br/>
 <p>Вэб-сервер, які можна выкарыстоўваць
 з гадзіннікамі xDrip і некаторымі праграмамі
 Nightscout. Раней называўся вэб-сервер xDrip.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Вэб-сервер працуе толькі тады, калі Juggluco на пярэднім плане і экран уключаны.</blockquote>
+
 <h2 class="western">Uploader</h2>
 <p>Загрузіць на сервер Nightscout.</p>
-<h2 class="western">Глюкоза ў радку стану <span lang="en-US">android</span></h2>
+<h2 class="western">Глюкоза ў радку стану <span lang="en-US">android</span> <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Калі
 ўстаноўлена, значэнні глюкозы, якія
 перадаюцца праз Bluetooth, ціха адлюстроўваюцца
@@ -2200,6 +2228,8 @@ Garmin, я не ведаю, ці працуе гэта з чымсьці
 праграм, у якіх вы павінны даць Juggluco
 дазвол на адлюстраванне <b>па-над іншымі
 праграмамі</b>.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Памер, празрыстасць і дотык даступныя толькі ў Android; iOS выкарыстоўвае рэжым «карцінка ў карцінцы».</blockquote>
+
 <h2 class="western" style="font-weight: normal"><font size="3" style="font-size: 12pt">Канфігурацыя</font></h2>
 <p>Укажыце памер шрыфта і колеры плаваючага
 значэння глюкозы.</p>
@@ -2460,14 +2490,14 @@ Libre 2 ад Abbott. GMI з\'яўляецца заменай гэтага
 вы таксама павінны ўключыць <i><span style="font-weight: normal">&quot;Асобны&quot;</span></i>,
 каб атрымліваць апавяшчэнні аб будзільніку
 на гадзінніку.</p>
-<h2 class="western">Watchdrip</h2>
+<h2 class="western">Watchdrip <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm"><span lang="be-BY">Уключыўшы
 гэта, Juggluco адпраўляе значэнні глюкозы
 ў <a href="https://bigdigital.home.blog/2022/06/16/watchdrip-a-new-application-for-xdrip-watch-integration">Watchdrip+</a>.
 Watchdrip+ адпраўляе цыферблаты, якія
 паказваюць значэнні глюкозы, на гадзіннікі
 MiBand/Amazfit.</span></p>
-<h2 class="western">GadgetBridge</h2>
+<h2 class="western">GadgetBridge <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm"><span lang="be-BY">GadgetBridge
 (<a href="https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki">Wiki</a>)
 дазваляе адлюстроўваць інфармацыю пра
@@ -2517,7 +2547,7 @@ Kerfstok. Такім чынам, Kerfstok заўсёды паказвае
 хуткасць і адлегласць. Глядзіце
 Глядзець-&gt;Статус Kerfstok→Дапамога і
 <a href="https://www.juggluco.nl/Kerfstok">https://www.juggluco.nl/Kerfstok</a></span></p>
-<h2 class="western">Трансляцыя</h2>
+<h2 class="western">Трансляцыя <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm"><a name="tw-target-text Копия 1"></a>
 <span lang="be-BY">Праграмы могуць атрымліваць
 значэнні глюкозы з адной з трансляцый
@@ -2589,6 +2619,8 @@ http, https заўсёды магчымы. Калі вы не
 наладзіце свой брандмаўэр на перанакіраванне
 на порт 17580, гэта будуць толькі вузлы
 вашай хатняй сеткі.</span></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Вэб-сервер і праграмы xDrip для гадзіннікаў Garmin, якія яго выкарыстоўваюць, працуюць толькі тады, калі Juggluco на пярэднім плане і экран уключаны.</blockquote>
+
 <h2 class="western">WearOS Juggluco</h2>
 <p>Ёсць версія Juggluco, партаваная на Wear OS.
 Дысплей адаптаваны да меншага экрана
@@ -2827,6 +2859,8 @@ Juggluco меню злева -&gt; Налады -&gt; Плаваючая
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/webpageshelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/webpageshelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/webpageshelp.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/webpageshelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/webpageshelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/webpageshelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/webpageshelp.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/webpageshelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/webpageshelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/webpageshelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/webpageshelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/webpageshelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/webpageshelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/webpageshelp.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/webpageshelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/webpageshelp.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/webpageshelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/webpageshelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/webpageshelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/webpageshelp.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/webpageshelp.html?lang=en">en</a>&emsp;&emsp;</p><h1>Вэб-старонкі</h1>
 <p>Тут можна загружаць файлы і каталогі на вэб-сервер Juggluco. Такім чынам можна выкарыстоўваць уласныя або староннія html і JavaScript, якія выкарыстоўваюць даныя Juggluco.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Вэб-сервер працуе толькі тады, калі Juggluco на пярэднім плане і экран уключаны.</blockquote>
+
 <p>Файлы і каталогі, загружаныя тут, даступныя ў <b>additions</b>
 на вэб-серверы Juggluco. Калі вы загрузіце файл з назвай “<i>mypage.html</i>” яго можна адкрыць па адрасе
 <a href="http://127.0.0.1:17580/additions/mypage.html">http://127.0.0.1:17580/additions/mypage.html</a>
@@ -2851,9 +2885,11 @@ Juggluco меню злева -&gt; Налады -&gt; Плаваючая
 <p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/activities.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/activities.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/activities.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/activities.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/activities.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/activities.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/activities.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/activities.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/activities.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/activities.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/activities.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/activities.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/activities.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/activities.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/activities.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/activities.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/activities.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/activities.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/activities.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/activities.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/activities.html?lang=en">en</a>&emsp;&emsp;</p>
 <h1>Актыўнасці</h1>
 <p>Дазвольце Juggluco атрымліваць запісаныя актыўнасці з <b>Health Connect</b>. Для гэтага наладзьце іншыя праграмы, напрыклад Samsung Health, Strava або Garmin Connect, каб яны перадавалі актыўнасці ў Health Connect.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco выкарыстоўвае Apple Health замест Health Connect.</blockquote>
+
 <p><b>Ствараць значэнні з актыўнасцей</b>: У наладах <i>Пазнакі</i> вызначце, пад якой пазнакай трэба ствараць значэнне для кожнай актыўнасці.</p>
 <p><b>Пазнакі</b>: Для кожнага тыпу актыўнасці, які распазнае Health Connect, можна выбраць пазнаку Juggluco і паказчык, які будзе пад ёй запісвацца. Калі нічога не выбрана, выкарыстоўваюцца пазнака <i>Актыўнасць</i> і працягласць.</p>
-<p><b>Атрымліваць з</b>: Выберыце дату і час, пачынаючы з якіх атрымліваць актыўнасці з Health Connect. На старых тэлефонах могуць быць даступныя толькі актыўнасці не старэйшыя за 30 дзён да выдачы Juggluco дазволу на Health Connect.</p>
+<p><b>Атрымліваць з</b>: Выберыце дату і час, пачынаючы з якіх атрымліваць актыўнасці з Health Connect. На старых тэлефонах могуць быць даступныя толькі актыўнасці не старэйшыя за 30 дзён да выдачы Juggluco дазволу на Health Connect. <sup><small><font face="monospace">[Android]</font></small></sup></p>
 <p><b>Захаваць</b>: Захавайце змены налад.</p>
 <p><b>Атрымаць</b>: Неадкладна атрымайце дадзеныя з Health Connect.</p>
 <p><b>Аўтаматычнае атрыманне</b>: Наладзьце рэгулярнае атрыманне дадзеных з Health Connect.</p>
@@ -2865,6 +2901,8 @@ Juggluco меню злева -&gt; Налады -&gt; Плаваючая
 <p><a href="https://www.juggluco.nl/Jugglucohelp/be/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/assignActivity.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/assignActivity.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/assignActivity.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/assignActivity.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/assignActivity.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/assignActivity.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/assignActivity.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/assignActivity.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/assignActivity.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/assignActivity.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/assignActivity.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/assignActivity.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/assignActivity.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/assignActivity.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/assignActivity.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/assignActivity.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/assignActivity.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/assignActivity.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/assignActivity.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/assignActivity.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/assignActivity.html?lang=en">en</a>&emsp;&emsp;</p>
 <h1>Стварэнне значэнняў з актыўнасцей</h1>
 <p>Вызначце, як ствараць значэнне пад пэўнай пазнакай на аснове актыўнасці з Health Connect.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco выкарыстоўвае Apple Health замест Health Connect.</blockquote>
+
 <p>Спачатку паказваецца тып актыўнасці Health Connect. Выберыце пазнаку для значэння ў Juggluco або стварыце <i>Новая пазнака</i>.</p>
 <p>Выберыце паказчык актыўнасці, які трэба запісаць пад гэтай пазнакай.</p>
 <p><b>Акругляць да:</b> Задайце крок акруглення: 1 азначае толькі цэлыя лікі, 0.1 — адзін знак пасля коскі і гэтак далей.</p>

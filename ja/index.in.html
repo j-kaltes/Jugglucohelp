@@ -39,14 +39,14 @@ footer { margin-top: 2rem; font-size: .85rem; opacity: .7; }
   <ul class="toc">
     <li>
       <a href="introhelp.html">概要</a>
-      <span class="desc">Juggluco は糖尿病の方の血糖管理のためのアプリです。FreeStyle Libre (0 と 2) センサーを NFC でスキャンでき、FreeStyle Libre 2/2+/3/3+、Sibionics GS1Sb、Dexcom G7/ONE+、Accu-Chek SmartGuide、CareSens Air、Linx/Lumiflex/Aidex X センサーから Bluetooth で血糖値を受信できます。</span>
+      <span class="desc">Juggluco は糖尿病の方の血糖管理のためのアプリです。FreeStyle Libre (0 と 2) センサーを NFC でスキャンでき、FreeStyle Libre 2/2+/3/3+、Sibionics GS1Sb <sup><small><font face="monospace">[Android]</font></small></sup>、Dexcom G7/ONE+、Accu-Chek SmartGuide、CareSens Air <sup><small><font face="monospace">[Android]</font></small></sup>、Linx/Lumiflex/Aidex X センサーから Bluetooth で血糖値を受信できます。</span>
     </li>
     <li>
       <a href="about.html">このアプリについて</a>
       <span class="desc">Juggluco は Jaap Korthals Altes によって作成されました。標準の Android ライブラリのほか、Abbott FreeStyle Libre センサー固有の NFC・Bluetooth コマンドおよび解読アルゴリズムが使用されています。</span>
     </li>
     <li>
-      <a href="battery.html">動作を継続させる</a>
+      <a href="battery.html">動作を継続させる</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">通常 Android 端末は使用されていないとき、消費電力を抑えるためドーズモードに入ります。バッテリー最適化を無効にして Juggluco がバックグラウンドで動作し続けるようにする方法を説明します。</span>
     </li>
     <li>
@@ -134,7 +134,7 @@ footer { margin-top: 2rem; font-size: .85rem; opacity: .7; }
       <span class="desc">アラームや通知に使用する着信音と再生秒数を選択します。低血糖や高血糖が継続している場合に、すぐに再アラームしないための「無効化分数」も指定できます。</span>
     </li>
     <li>
-      <a href="disturbhelp.html">「サイレント」へのアクセス</a>
+      <a href="disturbhelp.html">「サイレント」へのアクセス</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">一部の端末では「サイレント」モード中にアラームが動作しません。「サイレント解除」で、アラーム再生前に「サイレント」をオフにするかどうかを指定できます。</span>
     </li>
     <li>
@@ -246,15 +246,15 @@ footer { margin-top: 2rem; font-size: .85rem; opacity: .7; }
       <span class="desc">ウォッチで記録を入力: スマートフォンではなくウォッチでインスリン、炭水化物、運動の記録を入力します。スマートフォンで Novopen をスキャンしたい場合は設定すべきではありません。</span>
     </li>
     <li>
-      <a href="notificationpermission.html">通知権限</a>
+      <a href="notificationpermission.html">通知権限</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">FreeStyle Libre 0 センサーを使用していない限り、Juggluco は Bluetooth または ネットワーク接続経由で 1 分ごとに血糖値を受信するためにバックグラウンドで動作し続ける必要があります。</span>
     </li>
     <li>
-      <a href="locationpermission.html">位置情報権限</a>
+      <a href="locationpermission.html">位置情報権限</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">Android 6 から 11 までの端末では、Bluetooth デバイスを検索するために位置情報権限が必要です。Sibionics や Dexcom センサーで Bluetooth スキャンが必要となります。</span>
     </li>
     <li>
-      <a href="nearbypermission.html">「付近のデバイス」権限</a>
+      <a href="nearbypermission.html">「付近のデバイス」権限</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">Juggluco は FreeStyle Libre 2/3 センサーから Bluetooth 経由で血糖値を受信するために「付近のデバイス」権限を必要とします。別のスマートフォンやウォッチから受信する場合は不要です。</span>
     </li>
     <li>
@@ -262,11 +262,11 @@ footer { margin-top: 2rem; font-size: .85rem; opacity: .7; }
       <span class="desc">Sibionics センサーを使用するには、スマートフォンのカメラでパッケージ上のデータマトリクスをスキャンする必要があります。</span>
     </li>
     <li>
-      <a href="flashpermission.html">フラッシュ</a>
+      <a href="flashpermission.html">フラッシュ</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">一部のスマートフォンではフラッシュライトの使用にカメラ権限が必要だと言われることがあります。テストした端末では不要だったため、現在の Juggluco は要求しません。動作しない場合はオンにしてみてください。</span>
     </li>
     <li>
-      <a href="healthpermission.html">血糖値書き込み権限</a>
+      <a href="healthpermission.html">血糖値書き込み権限</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">Health Connect に血糖値を書き込むには、Juggluco に血糖値書き込み権限を付与する必要があります。Health Connect で血糖値を受信する以外の用途には不要です。</span>
     </li>
   </ul>

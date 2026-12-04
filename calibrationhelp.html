@@ -83,17 +83,19 @@ these measurements.</p>
 <p>History values are only available for the past, so at the moment a
 finger-stick measurement is made there is no corresponding history
 value. The calibration of values is programmed to be executed 21
-minutes later for Libre, and 31 minutes later for CareSens Air
+minutes later for Libre, and 31 minutes later for CareSens Air <sup><small><font face="monospace">[Android]</font></small></sup>
 sensors, but it often happens later than that. Also, the stream
 calibration is repeated at a later time so that the next CGM can be
 used.</p>
 <p><i><b>Active</b></i>:</p>
 <p>When active is set, the calibrated glucose values are used for
-alarms, broadcasts, Health connect, the Nightscout/xDrip webserver in
+alarms, broadcasts <sup><small><font face="monospace">[Android]</font></small></sup>, Health connect <sup><small><font face="monospace">[Android]</font></small></sup>, the Nightscout/xDrip webserver in
 Juggluco, glucose values send to watches and floating glucose. On the
 right side of Juggluco the calibrated value is displayed in large
 font with the uncalibrated value after it in small font. It is never
 used for sending to Libreview.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco uses Apple Health instead of Health Connect.</blockquote>
+
 <p>Switch the calibrated curve on and off using ✓/- before &quot;Stream&quot;
 and &quot;History&quot; in the right-middle menu. Switch the raw
 curve on and off using the checkbox after &quot;Stream&quot; and

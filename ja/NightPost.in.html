@@ -7,7 +7,7 @@
 	<meta name="created" content="2023-03-10T12:04:13.361070488"/>
 	<meta name="changed" content="2024-02-25T16:39:46.214217271"/>
 </head>
- <img src="uploader.png" alt="Uploader" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="uploader.jpg" alt="Uploader" style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="ja" dir="ltr"><h1>Nightscout サーバーへアップロード</h1>
 <p>ほとんどの場合、<a href="https://www.juggluco.nl/Jugglucohelp/Nightscouthelp.html">Juggluco の Web サーバー</a>または <a href="https://www.juggluco.nl/Juggluco/cmdline">juggluco-server</a> も使用できます。Nightscout の Web ページを表示するだけのいくつかのアプリのみが <a href="https://github.com/nightscout/cgm-remote-monitor">cgm-remote-monitor</a> を必要とします。Juggluco 7.4.1 の Web サーバーで AAPS や AAPSClient さえ使用できます。</p>
 <p>すべてのストリーム値は、到着した時点で Nightscout サーバーにアップロードされます。複数のセンサーを使用している場合、すべてのセンサーのすべての値がアップロードされます。一部の Garmin ウォッチアプリ/フェイス/ウィジェットは、値が 5 分間隔であると想定しています。1 分間隔の血糖値を受信すると、曲線の最後の 5 分の 1 のみが表示されます。そのため、Juggluco に組み込まれた Web サーバーは、「interval=secs」がより低い値に設定されている場合を除き、値を 5 分間隔にスペースします。</p>

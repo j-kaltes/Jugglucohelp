@@ -13,29 +13,31 @@
 		h2.ctl { font-family: "Droid Sans Devanagari" }
 	</style>
 </head>
-<img src="watches.png" style="object-fit:contain; width:15cm;                   height:auto;"><body>
+<img src="watches.jpg" style="object-fit:contain; width:15cm;                   height:auto;"><body>
 <h1>Дивитися</h1>
 <p style="line-height: 100%; margin-bottom: 0cm">Наразі Juggluco має сім способів показувати значення глюкози на годиннику.</p>
 <h2 class="western">Повідомити</h2>
 <p style="line-height: 100%; margin-bottom: 0cm"><span lang="en-US">Коли
 </span><span lang="en-US"><i>Повідомити</i></span> <span lang="en-US">увімкнено, Android створює нове сповіщення щоразу після надходження значення глюкози. Деякі годинники отримують сповіщення лише тоді, коли воно створюється заново; для них потрібно ввімкнути </span><span lang="en-US"><i><b>Окремий</b></i></span><span lang="en-US">. Для таких годинників також потрібно ввімкнути </span><span lang="en-US"><i>Окремий</i></span>
 <span lang="en-US">, щоб отримувати на годиннику сповіщення про сигнали.</span></p>
-<h2 class="western">Watchdrip</h2>
+<h2 class="western">Watchdrip <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Коли параметр увімкнено, Juggluco надсилає значення глюкози до <a href="https://bigdigital.home.blog/2022/06/16/watchdrip-a-new-application-for-xdrip-watch-integration">Watchdrip+</a>. Watchdrip+ передає на годинники MiBand/Amazfit циферблати зі значеннями глюкози.</p>
-<h2 class="western">GadgetBridge</h2>
+<h2 class="western">GadgetBridge <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p><a href="https://gadgetbridge.org/">Gadgetbridge</a> дає змогу показувати на годинниках MiBand/Amazfit інформацію про погоду. Коли параметр Gadgetbridge увімкнено, Juggluco надсилає значення глюкози як нібито погодні дані. Це значно швидше за Watchdrip, але показує менше інформації. Juggluco розміщує значення глюкози та стрілку напряму в полі погоди, яке на годиннику відображається в розділі «Погода». Я не знайшов циферблата, який показував би саме це поле. Лише для <b>mmol/L</b>: ціла частина значення записується як максимальна температура, а дробова — як мінімальна. Значення <b>mg/dL</b> завеликі для температур, тому остання цифра стає мінімальною температурою, а решта — максимальною. Наприклад, 106 mg/dL перетворюється на максимальну температуру 10 і мінімальну 6.</p>
 <p>Напрям зміни визначає погодну піктограму: сніг означає падіння глюкози, дощ — зростання. Напрям також записується як поточна температура: більше нуля означає зростання, менше нуля — падіння.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/kerfstok.html">Kerfstok</a></h2>
 <p style="line-height: 100%; margin-bottom: 0cm"><span lang="en-US">Kerfstok </span><span lang="en-US">— </span><span lang="en-US">програма для годинника, </span><span lang="en-US">у</span><span lang="en-US">
 якій можна вводити числа, наприклад дози інсуліну,</span> <span lang="en-US">а також показує поточне значення глюкози. Щойно надходить нове значення, Juggluco відправляє його до Kerfstok, тому там завжди показано найсвіжіші дані. Kerfstok може записувати всі види активності, які підтримує Garmin, і показувати швидкість та відстань. Див. Годинник→Стан Kerfstok→Довідка та
 <a href="https://www.juggluco.nl/Kerfstok">https://www.juggluco.nl/Kerfstok</a></span></p>
-<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Трансляція</a></h2>
+<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Трансляція</a> <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Програми можуть приймати одну з трансляцій глюкози Juggluco й передавати значення на годинник. Наприклад, G-Watch (<a href="https://play.google.com/store/apps/details?id=sk.trupici.g_watch">Tizen OS</a>
 або <a href="https://play.google.com/store/apps/details?id=sk.trupici.gwatch.wear">Wear OS</a>) може отримувати дані з трансляції Glucodata; див. ліве меню→Налаштування→<a href="https://www.juggluco.nl/Jugglucohelp/exchangehelp.html">Обмін даними</a>.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/Nightscouthelp.html">Додатки для годинника xDrip</a></h2>
 <p style="line-height: 100%; margin-bottom: 0cm"><span lang="en-US">Juggluco містить вебсервер xDrip/Nightscout.</span> <span lang="en-US">Це дає змогу безпосередньо використовувати з Juggluco програми xDrip для годинників. xDrip показує нове значення лише кожні 5 хвилин, а Juggluco — щохвилини. Juggluco надсилає таким програмам найновіше значення, але лише коли програма на годиннику його запитує, тому вік даних залежить від частоти запитів. Наприклад, циферблати й поля даних Garmin запитують значення раз на 5 хвилин. Через xDrip дані часто були давніші на 10 хвилин; із прямим підключенням до Juggluco — не більше ніж приблизно на 6 хвилин. Для </span><span lang="en-US"><b>Garmin</b></span><span lang="en-US">, якщо Kerfstok недоступний, є такі способи регулярно отримувати свіже значення. Віджет xDrip (<a href="https://apps.garmin.com/en-US/apps/73115e04-dc9f-4765-ad88-e7ae283ce995">https://apps.garmin.com/en-US/apps/73115e04-dc9f-4765-ad88-e7ae283ce995</a>) можна використовувати під час запису активності. Якщо одна рука вільна, перейдіть до цього віджета, поки стандартна спортивна програма Garmin записує активність. Є також спортивна програма xDrip, яка регулярно оновлює глюкозу:
 <a href="https://apps.garmin.com/en-US/apps/aaf6533b-bca1-4365-9131-9f882f6f148c">https://apps.garmin.com/en-US/apps/aaf6533b-bca1-4365-9131-9f882f6f148c</a>. Можна спробувати запускати її в момент, коли вона запитає значення одразу після його надходження. Поля даних і циферблати були б ідеальним рішенням, але обмеження Garmin значно зменшують їхню користь. </span>
 </p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Вебсервер і програми xDrip для годинників Garmin, які його використовують, працюють лише тоді, коли Juggluco на передньому плані й екран увімкнено.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm"><span lang="en-US">Раніше вебсервер Juggluco можна було використовувати з циферблатом</span> <span lang="en-US">для
 </span><span lang="en-US"><b>Fitbit</b></span><span lang="en-US">:
 <a href="https://glancewatchface.com/">https://glancewatchface.com</a>

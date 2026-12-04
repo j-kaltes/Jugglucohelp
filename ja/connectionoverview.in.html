@@ -13,13 +13,15 @@
 		a.ctl:link { so-language: zxx }
 	</style>
 </head>
- <img src="mirroroverview.png"  style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="mirroroverview.jpg"  style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="ja" dir="ltr"><h1>ミラー</h1>
 <p style="line-height: 100%; margin-bottom: 0in"><span lang="ja">別の端末にデータを送信したり、別の端末からデータを受信したりします。Juggluco を実行している Android 端末に接続して、ここと同じ方法でデータを表示できます。スキャンデータを受信した後、ミラー端末は Bluetooth 経由でセンサーと通信することもできます。1 つの端末のみがセンサーと通信するようにするため、ストリーム値が IP/TCP 経由で到着すると「</span><span lang="ja"><i>左メニュー → センサー → Bluetooth を使用</i></span><span lang="ja">」が自動的にオフになります。</span></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> 受信側のミラー接続は、Juggluco が前面にあり画面が点灯している場合にのみ動作します。 Juggluco がセンサーに直接接続している場合、送信用ミラー接続はバックグラウンドでも動作します。血糖値を受信するとすぐに送信するためです。</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in">この画面で、<i>wlan</i> の後にこの端末のローカル wlan IP が表示されます。これを、ホームネットワーク上で接続する別の端末で指定する必要があります(リモート接続の場合はモデム)。</p>
 <p style="line-height: 100%; margin-bottom: 0in"><i>Port</i> の後で、このアプリが接続を待ち受ける TCP ポートを変更できます。</p>
 <p style="line-height: 100%; margin-bottom: 0in"><i><b><a href="https://www.juggluco.nl/Jugglucohelp/addconnection.html">接続を追加</a></b></i> をクリックすると、どのホストとどのように接続するかを指定できます。</p>
-<p style="line-height: 100%; margin-bottom: 0in">Android では信頼できるネットワーク接続はあらゆる種類のバッテリー最適化やバックグラウンド制限により中断されます。<b><a href="https://www.juggluco.nl/Jugglucohelp/battery.html">ドーズモード</a></b>を押すと、それを変更するのに役立ちます。</p>
+<p style="line-height: 100%; margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> Android では信頼できるネットワーク接続はあらゆる種類のバッテリー最適化やバックグラウンド制限により中断されます。<b><a href="https://www.juggluco.nl/Jugglucohelp/battery.html">ドーズモード</a></b>を押すと、それを変更するのに役立ちます。</p>
 <p style="line-height: 100%; margin-bottom: 0in">Juggluco がミラーアプリとして機能している場合(Juggluco を実行している別の端末から血糖値を受信)、<b>アラーム</b>を押して、低血糖アラームと高血糖アラームおよび関連する通知を指定できるダイアログを開けます。</p>
 <p style="line-height: 100%; margin-bottom: 0in"><b>ミラーが記録を送信: </b>このアプリが別の端末で動作しているこのアプリから薬、食事、運動データの記録を受信する場合、ここで同じ情報を追加または変更すべきではありません。これをチェックすると追加・変更が不可能になります。
 </p>

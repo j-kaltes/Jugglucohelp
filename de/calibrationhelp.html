@@ -7,7 +7,7 @@
 	<meta name="created" content="2025-07-25T10:30:51.021840728"/>
 	<meta name="changed" content="2026-01-05T15:48:51.722699673"/>
 </head>
- <img src="CalibrationSettings.png" alt="Kalibrierung Einstellungen" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="CalibrationSettings.jpg" alt="Kalibrierung Einstellungen" style="object-fit:contain; width:15cm;                   height:auto;">
 
 <!--***********************************************************************************-->
 <!--***********************************************************************************-->
@@ -75,16 +75,18 @@ stärker zur besten Übereinstimmung zwischen Blutzucker und
 CGM-Glukose, die aus diesen Messungen abgeleitet wird.</p>
 <p>History Werte können nicht sofort kalibriert werden. Die
 Kalibrierung ist für Libre-Sensoren 21 Minuten und für CareSense
-Air-Sensoren 31 Minuten später programmiert, erfolgt aber häufig
+Air <sup><small><font face="monospace">[Android]</font></small></sup>-Sensoren 31 Minuten später programmiert, erfolgt aber häufig
 später. Die Stream-kalibrierung wird zu einem späteren Zeitpunkt
 wiederholt, damit das nächste CGM-System verwendet werden kann.</p>
 <p><i><b>Aktiv</b></i>: Wenn „Aktiv“ eingestellt ist, werden die
-kalibrierten Glukosewerte für Alarme, Broadcast, Health Connect, den
+kalibrierten Glukosewerte für Alarme, Broadcast <sup><small><font face="monospace">[Android]</font></small></sup>, Health Connect <sup><small><font face="monospace">[Android]</font></small></sup>, den
 Nightscout/xDrip-Webserver in Juggluco, an Uhren gesendete
 Glukosewerte und Schwebende Glukose verwendet. Auf der rechten Seite
 von Juggluco wird der kalibrierte Wert in großer Schrift angezeigt,
 der unkalibrierte Wert dahinter in kleiner Schrift. Er wird nicht zum
 Senden an Libreview verwendet.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco verwendet Apple Health statt Health Connect.</blockquote>
+
 <p>Die Anzeige der Kurve kalibrierter Glukosewerte wird im mittleren
 rechten Menü vor „Stream“ und „History“ aktiviert. Die
 Rohwerte werden über die Kontrollkästchen nach „Stream“ und

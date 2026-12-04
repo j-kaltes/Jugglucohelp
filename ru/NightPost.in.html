@@ -12,7 +12,7 @@ h3 { margin-top: 0.25cm; margin-bottom: 0.1cm; }
 code { font-family: monospace; }
 </style>
 </head>
-<img src="nightpost.png" alt="Загрузка на сервер Nightscout" style="object-fit:contain; width:15cm; height:auto;">
+<img src="nightpost.jpg" alt="Загрузка на сервер Nightscout" style="object-fit:contain; width:15cm; height:auto;">
 <body lang="ru-RU" dir="ltr"><h1>Загрузка на сервер Nightscout</h1>
 <p>В большинстве случаев можно также использовать <a href="https://www.juggluco.nl/Jugglucohelp/Nightscouthelp.html">веб-сервер в Juggluco</a> или <a href="https://www.juggluco.nl/Juggluco/cmdline">juggluco-server</a>. Только нескольким приложениям, которые лишь отображают веб-страницу Nightscout, нужен <a href="https://github.com/nightscout/cgm-remote-monitor">cgm-remote-monitor</a>. Даже AAPS и AAPSClient можно использовать с веб-сервером Juggluco 7.4.1.</p>
 <p>Все потоковые значения загружаются на сервер Nightscout по мере поступления. Если используется несколько датчиков, загружаются все значения каждого датчика. Некоторые приложения, циферблаты и виджеты Garmin предполагают, что значения идут с интервалом 5 минут. Получая значения каждую минуту, они показывают только последнюю пятую часть кривой. Поэтому встроенный в Juggluco веб-сервер разносит значения на 5 минут, кроме случаев, когда <code>interval=secs</code> задан меньшим значением.</p>

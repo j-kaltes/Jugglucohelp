@@ -9,11 +9,13 @@
         h1, h2, h3 { margin-top: 1em; }
       </style>
     </head>
- <img src="mirroroverview.png"  style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="mirroroverview.jpg"  style="object-fit:contain; width:15cm;                   height:auto;">
     <body lang="es" dir="ltr">
 
 <h1>Clon</h1>
 <p>Envía datos a otro dispositivo o recíbelos desde él. Es posible crear una conexión con Juggluco en otro dispositivo Android para mostrar allí los mismos datos que aquí. Después de recibir los datos de escaneo, un dispositivo clon también puede comunicarse con el sensor por Bluetooth. Para asegurarse de que solo un dispositivo se conecte al sensor, <i>Sensor por Bluetooth</i> se desactiva automáticamente cuando se reciben valores de <i>Stream</i> por IP/TCP.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Una conexión espejo receptora solo funciona con Juggluco en primer plano y la pantalla encendida. Si Juggluco está conectado directamente a un sensor, una conexión espejo emisora sigue funcionando en segundo plano porque cada valor se envía al recibirlo.</blockquote>
+
 <p>Tras <i>wlan</i> se muestra la IP local de WLAN de este dispositivo. Si haces una conexión a través de tu red doméstica con otro dispositivo, debes introducir esa IP en el otro dispositivo como IP de conexión. Para una conexión por Internet, debes configurar esa IP y ese puerto en tu módem como destino del reenvío desde un puerto externo.</p>
 <p>Junto a <i>Puerto</i> puedes cambiar el puerto TCP en el que Juggluco escucha conexiones en este dispositivo.</p>
 <p>Pulsando <i>Añadir conexión</i> puedes indicar con qué y cómo deben crearse las conexiones.</p>

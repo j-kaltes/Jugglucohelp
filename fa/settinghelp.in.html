@@ -29,14 +29,16 @@ p,td,th{direction:rtl;text-align:right;}
 a{overflow-wrap:anywhere}
 code,pre,bdi{direction:ltr;unicode-bidi:isolate}
 </style></head>
-<img alt="Setttings" src="settings.png" style="object-fit:contain; width:15cm;                   height:auto;"/>
+<img alt="Setttings" src="settings.jpg" style="object-fit:contain; width:15cm;                   height:auto;"/>
 <body dir="rtl" lang="fa-IR"><h1 class="western">تنظیمات</h1>
 <h2 class="western">واحد</h2>
 <p style="margin-bottom: 0cm">انتخاب کنید مقدار گلوکز با واحد mmol/L نمایش داده شود یا mg/dL.</p>
 <h2 class="western">صدای NFC</h2>
 <p>هنگام اسکن، افزون بر لرزش، صدا هم پخش شود.</p>
-<h2 class="western">بازشدن برنامه با اسکن</h2>
+<h2 class="western">بازشدن برنامه با اسکن <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>اگر فعال باشد، با اسکن حسگر از طریق NFC این برنامه اجرا می‌شود، حتی وقتی روی صفحه نیست. اگر چند برنامه چنین تنظیمی داشته باشند، Android از شما می‌پرسد از کدام برنامه استفاده کند. در عمل، نه انتخاب یک‌بارهٔ برنامه و نه قراردادن آن به‌عنوان پیش‌فرض درست کار نمی‌کند؛ در نتیجه نمی‌توان بدون داشتن یک برنامه در پیش‌زمینه اسکن کرد. خاموش‌کردن این گزینه در Juggluco ممکن است اجازه دهد دست‌کم برنامهٔ دیگری به این روش باز شود.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> پیش از اسکن با NFC، گزینهٔ NFC را در منوی چپ انتخاب کنید.</blockquote>
+
 <p>اگر دسترسی روت دارید، می‌توانید فعال‌شدن LibreLink شرکت Abbott با NFC را نیز غیرفعال کنید (برای Libre 3 کاربرد ندارد):</p>
 <p>در محیط adb shell یا Termux دسترسی روت بگیرید و دستور زیر را وارد کنید:</p>
 <p><code>pm disable com.freestylelibre.app.nl/com.librelink.app.ui.common.NFCScanActivity</code></p>
@@ -50,11 +52,19 @@ code,pre,bdi{direction:ltr;unicode-bidi:isolate}
 <p>پیش از تماس با پشتیبانی Abbott، می‌توانید آن را با دستور زیر دوباره فعال کنید:</p>
 <p><code>pm enable com.freestylelibre.app.nl</code></p>
 <h2 class="western">اعلان گلوکز</h2>
-<p style="margin-bottom: 0cm">این گزینه پیش‌تر «گلوکز در نوار وضعیت Android» نام داشت. در حالت فعال، مقدارهای گلوکز دریافتی از بلوتوث بی‌صدا در یک اعلان و نوار وضعیت Android نمایش داده می‌شوند. اگر خاموش باشد، به‌جای عدد یک نقطه نمایش داده می‌شود و متن اعلان فقط «برای اتصال به حسگر» یا «برای تبادل داده» خواهد بود. Android برای برنامه‌ای که دائماً در پس‌زمینه اجرا می‌شود، وجود چنین اعلان قابل مشاهده‌ای را الزامی می‌داند؛ وگرنه ممکن است برنامه را متوقف کند. Juggluco فقط زمانی اعلان را خاموش می‌کند که «حسگر از طریق بلوتوث» غیرفعال و هیچ اتصال آینه‌سازی موجود نباشد.</p>
-<p style="margin-bottom: 0cm">در بعضی تلفن‌ها مقدار گلوکز فقط پس از تغییر تنظیمات اعلان Android در نوار وضعیت دیده می‌شود. مثلاً در Realme GT 5G به «فهرست برنامه‌ها ← Juggluco ← مدیریت اعلان‌ها» بروید، بخش glucoseNotification را باز کنید و «بی‌صدا» (Set to Silent) را خاموش کنید. سپس «نمایش در نوار وضعیت» فعال خواهد بود.</p>
-<p style="margin-bottom: 0cm">می‌توانید با انتخاب «اعلان» در منوی میانی سمت چپ نیز اعلان Android دریافت کنید. اگر تنظیم شده باشد، این اعلان به بعضی ساعت‌های هوشمند هم می‌رسد. این قابلیت با ساعت‌های Garmin کار می‌کند؛ دربارهٔ دستگاه‌های دیگر اطلاعی ندارم. هشدارها هم اعلان تولید می‌کنند.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> این گزینه پیش‌تر «گلوکز در نوار وضعیت Android» نام داشت. در حالت فعال، مقدارهای گلوکز دریافتی از بلوتوث بی‌صدا در یک اعلان و نوار وضعیت Android نمایش داده می‌شوند. اگر خاموش باشد، به‌جای عدد یک نقطه نمایش داده می‌شود و متن اعلان فقط «برای اتصال به حسگر» یا «برای تبادل داده» خواهد بود. Android برای برنامه‌ای که دائماً در پس‌زمینه اجرا می‌شود، وجود چنین اعلان قابل مشاهده‌ای را الزامی می‌داند؛ وگرنه ممکن است برنامه را متوقف کند. Juggluco فقط زمانی اعلان را خاموش می‌کند که «حسگر از طریق بلوتوث» غیرفعال و هیچ اتصال آینه‌سازی موجود نباشد.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> در بعضی تلفن‌ها مقدار گلوکز فقط پس از تغییر تنظیمات اعلان Android در نوار وضعیت دیده می‌شود. مثلاً در Realme GT 5G به «فهرست برنامه‌ها ← Juggluco ← مدیریت اعلان‌ها» بروید، بخش glucoseNotification را باز کنید و «بی‌صدا» (Set to Silent) را خاموش کنید. سپس «نمایش در نوار وضعیت» فعال خواهد بود.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> می‌توانید با انتخاب «اعلان» در منوی میانی سمت چپ نیز اعلان Android دریافت کنید. اگر تنظیم شده باشد، این اعلان به بعضی ساعت‌های هوشمند هم می‌رسد. این قابلیت با ساعت‌های Garmin کار می‌کند؛ دربارهٔ دستگاه‌های دیگر اطلاعی ندارم. هشدارها هم اعلان تولید می‌کنند.</p></blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html">نمایش شناور گلوکز</a></h2>
 <p>با فعال‌کردن این گزینه، تصویر کوچکی از مقدار فعلی گلوکز همواره روی صفحه دیده می‌شود، فارغ از اینکه کدام برنامه در پیش‌زمینه باشد. در نخستین بار فعال‌سازی، به فهرست برنامه‌ها هدایت می‌شوید و باید مجوز «نمایش روی برنامه‌های دیگر» را به Juggluco بدهید.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> اندازه، شفاف و قابل لمس فقط در Android موجودند؛ iOS از تصویر در تصویر استفاده می‌کند.</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/alarmhelp.html">هشدارها</a></h2>
 <p>هشدار افت و افزایش گلوکز، هشدار قطع ارتباط با حسگر و اعلان در دسترس بودن مقدار جدید را تنظیم کنید.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/labelhelp.html">برچسب‌های مقدارها</a></h2>
@@ -63,7 +73,7 @@ code,pre,bdi{direction:ltr;unicode-bidi:isolate}
 <p>روش‌های مختلف ارسال داده از Juggluco به برنامه‌ها یا سرورهای دیگر را تنظیم کنید. برای ارسال به ساعت‌ها به «منوی چپ ← ساعت» بروید.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/reminders.html">یادآورها</a></h2>
 <p style="margin-bottom: 0cm">تعیین کنید اگر در بازهٔ زمانی مشخص مقدار مورد انتظار غذا یا دارو را ثبت نکردید، هشدار فعال شود.</p>
-<h2 class="western">اسکن با Google</h2>
+<h2 class="western">اسکن با Google <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">کد ماتریسی بستهٔ حسگرهای Sibionics، اپلیکاتورهای Dexcom G7/ONE+ و کد QR بخش «منوی میانی چپ ← آینه‌سازی» را با «اسکنر کد Google» بخوانید. اگر این گزینه خاموش باشد، از zXing استفاده می‌شود. اسکنر Google در بیشتر دستگاه‌ها بهتر کار می‌کند، ولی گاهی کار نمی‌کند. اگر خطا برگرداند، برنامه خودکار از zXing استفاده می‌کند؛ اما گاهی بدون نمایش خطا هم اسکن نمی‌کند. (<a href="https://developers.google.com/ml-kit/vision/barcode-scanning/code-scanner">Google
 code scanner</a>) (<a href="https://github.com/zxing/zxing">zXing</a>)</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/displayhelp.html">نمایش</a></h2>

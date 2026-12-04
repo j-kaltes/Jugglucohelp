@@ -121,6 +121,8 @@ s\'assurer qu\'un seul des appareils entre en contact avec le capteur,
 &quot; </span><span lang="en-US"><i>Capteur via Bluetooth</i></span>
 <span lang="en-US">&quot; est automatiquement désactivé lorsque les
 valeurs de flux arrivent via TCP/</span><span lang="en-US">IP</span><span lang="en-US">.</span></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Une connexion miroir réceptrice ne fonctionne que si Juggluco est au premier plan et l’écran allumé. Lorsque Juggluco est directement connecté à un capteur, une connexion miroir émettrice continue à fonctionner en arrière-plan, car chaque valeur est envoyée dès sa réception.</blockquote>
+
 <p style="margin-bottom: 0cm; line-height: 100%">Sur cet écran,
 après <i>wlan,</i> l\'adresse IP locale wlan de cet appareil est
 affichée, vous devez la spécifier sur l\'autre appareil de votre
@@ -138,10 +140,12 @@ quels hôtes vous connecter et comment vous connecter.</p>
 <p style="margin-bottom: 0cm; line-height: 100%"><br/>
 
 </p>
-<p style="margin-bottom: 0cm; line-height: 100%">Une connexion réseau
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm; line-height: 100%"><sup><small><font face="monospace">[Android]</font></small></sup> Une connexion réseau
 fiable sur Android est perturbée par toutes sortes d\'optimisations
 de batterie et de restrictions d\'arrière-plan, appuyer sur <b>le
-mode </b><b>sommeil</b> vous aide à changer cela.</p>
+mode </b><b>sommeil</b> vous aide à changer cela.</p></blockquote>
+
 <p style="margin-bottom: 0cm; line-height: 100%"><br/>
 
 </p>
@@ -261,6 +265,8 @@ que si les deux parties ont spécifié la même étiquette.</p>
 comme une application miroir.  Si vous souhaitez que cet appareil
 soit l\' <b>expéditeur</b> des données, vous devez spécifier les
 données à envoyer :</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Une connexion miroir réceptrice ne fonctionne que si Juggluco est au premier plan et l’écran allumé.</blockquote>
+
 <p style="margin-bottom: 0cm; line-height: 100%">  <b>Quantités</b>
 : données de dose, d\'alimentation et de sport que vous avez
 spécifiées.</p>
@@ -372,7 +378,7 @@ hotspot portable.</p>
 </string>
 <string name="locationpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/locationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/locationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/locationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/locationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/locationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/locationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/locationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/locationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/locationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/locationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/locationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/locationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/locationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/locationpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/locationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/locationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/locationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/locationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/locationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/locationpermission.html?lang=en">en</a>&emsp;&emsp;</p><p style="margin-bottom: 0cm; line-height: 100%">
+<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/locationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/locationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/locationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/locationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/locationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/locationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/locationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/locationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/locationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/locationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/locationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/locationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/locationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/locationpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/locationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/locationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/locationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/locationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/locationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/locationpermission.html?lang=en">en</a>&emsp;&emsp;</p><p style="margin-bottom: 0cm; line-height: 100%"><sup><small><font face="monospace">[Android]</font></small></sup> 
 Auparavant, Juggluco avait besoin d\'une autorisation de localisation
 pour trouver l\'adresse de l\'appareil Bluetooth des capteurs FreeStyle
 Libre 2.</p>
@@ -402,6 +408,8 @@ plaçant contre le capteur NFC de votre smartphone. Par la suite,
 Juggluco tentera d\'établir une connexion Bluetooth avec les capteurs
 Freestyle Libre 2 et recevra chaque minute une valeur de glucose sans
 devoir effectuer un scan.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Avant de scanner par NFC, sélectionner NFC dans le menu de gauche.</blockquote>
+
 <p style="margin-bottom: 0cm; line-height: 115%">Pour prendre en
 charge un capteur FreeStyle Libre 3 déjà activé, vous devez
 spécifier les informations de compte Libreview que vous avez
@@ -536,7 +544,7 @@ Montre<br><br>
 Capteur<br><br>
 Paramètres<br><br>
 À propos<br><br>
-Fermer</tt></p>
+Fermer <sup><small><font face="monospace">[Android]</font></small></sup></tt></p>
 <p style="margin-bottom: 0cm; line-height: 115%"><span lang="en-US">Dans
 le </span><font color="#4f81bd"><font face="Cambria, serif"><span lang="en-US"><b>menu
 de gauche</b></span></font></font> <span lang="en-US">, vous pouvez
@@ -545,7 +553,7 @@ trouver </span><font color="#4f81bd"><font face="Cambria, serif"><span lang="en-
 mg/dL, pour spécifier des étiquettes, définir des alarmes de
 glucose, des rappels de médicaments et afficher des plages.
 L\'interface utilisateur du système détermine si les commandes
-Android et la barre d\'état sont affichées. Fermer peut être
+Android et la barre d\'état sont affichées. Fermer <sup><small><font face="monospace">[Android]</font></small></sup> peut être
 utilisé pour quitter Juggluco.</span></p>
 ]]>
 </string>
@@ -723,7 +731,7 @@ totalement inapproprié pour l\'affichage du graphique de glucose.</p>
 <h2 class="western">Son NFC</h2>
 <p>Faire du son pendant la numérisation en plus des vibrations.</p>
 <h2 class="western"><font face="Liberation Sans, sans-serif"><font size="4" style="font-size: 16pt"><b>Scanner</b></font></font>
-démarre l\'appli</h2>
+démarre l\'appli <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Si cette case est cochée, Juggluco sera lancé lorsque vous
 scannez un capteur via NFC même si il n\'est pas affichée. Si
 plusieurs applications ont ce paramètre, Android affichera un
@@ -733,6 +741,8 @@ sélectionner une pour être choisie la prochaine fois non plus.
 Donc, dans ce cas, vous ne pouvez pas numériser sans une application
 au premier plan. Désactiver l’option dans cette application
 permettra d\'activer au moins une application de cette manière.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Avant de scanner par NFC, sélectionner NFC dans le menu de gauche.</blockquote>
+
 <p>Si vous avez un accès root, vous pouvez également désactiver
 l\'activation NFC de l\'application Librelink d\'Abbott (ne fonctionne
 pas avec Libre3)&nbsp;:</p>
@@ -768,7 +778,7 @@ quantités de glucose Freestyle Libre 2 et 3 à Libreview et pour
 obtenir l\'identifiant de compte utilisé lors de l\'activation du
 capteur Freestyle Libre 3. Touchez pour modifier les paramètres.</p>
 <h2 class="western">Broadcast <font face="Liberation Sans, sans-serif"><font size="4" style="font-size: 16pt"><b>L</b></font></font>ibre
-<font face="Liberation Sans, sans-serif"><font size="4" style="font-size: 16pt"><b>P</b></font></font>atché</h2>
+<font face="Liberation Sans, sans-serif"><font size="4" style="font-size: 16pt"><b>P</b></font></font>atché <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Utilisez la diffusion “Libre Patché” (préparé à partir de
 l\'application allemande Patched Librelink 2.3.0) pour envoyer les
 données du flux de glucose Bluetooth toutes les minutes à xDrip.
@@ -800,7 +810,7 @@ le port réseau utilisé par le serveur Web xDrip, vous devez donc
 désactiver &quot; <i>xDrip webservice</i> &quot; dans xDrip lui-même
 si vous souhaitez utiliser celui de Juggluco.</p>
 <h2 class="western"><font face="Liberation Sans, sans-serif"><font size="4" style="font-size: 16pt"><b>broadcast</b></font></font>
-xDrip local</h2>
+xDrip local <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Envoyez le même broadcast que celui activé dans xDrip avec &quot;
 <i>Paramètres -&gt; Paramètres inter-applications -&gt; Diffuser
 localement&quot;</i> (com.eveningoutpost.dexdrip.BgEstimate). Des
@@ -819,7 +829,7 @@ applications écoutant cette diffusion, xDrip uniquement à quelques
 applications bien connues, sauf lorsque vous spécifiez explicitement
 le nom.</p>
 <h2 class="western"><font face="Liberation Sans, sans-serif"><font size="4" style="font-size: 16pt"><b>Broadcast</b></font></font>
-de Glucodata</h2>
+de Glucodata <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Une nouvelle diffusion qui a la même fonction que la diffusion
 xDrip. Vous pouvez trouver ici un exemple d\'application simple qui
 écrit les valeurs de glucose reçues dans logcat: <a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Glucose
@@ -832,9 +842,11 @@ ce broadcast.</p>
 <p>Serveur Web pouvant être utilisé avec les montres xDrip et
 certaines applications Nightscout. Précédemment appelé serveur Web
 xDrip.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Le serveur web ne fonctionne que si Juggluco est au premier plan et que l’écran est allumé.</blockquote>
+
 <h2 class="western">Uploader</h2>
 <p>Téléchargez sur un serveur Nightscout.</p>
-<h2 class="western">Glucose dans la barre d\'état android</h2>
+<h2 class="western">Glucose dans la barre d\'état android <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Si elles sont
 définies, les valeurs de glucose diffusées via Bluetooth sont
 affichées discrètement dans une notification et la barre d\'état
@@ -874,6 +886,8 @@ l\'application au premier plan. Quand vous l’activez pour la
 première fois, vous serez dirigé vers une liste d\'applications dans
 lesquelles vous devez autoriser Juggluco à s\'afficher <b>sur
 d\'autres applications</b> .</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> La taille, la transparence et l’option tactile sont réservées à Android ; iOS utilise l’image dans l’image pour le glucose flottant.</blockquote>
+
 <h2 class="western">Config</h2>
 <p>Spécifiez la taille de la police et les couleurs de la valeur <i>de
 glucose flottant</i>.</p>
@@ -1187,7 +1201,7 @@ manière que les mesures du capteur de glucose.</p>
 <string name="battery" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/battery.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/battery.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/battery.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/battery.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/battery.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/battery.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/battery.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/battery.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/battery.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/battery.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/battery.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/battery.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/battery.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/battery.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/battery.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/battery.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/battery.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/battery.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/battery.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/battery.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/battery.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">Continuer à
-fonctionner</h1>
+fonctionner <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p style="margin-bottom: 0cm; line-height: 100%">Normalement,
 lorsqu\'un appareil Android n\'est pas utilisé, il passe en mode
 “sommeil” (doze mode) pour utiliser moins d\'énergie. Si vous
@@ -1405,12 +1419,14 @@ pour la notification de valeur disponible.</p>
 </string>
 <string name="flashpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/flashpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/flashpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/flashpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/flashpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/flashpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/flashpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/flashpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/flashpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/flashpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/flashpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/flashpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/flashpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/flashpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/flashpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/flashpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/flashpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/flashpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/flashpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/flashpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/flashpermission.html?lang=en">en</a>&emsp;&emsp;</p><p style="margin-bottom: 0cm; line-height: 100%">
+<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/flashpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/flashpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/flashpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/flashpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/flashpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/flashpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/flashpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/flashpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/flashpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/flashpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/flashpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/flashpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/flashpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/flashpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/flashpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/flashpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/flashpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/flashpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/flashpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/flashpermission.html?lang=en">en</a>&emsp;&emsp;</p>
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm; line-height: 100%"><sup><small><font face="monospace">[Android]</font></small></sup> 
 On prétend parfois que l\'utilisation du flash nécessite
 l\'autorisation de l\'appareil photo sur certains smartphones. À cause
 de cela, Juggluco a demandé cette autorisation dans les versions
 précédentes. 
-</p>
+</p></blockquote>
+
 <p style="margin-bottom: 0cm; line-height: 100%"><br/>
 
 </p>
@@ -1428,7 +1444,7 @@ désactiver à nouveau dans les paramètres Android de Juggluco.</p>
 </string>
 <string name="nearbypermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/nearbypermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/nearbypermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/nearbypermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/nearbypermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/nearbypermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/nearbypermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/nearbypermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/nearbypermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/nearbypermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/nearbypermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/nearbypermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/nearbypermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/nearbypermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/nearbypermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/nearbypermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/nearbypermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/nearbypermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/nearbypermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/nearbypermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nearbypermission.html?lang=en">en</a>&emsp;&emsp;</p><p style="margin-bottom: 0cm; line-height: 100%">
+<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/nearbypermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/nearbypermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/nearbypermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/nearbypermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/nearbypermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/nearbypermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/nearbypermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/nearbypermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/nearbypermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/nearbypermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/nearbypermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/nearbypermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/nearbypermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/nearbypermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/nearbypermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/nearbypermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/nearbypermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/nearbypermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/nearbypermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nearbypermission.html?lang=en">en</a>&emsp;&emsp;</p><p style="margin-bottom: 0cm; line-height: 100%"><sup><small><font face="monospace">[Android]</font></small></sup> 
 Android 12 dispose de nouvelles autorisations Bluetooth qui vous
 obligent à donner un consentement explicite pour l\'utilisation de
 Bluetooth.</p>
@@ -1457,12 +1473,12 @@ notification est créée ; pour elles vous devez activer </span><span lang="en-U
 <span lang="en-US">. Pour ces montres, vous devez également activer
 </span><span lang="en-US"><i>Séparé</i></span> <span lang="en-US">pour
 recevoir des notifications d\'alarme sur la montre.</span></p>
-<h2 class="western">Watchdrip</h2>
+<h2 class="western">Watchdrip <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">En l\'activant,
 Juggluco envoie les valeurs de glucose à <a href="https://bigdigital.home.blog/2022/06/16/watchdrip-a-new-application-for-xdrip-watch-integration">Watchdrip+</a>
 . Watchdrip + envoie des cadrans de montre, indiquant les valeurs de
 glucose, aux montres MiBand / Amazfit.</p>
-<h2 class="western">GadgetBridge</h2>
+<h2 class="western">GadgetBridge <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Gadget Bridge (<a href="https://codeberg.org/Freeyourgadget/Gadgetbridge/wiki">Wiki</a>)
 permet d\'afficher les informations météo sur les montres
 MiBand/Amazfit. Avec l\'option Gadgetbridge activée, Juggluco enverra
@@ -1497,7 +1513,7 @@ glucose la plus récente. Kerfstok peut également enregistrer toutes
 les activités prises en charge par Garmin et peut afficher la
 vitesse et la distance. Voir Watch-&gt;Kerfstok Status-&gt; Help et
 <a href="https://www.juggluco.nl/Kerfstok">https://www.juggluco.nl/Kerfstok</a></span></p>
-<h2 class="western">Broadcaster</h2>
+<h2 class="western">Broadcaster <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Les applications
 peuvent recevoir des valeurs de glucose d\'un des broadcasts de
 glucose envoyés par Juggluco et envoyer ces valeurs de glucose à
@@ -1521,6 +1537,8 @@ glucose que toutes les 5 minutes. Via xDrip, cela laisse souvent des
 valeurs de glucose vieilles de 10 minutes. Lorsqu\'ils sont
 directement connectés à Juggluco, ces cadrans de montre affichent
 jusqu\'à 6 minutes de valeurs de glucose.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Le serveur web et les applications xDrip pour montres Garmin qui l’utilisent ne fonctionnent que si Juggluco est au premier plan et l’écran allumé.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm"><br/>
 
 </p>
@@ -1792,7 +1810,7 @@ a été traduit en français par Fabrice Delfosse.</span></p>
 </string>
 <string name="disturbhelp" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/disturbhelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/disturbhelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/disturbhelp.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/disturbhelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/disturbhelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/disturbhelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/disturbhelp.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/disturbhelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/disturbhelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/disturbhelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/disturbhelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/disturbhelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/disturbhelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/disturbhelp.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/disturbhelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/disturbhelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/disturbhelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/disturbhelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/disturbhelp.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/disturbhelp.html?lang=en">en</a>&emsp;&emsp;</p><h1>Accès &quot; <i>Ne pas déranger &quot;</i></h1>
+<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/disturbhelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/disturbhelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/disturbhelp.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/disturbhelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/disturbhelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/disturbhelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/disturbhelp.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/disturbhelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/disturbhelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/disturbhelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/disturbhelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/disturbhelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/disturbhelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/disturbhelp.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/disturbhelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/disturbhelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/disturbhelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/disturbhelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/disturbhelp.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/disturbhelp.html?lang=en">en</a>&emsp;&emsp;</p><h1>Accès &quot; <i>Ne pas déranger &quot;</i> <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p>Dans Juggluco, vous pouvez spécifier pour chaque type d\'alarme si
 elle doit être jouée pendant &quot; <i>Ne pas déranger</i> &quot;
 (sous Sonnerie de l\'alarme spécifique).</p>
@@ -2027,18 +2045,22 @@ l\'heure spécifiée.</p>
 <string name="floatingconfig" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/floatingconfig.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/floatingconfig.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/floatingconfig.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/floatingconfig.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/floatingconfig.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/floatingconfig.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/floatingconfig.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/floatingconfig.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/floatingconfig.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/floatingconfig.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/floatingconfig.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/floatingconfig.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/floatingconfig.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/floatingconfig.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/floatingconfig.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/floatingconfig.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/floatingconfig.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/floatingconfig.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">Glucose flottant</h1>
-<p>Ici, vous pouvez définir la taille de la police et la couleur de
+<p>Ici, vous pouvez définir la taille de la police <sup><small><font face="monospace">[Android]</font></small></sup> et la couleur de
 premier plan et d\'arrière-plan du glucose flottant. Vous pouvez
 également définir l\'arrière-plan sur <b>Transparent</b> , ce qui
 le rend invisible.</p>
-<p><b>Touchable</b> : lorsqu\'il est activé, vous pouvez déplacer le
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> La taille, la transparence et l’option tactile sont réservées à Android ; iOS utilise l’image dans l’image pour le glucose flottant.</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Touchable</b> : lorsqu\'il est activé, vous pouvez déplacer le
 glucose flottant avec votre doigt et le déposer en retirant le
 doigt. Lorsque touchable est actif, la saisie tactile s\'effectue dans
 la fenêtre sous le glucose flottant, de sorte que vous pouvez
 utiliser l\'application sous le glucose flottant. Vous pouvez
 également rendre le glucose flottant intouchable en le <b>tapotant
-deux fois</b> .</p>
-<p>Après avoir entré la <b>taille de la police</b> , vous devez
+deux fois</b> .</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> Après avoir entré la <b>taille de la police</b> , vous devez
 appuyer sur le bouton «&nbsp;<i>Entrée&nbsp;», </i>«&nbsp;<i>Terminé&nbsp;»</i>
 ou «&nbsp;✓&nbsp;» sur le clavier logiciel.</p>
 <p>Vous pouvez activer et désactiver le glucose flottant en cochant
@@ -2048,19 +2070,23 @@ en <b>appuyant longuement</b> sur la valeur de glucose flottant. Par
 exemple, lorsque vous avez défini une taille de police si grande que
 vous ne pouvez plus taper une taille de police plus petite sur le
 clavier logiciel.</p>
-<p>Pour afficher au-dessus d\'autres applications, Juggluco a besoin
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Pour afficher au-dessus d\'autres applications, Juggluco a besoin
 d\'une autorisation spéciale. Sur WearOS et Android Automotive, vous
-devez utiliser adb pour donner cette autorisation&nbsp;:</p>
+devez utiliser adb pour donner cette autorisation&nbsp;:</p></blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in"><b>adb shell pm
 grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW</b></p>
 <p style="line-height: 100%; margin-bottom: 0in"><br/>
 
 </p>
-<p style="line-height: 100%; margin-bottom: 0in; background: transparent">
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="line-height: 100%; margin-bottom: 0in; background: transparent"><sup><small><font face="monospace">[Android]</font></small></sup> 
 Sur certaines montres (par exemple TicWatch Pro), vous pouvez
 également l\'autoriser avec&nbsp;: Paramètres Android/WearOS -&gt;
 Applications et notifications -&gt; Informations sur l\'application -&gt;
-Juggluco -&gt; Avancé -&gt; Afficher sur d\'autres applications.</p>
+Juggluco -&gt; Avancé -&gt; Afficher sur d\'autres applications.</p></blockquote>
+
 ]]>
 </string>
 <string name="getaccountidhelp" >
@@ -2097,6 +2123,8 @@ compte précédent sera toujours utilisé pour scanner le capteur via
 NFC. De cette façon, Juggluco envoie des données à un compte
 Libreview différent de celui utilisé par l\'application Abbott Libre
 3.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Avant de scanner par NFC, sélectionner NFC dans le menu de gauche.</blockquote>
+
 ]]>
 </string>
 <string name="Nightscouthelp" >
@@ -2110,6 +2138,8 @@ Libreview différent de celui utilisé par l\'application Abbott Libre
 serveur Web via lequel d\'autres applications peuvent recevoir des
 valeurs de glucose. Il peut être utilisé par les montres xDrip et
 certaines applications Nightscout.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Le serveur web ne fonctionne que si Juggluco est au premier plan et que l’écran est allumé.</blockquote>
+
 <p style="margin-bottom: 0cm; line-height: 100%"><br/>
 
 </p>
@@ -2388,7 +2418,7 @@ lorsqu\'il n\'y a pas de connexion fiable.</p>
 </string>
 <string name="notificationpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/notificationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/notificationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/notificationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/notificationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/notificationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/notificationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/notificationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/notificationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/notificationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/notificationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/notificationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/notificationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/notificationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/notificationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/notificationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/notificationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/notificationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/notificationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/notificationpermission.html?lang=en">en</a>&emsp;&emsp;</p><p>Android 13 exige qu\'avant même de
+<p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/notificationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/notificationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/notificationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/notificationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/notificationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/notificationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/notificationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/notificationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/notificationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/notificationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/notificationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/notificationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/notificationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/notificationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/notificationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/notificationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/notificationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/notificationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/notificationpermission.html?lang=en">en</a>&emsp;&emsp;</p><p><sup><small><font face="monospace">[Android]</font></small></sup> Android 13 exige qu\'avant même de
 savoir quel type de notifications sont envoyées, vous donniez des
 autorisations pour ces notifications.</p>
 <p>Juggluco a des notifications contenant des valeurs de glucose et
@@ -2444,6 +2474,8 @@ valeur plus grande la rend plus aiguë)</p>
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/webpageshelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/webpageshelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/webpageshelp.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/webpageshelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/webpageshelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/webpageshelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/webpageshelp.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/webpageshelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/webpageshelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/webpageshelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/webpageshelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/webpageshelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/webpageshelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/webpageshelp.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/webpageshelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/webpageshelp.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/webpageshelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/webpageshelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/webpageshelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/webpageshelp.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/webpageshelp.html?lang=en">en</a>&emsp;&emsp;</p><h1>Pages web</h1>
 <p>Vous pouvez ici téléverser des fichiers et des répertoires vers le serveur web de Juggluco. Vous pouvez ainsi utiliser vos propres html et JavaScript, ou ceux de tiers, qui utilisent les données de Juggluco.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Le serveur web ne fonctionne que si Juggluco est au premier plan et que l’écran est allumé.</blockquote>
+
 <p>Les fichiers et répertoires téléversés ici sont disponibles sous <b>additions</b>
 sur le serveur web de Juggluco. Lorsque vous téléversez un fichier nommé “<i>mypage.html</i>” vous pouvez l’afficher avec
 <a href="http://127.0.0.1:17580/additions/mypage.html">http://127.0.0.1:17580/additions/mypage.html</a>
@@ -2468,9 +2500,11 @@ Touchez un répertoire pour y entrer.
 <p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/activities.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/activities.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/activities.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/activities.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/activities.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/activities.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/activities.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/activities.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/activities.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/activities.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/activities.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/activities.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/activities.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/activities.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/activities.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/activities.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/activities.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/activities.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/activities.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/activities.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/activities.html?lang=en">en</a>&emsp;&emsp;</p>
 <h1>Activités</h1>
 <p>Autorisez Juggluco à récupérer les activités enregistrées dans <b>Health Connect</b>. Pour utiliser cette fonction, configurez d’autres applications, comme Samsung Health, Strava ou Garmin Connect, afin qu’elles transmettent leurs activités à Health Connect.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco utilise Apple Health à la place de Health Connect.</blockquote>
+
 <p><b>Créer des quantités à partir des activités</b>: Utilisez les réglages sous <i>Étiquettes</i> pour créer une quantité associée à une étiquette pour chaque activité.</p>
 <p><b>Étiquettes</b>: Pour chaque type d’activité reconnu par Health Connect, choisissez une étiquette Juggluco et la mesure à enregistrer sous cette étiquette. Sans sélection, l’étiquette <i>Activité</i> et la durée sont utilisées par défaut.</p>
-<p><b>Récupérer à partir de</b>: Indiquez la date et l’heure à partir desquelles récupérer les activités de Health Connect. Sur les anciens téléphones, l’accès peut être limité aux activités datant d’au plus 30 jours avant l’autorisation accordée à Juggluco pour Health Connect.</p>
+<p><b>Récupérer à partir de</b>: Indiquez la date et l’heure à partir desquelles récupérer les activités de Health Connect. Sur les anciens téléphones, l’accès peut être limité aux activités datant d’au plus 30 jours avant l’autorisation accordée à Juggluco pour Health Connect. <sup><small><font face="monospace">[Android]</font></small></sup></p>
 <p><b>Enregistrer</b>: Enregistrez les modifications des paramètres.</p>
 <p><b>Récupérer</b>: Récupérez immédiatement les données de Health Connect.</p>
 <p><b>Récupération automatique</b>: Programmez la récupération régulière des données de Health Connect.</p>
@@ -2482,6 +2516,8 @@ Touchez un répertoire pour y entrer.
 <p><a href="https://www.juggluco.nl/Jugglucohelp/fr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/assignActivity.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/assignActivity.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/assignActivity.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/assignActivity.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/assignActivity.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/assignActivity.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/assignActivity.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/assignActivity.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/assignActivity.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/assignActivity.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/assignActivity.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/assignActivity.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/assignActivity.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/assignActivity.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/assignActivity.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/assignActivity.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/assignActivity.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/assignActivity.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/assignActivity.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/assignActivity.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/assignActivity.html?lang=en">en</a>&emsp;&emsp;</p>
 <h1>Création de quantités à partir des activités</h1>
 <p>Configurez la création d’une quantité associée à une étiquette donnée à partir d’une activité reçue de Health Connect.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco utilise Apple Health à la place de Health Connect.</blockquote>
+
 <p>La vue commence par le type d’activité Health Connect concerné. Choisissez une étiquette pour ajouter la quantité dans Juggluco ou créez une <i>Nouvelle étiquette</i>.</p>
 <p>Sélectionnez la mesure d’activité à enregistrer sous cette étiquette.</p>
 <p><b>Arrondir à :</b> Définissez le pas d’arrondi : 1 affiche uniquement des nombres entiers, 0.1 affiche une décimale, et ainsi de suite.</p>

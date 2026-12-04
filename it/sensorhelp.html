@@ -9,7 +9,7 @@
 	<meta name="created" content="00:00:00">
 	<meta name="created" content="00:00:00">
 </head>
- <img src="sensor.png"  style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="sensor.jpg"  style="object-fit:contain; width:15cm;                   height:auto;">
 
 <!--***********************************************************************************-->
 <!--***********************************************************************************-->
@@ -21,10 +21,12 @@
 del sensore. Se Juggluco sta usando più di un sensore
 contemporaneamente, puoi selezionare il sensore di cui mostrare le
 informazioni.</p>
-<p style="border: none; padding: 0cm"><a href="https://www.juggluco.nl/Jugglucohelp/battery.html"><i><b>Doze
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="border: none; padding: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> <a href="https://www.juggluco.nl/Jugglucohelp/battery.html"><i><b>Doze
 mode</b></i></a> ti porta a una schermata con informazioni su come
 disabilitare le ottimizzazioni della batteria per Juggluco, che
-possono impedire a Juggluco di funzionare.</p>
+possono impedire a Juggluco di funzionare.</p></blockquote>
+
 <p style="border: none; padding: 0cm"><i><b>Cronologia Bluetooth</b></i>:
 Su Libre 2, i valori della cronologia sono letture passate distanziate
 di 15 minuti. In precedenza erano ricevute solo tramite scansione.
@@ -36,13 +38,16 @@ cronologia, invece delle medie dei valori del flusso. Lo svantaggio
 WearOS. Questa opzione non ha effetto su Libre 3 e sui sensori
 US/CA/AU/KR Libre 2; ricevono sempre i valori della cronologia
 tramite Bluetooth.</p>
-<p><b>Bug</b>: presente solo su WearOS per Libre 3. Deve essere
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Bug</b>: presente solo su WearOS per Libre 3. Deve essere
 impostato su Samsung Galaxy Watch 5 e successivi, finché Samsung
 non corregge questo bug. Senza questa opzione, i valori del glucosio
 saranno ricevuti distanziati di 2 minuti invece di 1. I Samsung
 Galaxy Watch dal 5 all'Ultra ricevono sempre i valori Libre 2
-distanziati di due minuti.</p>
-<p>⏰: Fa usare a Juggluco una funzione di sveglia per garantire il
+distanziati di due minuti.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> ⏰: Fa usare a Juggluco una funzione di sveglia per garantire il
 corretto timing della connessione ai sensori Dexcom G7 e ONE+. Senza
 di esso, quando il dispositivo è in deep sleep mentre non è
 utilizzato, a volte non si sveglierà per riconnettersi al sensore e
@@ -51,7 +56,8 @@ orologio WearOS aveva questo problema nel mezzo della notte,
 probabilmente perché mi muovevo molto poco. A causa del backfill
 successivo e del lento risveglio, non lo vedevo sull'orologio e sul
 telefono, solo nei file di log. Il mio telefono non ha bisogno di
-questa impostazione e sembra funzionare peggio quando è attivata.)</p>
+questa impostazione e sembra funzionare peggio quando è attivata.)</p></blockquote>
+
 <p style="border: none; padding: 0cm"><i><b>Permesso</b></i>: Prima
 di Android 12 era necessario il permesso di posizione per cercare
 dispositivi Bluetooth. Android 12 e successivi hanno un permesso
@@ -100,7 +106,7 @@ dispositivi entro un certo periodo di tempo è limitato. Se ne fa
 di più, Android scarta semplicemente la richiesta. L'unica cosa
 che puoi fare è disattivare e riattivare il Bluetooth, che
 ripristina questo conteggio.</p>
-<p><b>Reset</b>: Solo Sibionics 2. Quando si cambia sensore in un
+<p><b>Reset</b>: Solo Sibionics 2 <sup><small><font face="monospace">[Android]</font></small></sup>. Quando si cambia sensore in un
 trasmettitore questo pulsante deve essere premuto. O quando
 Juggluco è connesso al vecchio sensore e/o quando Juggluco è
 connesso al nuovo sensore. Non dovresti premerlo quando il
@@ -111,7 +117,8 @@ meno errori di connessione. Può consumare più batteria. Sembra
 necessario su Watch4 con sensori Freestyle Libre 2, ma non con
 sensori Freestyle Libre 3 e su nessuno degli smartphone su cui
 l'ho provato.</p>
-<p style="border: none; padding: 0cm"><b>Android</b>: Fa fare ad
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="border: none; padding: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> <b>Android</b>: Fa fare ad
 Android invece che a Juggluco la connessione con il sensore. Non
 usarlo! Nella maggior parte dei casi ci vorrà più tempo prima che
 venga stabilita una connessione. Questa opzione è stata aggiunta
@@ -123,7 +130,8 @@ anche che non vengono ricevuti valori e puoi farlo funzionare
 nuovamente disattivando e riattivando il Bluetooth. Connettere un
 sensore Libre 2 europeo a due app sullo stesso telefono
 simultaneamente (cosa possibile solo per quella variante) può
-anche produrre questo stato.</p>
+anche produrre questo stato.</p></blockquote>
+
 <p style="border: none; padding: 0cm"><i><b>Info</b></i>: Fornisce
 gli orari di inizio e fine e gli ultimi orari di scansione e flusso
 del sensore.</p>

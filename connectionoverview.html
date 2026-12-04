@@ -36,6 +36,8 @@ Bluetooth. To make sure that only one of the devices contacts with
 the sensor, &quot;</span><span lang="en-US"><i>left menu-&gt;Sensor-&gt;Use
 Bluetooth</i></span><span lang="en-US">&quot; is turned off
 automatically when Stream values arrive via IP/TCP.</span></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> A receiving mirror connection works only while Juggluco is in the foreground and the screen is on. When Juggluco is directly connected to a sensor, a sending mirror connection continues to work in the background because each glucose value is sent immediately on receipt.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm">On this screen,
 after &quot;WLAN&quot;, you'll see the local Wi-Fi IP of this device.
 Enter this on the other device on your home network you're connecting
@@ -45,10 +47,12 @@ you can change the TCP port this app is listening on for connections.</p>
 <p style="line-height: 100%; margin-bottom: 0cm">By clicking <a class="western" href="https://www.juggluco.nl/Jugglucohelp/addconnection.html"><i><b>Add
 connection</b></i></a> you can specify with which hosts to connect
 and how to connect.</p>
-<p style="margin-bottom: 0cm; line-height: 100%">On Android, reliable
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm; line-height: 100%"><sup><small><font face="monospace">[Android]</font></small></sup> On Android, reliable
 network connections are disrupted by all kinds of battery
 optimisations and background restrictions, pressing <a class="western" href="https://www.juggluco.nl/Jugglucohelp/battery.html"><b>Doze
-mode</b></a> helps you change that.</p>
+mode</b></a> helps you change that.</p></blockquote>
+
 <p style="margin-bottom: 0cm; line-height: 100%"><b>Mirror sends
 amounts: </b>If this app receives medication, food and activity
 amounts from Juggluco running on another device, you shouldn't add or

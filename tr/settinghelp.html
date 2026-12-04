@@ -23,7 +23,7 @@
 		a:link { color: #000080; text-decoration: underline }
 	</style>
 </head>
-<img src="settings.png" alt="Ayarlar" style="object-fit:contain; width:15cm; height:auto;">
+<img src="settings.jpg" alt="Ayarlar" style="object-fit:contain; width:15cm; height:auto;">
 
 <!--***********************************************************************************-->
 <!--***********************************************************************************-->
@@ -36,7 +36,7 @@
 cinsinden verilmesini seçin.</p>
 <h2 class="western">NFC Sesi</h2>
 <p>Tarama sırasında titreşime ek olarak ses seçin.</p>
-<h2 class="western">Tarama uygulamayı başlatır</h2>
+<h2 class="western">Tarama uygulamayı başlatır <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>İşaretlenirse, uygulama açık olmasa bile NFC üzerinden bir
 sensörü taradığınızda uygulama başlatılır. Birden fazla
 uygulamada bu ayar varsa Android, kullanmak istediğiniz uygulamayı
@@ -45,6 +45,8 @@ yaramamışsa daha sonra da işe yaramayabilir. Bu durumda ön planda
 bir uygulama olmadan tarama yapamazsınız. Juggluco’da bu seçeneği
 kapatmak en azından başka bir uygulamanın bu şekilde
 etkinleştirilmesini mümkün kılacaktır.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> NFC ile taramadan önce sol menüden NFC’yi seçin.</blockquote>
+
 <p>Eğer root erişiminiz varsa, Abbott'un Librelink uygulamasının
 NFC aktivasyonunu da devre dışı bırakabilirsiniz (Libre3 ile
 çalışmaz):</p>
@@ -74,7 +76,8 @@ bırakabilirsiniz:</p>
 yaparak yeniden etkinleştirebilirsiniz:</p>
 <p>pm enable com.freestylelibre.app.nl</p>
 <h2 class="western">Glikoz Bildirimi</h2>
-<p style="margin-bottom: 0cm">Daha önce &quot;<i>Android durum
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Daha önce &quot;<i>Android durum
 çubuğundaki Glikoz</i>&quot; olarak adlandırılıyordu.
 Ayarlanırsa, Bluetooth üzerinden akan glikoz değerleri bir
 bildirimde ve Android durum çubuğunda sessizce görüntülenir.
@@ -85,20 +88,25 @@ Arka planda çalışmaya devam eden bir uygulama, Android tarafından
 böyle bir bildirime sahip olmak zorunda bırakılır (aksi takdirde
 Android tarafından kolayca durdurulur). Juggluco bildirimi yalnızca
 &quot;<i>Sensör Bluetooth üzerinden</i>&quot; kapalı olduğunda ve
-hiçbir ayna bağlantısı olmadığında kapatır.</p>
-<p style="margin-bottom: 0cm">Bazı telefonlarda, glikoz değeri
+hiçbir ayna bağlantısı olmadığında kapatır.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Bazı telefonlarda, glikoz değeri
 yalnızca bildirim ayarlarını değiştirdikten sonra durum
 çubuğunda gösterilir. Örneğin Realme GT 5G'de, <i>Uygulama
 Listesi</i><i> &gt; Juggluco &gt; </i><i>B</i><i>ildirimleri </i><i>Y</i><i>önet</i>'e
 gitmeniz, <i>Glikoz Bildirimi</i>'ne tıklamanız ve &quot;<i>Sessiz'e
 Ayarla&quot;</i>yı kapatmanız gerekir. <i>&quot;Durum çubuğunda
-görüntüle&quot;</i> artık açık olarak gösterilecektir.</p>
-<p style="margin-bottom: 0cm">Ayrıca orta sol menüde <i>Bildir</i>'i
+görüntüle&quot;</i> artık açık olarak gösterilecektir.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Ayrıca orta sol menüde <i>Bildir</i>'i
 seçerek bir android bildirimi alabilirsiniz. Bu durumda bildirim, bu
 şekilde yapılandırılmışsa bazı akıllı saatlere
 gönderilecektir. Bu Garmin saatleriyle çalışır, başka bir şeyle
 çalışıp çalışmadığını bilmiyorum. Alarmlar da bildirim
-üretir.</p>
+üretir.</p></blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/tr/floatingconfig.html" onclick="location.href=this.href+'?unit='+unitstr;return false;">Yüzen
 Glikoz</a></h2>
 <p>Bunu açtığınızda, ön planda hangi uygulama olursa olsun,
@@ -106,6 +114,8 @@ ekranda sürekli olarak mevcut glikoz değerine sahip küçük bir
 ekran bulunur. İlk kez açtığınızda, Juggluco'ya <b>diğer
 uygulamaların üzerinde görüntüleme</b> izni vermeniz gereken bir
 uygulama listesine yönlendirileceksiniz.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Boyut, Şeffaf ve Dokunulabilir yalnızca Android’de kullanılabilir; iOS resim içinde resim kullanır.</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/tr/alarmhelp.html">Alarmlar</a></h2>
 <p>Yüksek ve Düşük Glikoz Alarmları, Sinyal Kaybı Alarmı ve
 Mevcut Veri Bildirimi’ni ayarlayın.</p>

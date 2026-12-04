@@ -9,7 +9,7 @@
         h1, h2, h3 { margin-top: 1em; }
       </style>
     </head>
- <img src="calibration.png"  style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="calibration.jpg"  style="object-fit:contain; width:15cm;                   height:auto;">
  
     <body lang="es" dir="ltr">
 
@@ -28,9 +28,11 @@
 <p>donde <code>a</code> puede ser distinta de 1.</p>
 <p>Juggluco pondera las mediciones de glucosa según su antigüedad. El valor actual tiene peso 1 y los valores más antiguos tienen menos peso. La propia calibración también se pondera, de modo que una calibración antigua influye menos: con el tiempo, <code>a</code> tiende a 1 y <code>b</code> tiende a 0.</p>
 <p>El peso total de las mediciones capilares utilizadas determina cuánto peso recibe la calibración. Cuantas más mediciones recientes de glucosa en sangre haya, más se inclinan los valores calibrados hacia el mejor ajuste derivado de esas mediciones entre glucosa en sangre y glucosa CGM.</p>
-<p>Los valores de <i>History</i> no pueden calibrarse inmediatamente en el momento de la medición. Su calibración está programada para realizarse 21 minutos después en sensores Libre y 31 minutos después en sensores CareSens Air, aunque a menudo ocurre más tarde. La calibración de <i>Stream</i> también se repite más adelante para que pueda usarse el siguiente valor CGM.</p>
+<p>Los valores de <i>History</i> no pueden calibrarse inmediatamente en el momento de la medición. Su calibración está programada para realizarse 21 minutos después en sensores Libre y 31 minutos después en sensores CareSens Air <sup><small><font face="monospace">[Android]</font></small></sup>, aunque a menudo ocurre más tarde. La calibración de <i>Stream</i> también se repite más adelante para que pueda usarse el siguiente valor CGM.</p>
 <p><b>Activo:</b></p>
-<p>Cuando <i>Activo</i> está marcado, los valores de glucosa calibrados se usan para alarmas, broadcasts, Health Connect, el servidor web Nightscout/xDrip de Juggluco, los valores enviados a relojes y la glucosa flotante. A la derecha de Juggluco se muestra en grande el valor calibrado y, detrás, en pequeño, el valor no calibrado. Este valor nunca se usa para el envío a Libreview ni se aplica a escaneos o a valores históricos.</p>
+<p>Cuando <i>Activo</i> está marcado, los valores de glucosa calibrados se usan para alarmas, broadcasts <sup><small><font face="monospace">[Android]</font></small></sup>, Health Connect <sup><small><font face="monospace">[Android]</font></small></sup>, el servidor web Nightscout/xDrip de Juggluco, los valores enviados a relojes y la glucosa flotante. A la derecha de Juggluco se muestra en grande el valor calibrado y, detrás, en pequeño, el valor no calibrado. Este valor nunca se usa para el envío a Libreview ni se aplica a escaneos o a valores históricos.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco usa Apple Health en lugar de Health Connect.</blockquote>
+
 <p>La visualización de la curva de glucosa calibrada se activa en el menú central derecho, antes de <i>Stream</i> e <i>History</i>. Los valores brutos pueden activarse o desactivarse con la casilla situada después de <i>Stream</i> e <i>History</i>.</p>
 <p><b>Todos los valores:</b> en algunos valores no existe un valor calibrado. La curva de valores calibrados, activada con menú central derecho → <i>Calibrado</i>, no muestra nada si <i>Todos los valores</i> no está activado. Si sí está activado, se muestra el valor no calibrado. De esta forma puedes desactivar menú central derecho → <i>Stream</i> y seguir viendo todos los valores.</p>
 

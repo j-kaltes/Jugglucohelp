@@ -22,7 +22,7 @@
 		h2.ctl { font-family: "Mangal"; font-size: 16pt }
 	</style>
   </head>
- <img src="settings.png" alt="Setttings" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="settings.jpg" alt="Setttings" style="object-fit:contain; width:15cm;                   height:auto;">
 
 <!--***********************************************************************************-->
 <!--***********************************************************************************-->
@@ -35,7 +35,7 @@
 debbano essere forniti in mmol/L o mg/dL.</p>
 <h2 class="western">Suono NFC</h2>
 <p>Emetti un suono durante la scansione oltre alla vibrazione.</p>
-<h2 class="western">La scansione avvia l'app</h2>
+<h2 class="western">La scansione avvia l'app <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Se selezionato questa app verrà avviata quando scansioni un
 sensore tramite NFC anche se questa app non è visualizzata. Se più
 app hanno questa impostazione, Android mostra un selettore che
@@ -44,6 +44,8 @@ né impostarne una come default funzionano. Quindi in questo caso
 non puoi scansionare senza un'app in primo piano. Disattivarlo in
 questa app, renderà possibile che almeno un'app possa essere
 attivata in questo modo.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Prima di scansionare via NFC, selezionare NFC nel menu di sinistra.</blockquote>
+
 <p>Se hai accesso root, puoi anche disabilitare l'attivazione NFC
 dell'app Librelink di Abbott (non funziona con Libre3):</p>
 <p>Diventa root in adb shell o termux, e digita:</p>
@@ -69,7 +71,8 @@ più vecchia di Librelink senza il controllo root.</p>
 <p>Prima di chiamare il servizio clienti Abbott, puoi riabilitarlo con:</p>
 <p>pm enable com.freestylelibre.app.nl</p>
 <h2 class="western">Notifica glucosio</h2>
-<p style="margin-bottom: 0cm">(In precedenza chiamata &quot;<i>Glucosio
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> (In precedenza chiamata &quot;<i>Glucosio
 nella barra di stato android</i>&quot;). Se impostato, i valori del
 glucosio in flusso tramite Bluetooth vengono mostrati silenziosamente
 in una notifica e nella barra di stato di android. Se lo disattivi,
@@ -80,19 +83,24 @@ esecuzione in background, è obbligata da Android ad avere tale
 notifica visibile (altrimenti è facilmente fermata da Android).
 Juggluco disattiva la notifica solo quando &quot;<i>Sensore via
 Bluetooth</i>&quot; è disattivato e non ci sono connessioni
-mirror.</p>
-<p style="margin-bottom: 0cm">Su alcuni smartphone, il valore del
+mirror.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Su alcuni smartphone, il valore del
 glucosio viene mostrato nella barra di stato Android solo dopo aver
 modificato le impostazioni delle notifiche di Android. Su Realme GT
 5G ad esempio, devi andare in lista app-&gt;Juggluco-&gt;gestisci
 notifiche, scheda glucoseNotification e disattivare &quot;Imposta su
 silenzioso&quot;. &quot;Mostra nella barra di stato&quot; verrà ora
-mostrato attivato.</p>
-<p style="margin-bottom: 0cm">Puoi anche ottenere una notifica
+mostrato attivato.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Puoi anche ottenere una notifica
 android selezionando <i>Notifica</i> nel menu centrale sinistro. In
 tal caso la notifica sarà inviata ad alcuni smartwatch, se è
 configurata in tal modo. Funziona con gli orologi Garmin, non so se
-funziona con qualcos'altro. Anche gli allarmi generano notifiche.</p>
+funziona con qualcos'altro. Anche gli allarmi generano notifiche.</p></blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html" onclick="location.href=this.href+'?unit='+unitstr;return false;">Glucosio
 flottante</a></h2>
 <p>Quando attivi questo, una piccola immagine con il valore corrente
@@ -100,6 +108,8 @@ del glucosio è costantemente presente sullo schermo
 indipendentemente da quale app è in primo piano. Se lo attivi la
 prima volta, sarai indirizzato a una lista di app in cui devi
 concedere a Juggluco il permesso di <b>visualizzare su altre app</b>.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Dimensione, Trasparente e Toccabile sono disponibili solo su Android; iOS usa Picture in Picture per il glucosio flottante.</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/alarmhelp.html">Allarmi</a></h2>
 <p>Imposta gli allarmi di glucosio alto e basso, l'allarme di
 perdita di segnale e la notifica di valore disponibile.</p>
@@ -118,7 +128,7 @@ dati</a></h2>
 <p style="margin-bottom: 0cm">Specifica che un allarme dovrebbe
 scattare se non inserisci una certa quantità di cibo o farmaci
 entro una determinata finestra temporale.</p>
-<h2 class="western">Scansione Google</h2>
+<h2 class="western">Scansione Google <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Scansiona la data
 matrix sulle confezioni dei sensori Sibionics e sugli applicatori
 Dexcom G7/ONE+ e il codice QR di menu centrale sinistro→Mirror con

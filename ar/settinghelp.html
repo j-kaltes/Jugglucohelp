@@ -21,7 +21,7 @@
 		h2.ctl { font-family: "Mangal"; font-size: 16pt }
 	</style> 
   </head>
- <img src="settings.png" alt="Setttings" style="object-fit:contain; width:15cm; height:auto;">
+ <img src="settings.jpg" alt="Setttings" style="object-fit:contain; width:15cm; height:auto;">
 
 <!--***********************************************************************************-->
 <!--***********************************************************************************-->
@@ -33,8 +33,10 @@
 <p style="margin-bottom: 0in">اختر ما إذا كانت قيم الغلوكوز ستُعرض بوحدة mmol/L أم mg/dL.</p>
 <h2 class="western">صوت NFC</h2>
 <p>يشغّل صوتًا أثناء المسح بالإضافة إلى الاهتزاز.</p>
-<h2 class="western">بدء التطبيق عند المسح</h2>
+<h2 class="western">بدء التطبيق عند المسح <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>إذا كان هذا الخيار محددًا، فسيبدأ هذا التطبيق عند مسح المستشعر عبر NFC حتى لو لم يكن التطبيق ظاهرًا على الشاشة. وإذا كان لدى عدة تطبيقات هذا الإعداد، فسيعرض Android نافذة اختيار لتحديد التطبيق الذي تريد استخدامه. ويبدو أن اختيار تطبيق معيّن لا يعمل جيدًا، كما أن تعيينه ليُختار تلقائيًا في المرة التالية لا يعمل أيضًا. لذلك في هذه الحالة لا يمكنك المسح من دون وجود أحد التطبيقات في المقدمة. إيقاف هذا الخيار في هذا التطبيق قد يجعل من الممكن تشغيل تطبيق آخر بهذه الطريقة.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> قبل المسح عبر NFC اختر NFC من القائمة اليسرى.</blockquote>
+
 <p>إذا كان لديك وصول root، فيمكنك أيضًا تعطيل تشغيل تطبيق Librelink من Abbott عبر NFC (لا يعمل مع Libre 3):</p>
 <p>افتح adb shell أو termux بصلاحيات root، ثم اكتب:</p>
 <p>pm disable com.freestylelibre.app.nl/com.librelink.app.ui.common.NFCScanActivity</p>
@@ -48,11 +50,19 @@
 <p>وقبل الاتصال بخدمة عملاء Abbott، يمكنك إعادة تفعيله عبر:</p>
 <p>pm enable com.freestylelibre.app.nl</p>
 <h2 class="western">إشعار الغلوكوز</h2>
-<p style="margin-bottom: 0in">(كان اسمه سابقًا &quot;<i>Glucose in android status bar</i>&quot;). عند تفعيله، تُعرض قيم الغلوكوز الواردة عبر البلوتوث بهدوء في إشعار وفي شريط حالة Android. وإذا أوقفته، فبدلًا من رقم ستظهر نقطة، ولن يعرض الإشعار إلا نصًا مثل &quot;<i>للاتصال بالمستشعر</i>&quot; أو &quot;<i>لتبادل البيانات</i>&quot;. يفرض Android على التطبيقات التي تبقى عاملة في الخلفية أن يكون لها إشعار مرئي من هذا النوع، وإلا قد يوقفها بسهولة. ولا يوقف Juggluco هذا الإشعار إلا عندما يكون خيار &quot;<i>المستشعر عبر البلوتوث</i>&quot; معطّلًا ولا توجد اتصالات استنساخ.</p>
-<p style="margin-bottom: 0in">في بعض الهواتف الذكية لا تظهر قيمة الغلوكوز في شريط الحالة إلا بعد تغيير إعدادات إشعارات Android. في Realme GT 5G مثلًا يجب الذهاب إلى قائمة التطبيقات-&gt;Juggluco-&gt;إدارة الإشعارات، ثم الضغط على glucoseNotification وإيقاف خيار &quot;الضبط على صامت&quot;. عندها سيظهر خيار &quot;العرض في شريط الحالة&quot; مفعّلًا.</p>
-<p style="margin-bottom: 0in">يمكنك أيضًا الحصول على إشعار Android باختيار <i>إشعار</i> من القائمة الوسطى اليسرى. في هذه الحالة قد يُرسل الإشعار إلى بعض الساعات الذكية إذا كانت مهيأة لذلك. هذا يعمل مع ساعات Garmin، ولا أعلم إن كان يعمل مع غيرها. كما أن التنبيهات تنشئ إشعارات أيضًا.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> (كان اسمه سابقًا &quot;<i>Glucose in android status bar</i>&quot;). عند تفعيله، تُعرض قيم الغلوكوز الواردة عبر البلوتوث بهدوء في إشعار وفي شريط حالة Android. وإذا أوقفته، فبدلًا من رقم ستظهر نقطة، ولن يعرض الإشعار إلا نصًا مثل &quot;<i>للاتصال بالمستشعر</i>&quot; أو &quot;<i>لتبادل البيانات</i>&quot;. يفرض Android على التطبيقات التي تبقى عاملة في الخلفية أن يكون لها إشعار مرئي من هذا النوع، وإلا قد يوقفها بسهولة. ولا يوقف Juggluco هذا الإشعار إلا عندما يكون خيار &quot;<i>المستشعر عبر البلوتوث</i>&quot; معطّلًا ولا توجد اتصالات استنساخ.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> في بعض الهواتف الذكية لا تظهر قيمة الغلوكوز في شريط الحالة إلا بعد تغيير إعدادات إشعارات Android. في Realme GT 5G مثلًا يجب الذهاب إلى قائمة التطبيقات-&gt;Juggluco-&gt;إدارة الإشعارات، ثم الضغط على glucoseNotification وإيقاف خيار &quot;الضبط على صامت&quot;. عندها سيظهر خيار &quot;العرض في شريط الحالة&quot; مفعّلًا.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> يمكنك أيضًا الحصول على إشعار Android باختيار <i>إشعار</i> من القائمة الوسطى اليسرى. في هذه الحالة قد يُرسل الإشعار إلى بعض الساعات الذكية إذا كانت مهيأة لذلك. هذا يعمل مع ساعات Garmin، ولا أعلم إن كان يعمل مع غيرها. كما أن التنبيهات تنشئ إشعارات أيضًا.</p></blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html" onclick="location.href=this.href+'?unit='+unitstr;return false;">الغلوكوز العائم</a></h2>
 <p>عند تشغيل هذا الخيار، تظهر صورة صغيرة تحتوي على قيمة الغلوكوز الحالية باستمرار فوق الشاشة بغض النظر عن التطبيق الموجود في المقدمة. وعند تشغيله للمرة الأولى سيحوّلك النظام إلى قائمة تطبيقات يجب فيها منح Juggluco إذن <b>الظهور فوق التطبيقات الأخرى</b>.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> الحجم والشفافية وقابلية اللمس متاحة فقط على Android؛ ويستخدم iOS صورة داخل صورة.</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/alarmhelp.html">التنبيهات</a></h2>
 <p>اضبط تنبيهات ارتفاع الغلوكوز وانخفاضه، وتنبيه فقدان الإشارة، وإشعار توفر قيمة جديدة.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/labelhelp.html">تسميات الكميات</a></h2>
@@ -61,7 +71,7 @@
 <p>طرق مختلفة لإرسال البيانات من Juggluco إلى تطبيقات أو خوادم أخرى. (أما إرسال البيانات إلى الساعات فاذهب إلى القائمة اليسرى-&gt;الساعة).</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/reminders.html">التذكيرات</a></h2>
 <p style="margin-bottom: 0in">حدّد أن يعمل تنبيه إذا لم تُدخل كمية معيّنة من الطعام أو الدواء خلال فترة زمنية محددة.</p>
-<h2 class="western">مسح Google</h2>
+<h2 class="western">مسح Google <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0in">امسح مصفوفة البيانات الموجودة على عبوات مستشعرات Sibionics وعلى أدوات إدخال Dexcom G7/ONE+، وكذلك رمز QR الموجود في القائمة الوسطى اليسرى→استنساخ، باستخدام <a href="https://developers.google.com/ml-kit/vision/barcode-scanning/code-scanner">ماسح الرموز من Google</a>. وإذا ألغيت تحديد هذا الخيار، فسيُستخدم <a href="https://github.com/zxing/zxing">zXing</a>. في معظم الأجهزة يعمل مسح Google بشكل أفضل، لكنه أحيانًا لا يعمل. وإذا فشل مع ظهور خطأ، فسيُستخدم zXing دائمًا، لكن في بعض الأحيان لا يعمل مسح Google من دون أن يعرض أي خطأ.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/displayhelp.html">العرض</a></h2>
 <p>كل أنواع الإعدادات المتعلقة بكيفية عرض البيانات، من النطاق المستهدف إلى اللغة.</p>

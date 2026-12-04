@@ -22,15 +22,17 @@
 		h2.ctl { font-family: "Mangal"; font-size: 16pt }
 	</style>
 </head>
-<img alt="Налаштування" src="settings.png" style="object-fit:contain; width:15cm;                   height:auto;">
+<img alt="Налаштування" src="settings.jpg" style="object-fit:contain; width:15cm;                   height:auto;">
 <body>
 <h1 class="western">Налашт.</h1>
 <h2 class="western">Одиниця</h2>
 <p style="margin-bottom: 0cm">Виберіть mmol/L або mg/dL для відображення глюкози.</p>
 <h2 class="western">Nfc звук</h2>
 <p>Під час сканування додатково до вібрації відтворювати звук.</p>
-<h2 class="western">Сканування запускає програму</h2>
+<h2 class="western">Сканування запускає програму <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Якщо параметр позначено, програма запускатиметься під час NFC-сканування датчика, навіть коли вона не відкрита. Якщо цей параметр мають кілька програм, Android показує вибір програми. На практиці ні одноразовий вибір, ні призначення типової програми не працюють, тому без програми на передньому плані сканувати не вдається. Вимкнення параметра в цій програмі дає змогу хоча б одній іншій програмі запускатися таким способом.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Перед скануванням через NFC виберіть NFC у лівому меню.</blockquote>
+
 <p>За наявності root-доступу можна також вимкнути запуск програми Abbott LibreLink через NFC; це не працює з Libre 3:</p>
 <p>Отримайте root у adb shell або Termux і введіть:</p>
 <p>pm disable
@@ -47,11 +49,19 @@ com.freestylelibre.app.nl/com.librelink.app.ui.common.ScanSensorActivity</p>
 <p>Перед зверненням до служби підтримки Abbott її можна знову ввімкнути командою:</p>
 <p>pm enable com.freestylelibre.app.nl</p>
 <h2 class="western">Глюкоза в рядку стану android</h2>
-<p style="margin-bottom: 0cm">Раніше параметр називався «<i>Глюкоза в рядку стану Android</i>». Коли його ввімкнено, потокові значення глюкози, отримані через Bluetooth, беззвучно показуються у сповіщенні й рядку стану Android. Якщо вимкнути, замість числа показується крапка, а сповіщення містить лише текст «<i>Для з’єднання з датчиком</i>» або «<i>Для обміну даними</i>». Android вимагає видимого сповіщення від програми, яка постійно працює у фоні, інакше легко зупиняє її. Juggluco вимикає сповіщення лише тоді, коли параметр «<i>Датчик через Bluetooth</i>» вимкнено й немає дзеркальних з’єднань.</p>
-<p style="margin-bottom: 0cm">На деяких смартфонах значення глюкози з’являється в рядку стану лише після зміни параметрів сповіщень Android. Наприклад, на Realme GT 5G потрібно відкрити список програм→Juggluco→Керування сповіщеннями, вибрати glucoseNotification і вимкнути «Без звуку». Після цього «Показувати в рядку стану» буде ввімкнено.</p>
-<p style="margin-bottom: 0cm">Сповіщення Android також можна створити, вибравши <i>Повідомити</i> у лівому середньому меню. У такому разі сповіщення може надсилатися на деякі розумні годинники, якщо це налаштовано. Це працює з Garmin; щодо інших годинників невідомо. Сигнали також створюють сповіщення.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Раніше параметр називався «<i>Глюкоза в рядку стану Android</i>». Коли його ввімкнено, потокові значення глюкози, отримані через Bluetooth, беззвучно показуються у сповіщенні й рядку стану Android. Якщо вимкнути, замість числа показується крапка, а сповіщення містить лише текст «<i>Для з’єднання з датчиком</i>» або «<i>Для обміну даними</i>». Android вимагає видимого сповіщення від програми, яка постійно працює у фоні, інакше легко зупиняє її. Juggluco вимикає сповіщення лише тоді, коли параметр «<i>Датчик через Bluetooth</i>» вимкнено й немає дзеркальних з’єднань.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> На деяких смартфонах значення глюкози з’являється в рядку стану лише після зміни параметрів сповіщень Android. Наприклад, на Realme GT 5G потрібно відкрити список програм→Juggluco→Керування сповіщеннями, вибрати glucoseNotification і вимкнути «Без звуку». Після цього «Показувати в рядку стану» буде ввімкнено.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Сповіщення Android також можна створити, вибравши <i>Повідомити</i> у лівому середньому меню. У такому разі сповіщення може надсилатися на деякі розумні годинники, якщо це налаштовано. Це працює з Garmin; щодо інших годинників невідомо. Сигнали також створюють сповіщення.</p></blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html" onclick="location.href=this.href+'?unit='+unitstr;return false;">Плав. глюкоза</a></h2>
 <p>Коли параметр увімкнено, невелике вікно з поточним значенням глюкози постійно присутнє на екрані незалежно від активної програми. Під час першого ввімкнення відкривається список програм, де Juggluco потрібно надати дозвіл <b>показувати поверх інших програм</b>.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Розмір, прозорість і дотик доступні лише в Android; iOS використовує режим «картинка в картинці».</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/alarmhelp.html">Тривоги</a></h2>
 <p>Налаштування сигналів високої й низької глюкози, втрати зв’язку та сповіщення про відновлення значення.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/labelhelp.html">Числові етикетки</a></h2>
@@ -60,7 +70,7 @@ com.freestylelibre.app.nl/com.librelink.app.ui.common.ScanSensorActivity</p>
 <p>Різні способи надсилання даних із Juggluco до інших програм або серверів. Для передавання на годинники відкрийте ліве меню→Дивитися.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/reminders.html">Нагадування</a></h2>
 <p style="margin-bottom: 0cm">Налаштуйте сигнал, якщо протягом заданого проміжку часу не введено певну кількість їжі або ліків.</p>
-<h2 class="western">Сканування Google</h2>
+<h2 class="western">Сканування Google <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Сканувати матричні коди на упаковках датчиків Sibionics, аплікаторах Dexcom G7/ONE+ і QR-коди з лівого середнього меню→Клон за допомогою <a href="https://developers.google.com/ml-kit/vision/barcode-scanning/code-scanner">сканера кодів Google</a>. Якщо параметр не позначено, використовується <a href="https://github.com/zxing/zxing">ZXing</a>
 . На більшості пристроїв сканер Google працює краще, але іноді не працює. Якщо він повертає помилку, завжди використовується ZXing, однак іноді сканер Google просто не дає результату без повідомлення про помилку.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/displayhelp.html">Дисплей</a></h2>

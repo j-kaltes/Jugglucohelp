@@ -16,10 +16,12 @@
 		pre { background: transparent; font-family: "Liberation Mono", monospace }
 	</style>
 </head>
- <img src="webserver.png" alt="Webserver" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="webserver.jpg" alt="Webserver" style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="az-AZ" dir="ltr">
 <h1>Veb-server</h1>
 <p>Juggluco-da başqa tətbiqlərin ondan qlükoza göstəricilərini almasına imkan verən daxili veb-server var. Bu server xDrip üçün saat tətbiqləri və bəzi Nightscout tətbiqləri ilə işləyir.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Veb-server yalnız Juggluco ön planda və ekran açıq olduqda işləyir.</blockquote>
+
 <p>xDrip veb-serveri üçün hazırlanmış tətbiqlərdən istifadə etmək nisbətən asandır. Sadəcə <b>Aktiv</b> seçimini işarələyin. Bundan sonra həmin tətbiqlər qlükoza göstəricilərini <code>127.0.0.1</code> ünvanının <code>17580</code> portundan ala bilər. Nightscout serverinin URL-si: <code>http://127.0.0.1:17580</code>.</p>
 <p>Bəzi Nightscout izləyici tətbiqləri də bu serverlə işləyir. <i>Yalnız yerli</i> seçimi söndürülübsə, xDrip, Diabox, Windows üçün <a href="https://github.com/dabear/FloatingGlucose/releases">Floating Glucose</a> və Windows, Linux və macOS üçün <a href="https://github.com/kashamalasha/nightscout-widget-electron">Owlet</a> vidceti HTTP ilə qoşula bilər. macOS-da App Store-da olan Nightscout Menu Bar, Gluco Status və Gluco Tracker də belə işləyir. iOS üçün <a href="https://github.com/someoneAnyone/Nightscouter">Nightscouter</a>, <a href="https://github.com/jonfawcett/LoopFollow">LoopFollow</a> və iOS/watchOS üçün <a href="https://github.com/nightscout/nightguard">Nightguard</a> da yalnız HTTP tələb edir.</p>
 <p>Juggluco-ya internet üzərindən qoşulmaq istəyirsinizsə, modeminizdə port yönləndirməsini tənzimləməlisiniz. Daha ətraflı:</p>

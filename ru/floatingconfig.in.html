@@ -2,18 +2,28 @@
 <html>
 <head><meta http-equiv="content-type" content="text/html; charset=utf-8"/><title>Плавающее значение глюкозы</title>
 <style type="text/css">body { font-family: sans-serif; } p { line-height:115%; margin-bottom:0.25cm; } code { font-family:monospace; }</style></head>
-<img src="floatingglucoseconfig.png" alt="Плавающее значение глюкозы" style="object-fit:contain; width:15cm; height:auto;">
+<img src="floatingglucoseconfig.jpg" alt="Плавающее значение глюкозы" style="object-fit:contain; width:15cm; height:auto;">
 <body lang="ru-RU" dir="ltr"><h1>Плавающее значение глюкозы</h1>
-<p>Здесь можно настроить размер шрифта, цвет переднего плана и цвет фона плавающего значения глюкозы.</p>
-<p><b>Доступно для касания</b>: если включено, плавающее значение можно перемещать пальцем и уменьшать долгим нажатием без перемещения. Если выключено, касания передаются окну под плавающим значением, так что можно пользоваться приложением под ним. Сделать плавающее значение недоступным для касания можно также двойным касанием.</p>
-<p><b>Прозрачный</b>: невидимый фон.</p>
+<p>Здесь можно настроить размер шрифта <sup><small><font face="monospace">[Android]</font></small></sup>, цвет переднего плана и цвет фона плавающего значения глюкозы.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Размер, прозрачность и доступность для касания доступны только в Android; iOS использует режим «картинка в картинке».</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Доступно для касания</b>: если включено, плавающее значение можно перемещать пальцем и уменьшать долгим нажатием без перемещения. Если выключено, касания передаются окну под плавающим значением, так что можно пользоваться приложением под ним. Сделать плавающее значение недоступным для касания можно также двойным касанием.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Прозрачный</b>: невидимый фон.</p>
 <p><b>Поверх</b>: сохранять плавающее значение видимым даже когда Juggluco находится на переднем плане.</p>
 <p><b>Время</b>: отметка времени значения глюкозы.</p>
 <p><b>Активно</b>: включить.</p>
 <p>Включить и выключить плавающее значение можно через левое среднее меню→<b>Плав. глюк.</b>.</p>
-<p>Перейти в Juggluco можно касанием стороны со стрелкой плавающего значения. Двойное касание стороны со значением глюкозы делает плавающее значение недоступным для касаний. Долгое нажатие на сторону со значением глюкозы оставляет только маленькое значение, чтобы можно было взаимодействовать с тем, что находится под ним; касание маленького отображения снова увеличивает его. Перемещение при касании стороны со значением глюкозы перемещает плавающее значение.</p>
-<p>Для отображения поверх других приложений Juggluco нужно специальное разрешение. На Wear OS, а также Android Automotive, это разрешение нужно дать через adb:</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Перейти в Juggluco можно касанием стороны со стрелкой плавающего значения. Двойное касание стороны со значением глюкозы делает плавающее значение недоступным для касаний. Долгое нажатие на сторону со значением глюкозы оставляет только маленькое значение, чтобы можно было взаимодействовать с тем, что находится под ним; касание маленького отображения снова увеличивает его. Перемещение при касании стороны со значением глюкозы перемещает плавающее значение.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Для отображения поверх других приложений Juggluco нужно специальное разрешение. На Wear OS, а также Android Automotive, это разрешение нужно дать через adb:</p></blockquote>
+
 <p><code>adb shell pm grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW</code></p>
-<p>На некоторых часах, например TicWatch Pro, его также можно разрешить через Android/WearOS settings→Apps &amp; notifications→App info→Juggluco→Advanced→Display over other apps.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> На некоторых часах, например TicWatch Pro, его также можно разрешить через Android/WearOS settings→Apps &amp; notifications→App info→Juggluco→Advanced→Display over other apps.</p></blockquote>
+
 </body>
 </html>

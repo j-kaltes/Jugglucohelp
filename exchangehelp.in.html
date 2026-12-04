@@ -15,21 +15,23 @@
 		h2.ctl { font-family: "Mangal"; font-size: 16pt }
 	</style>
 </head>
-<img src="dataexchange.png" alt="Exchange data" style="object-fit:contain; width:15cm; height:auto;">
+<img src="dataexchange.jpg" alt="Exchange data" style="object-fit:contain; width:15cm; height:auto;">
 <body lang="en-US" dir="ltr"><h1>Exchange data</h1>
-<h2 class="western">Health Connect</h2>
+<h2 class="western">Health Connect <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Send minutely glucose values to <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata">Health
 Connect</a>. You can give other apps access to these glucose values,
 for example <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.fitness">Google
 Fit</a>. Other apps can in turn access that data from <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.fitness">Google
 Fit</a>.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco uses Apple Health instead of Health Connect.</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/activities.html">Activities</a></h2>
-<p>Configure Juggluco to read activity data from Health Connect.</p>
+<p>Configure Juggluco to read activity data from Health Connect <sup><small><font face="monospace">[Android]</font></small></sup> / Apple Health <sup><small><font face="monospace">[iOS]</font></small></sup>.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/libreview.html">Libreview</a></h2>
 <p>Connect with Libreview to send Freestyle Libre 2 and 3 glucose
 values and amounts to Libreview and to get the account id used during
 Freestyle Libre 3 sensor activation. Touch to change settings.</p>
-<h2 class="western">Patched Libre</h2>
+<h2 class="western">Patched Libre <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>There is nothing wrong with the Patched Libre broadcast itself,
 but xDrip modifies the values when it receives them from the Patched
 Libre broadcast. Because users only use this broadcast this way, I
@@ -37,7 +39,7 @@ planned to remove the broadcast.</p>
 <p>xDrip doesn’t modify values when it receives glucose values from
 the EverSense broadcast or if the web server in Juggluco is used as a
 Nightscout data source.</p>
-<h2 class="western"><a name="eversense"></a>EverSense</h2>
+<h2 class="western"><a name="eversense"></a>EverSense <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Yet another glucose broadcast. It can be used to send every minute
 a glucose value to xDrip. In xDrip you need to set “<i>640G/EverSense</i>”
 as the <i>Hardware Data Source</i>. 
@@ -57,13 +59,13 @@ readingNearTimeStamp(startTime, margin);<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}</p>
 <p>The advantage over the Patched Libre broadcast is, that xDrip
 doesn’t transform the glucose values in some unspecified manner.</p>
-<h2 class="western">xDrip broadcast</h2>
+<h2 class="western">xDrip broadcast <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Send the same broadcast as xDrip's &quot;Settings → Inter-app
 settings → Broadcast locally&quot;. Apps like AndroidAPS listen to
 it. Unlike the original xDrip broadcast which was broadcast every 5
 minutes, Juggluco broadcasts this broadcast every minute when the
 sensor sends a glucose value every minute.</p>
-<h2 class="western">Glucodata broadcast</h2>
+<h2 class="western">Glucodata broadcast <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>A new broadcast that has the same function as the xDrip broadcast.
 A simple example app that writes received glucose values to logcat
 you can find here: <a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Glucose
@@ -75,6 +77,8 @@ the apps you want to send this broadcast to.</p>
 server</a></h2>
 <p>Web server that can be used with xDrip watches and some Nightscout
 apps. Previously called xDrip webserver.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> The web server works only while Juggluco is in the foreground and the screen is on.</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/NightPost.html">Uploader</a></h2>
 <p>Upload to a Nightscout server.</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/connectionoverview.html">Mirror/Clone</a></h2>

@@ -10,10 +10,12 @@
         h1, h2, h3 { margin-top: 1em; }
       </style>
 </head>
- <img src="webserver.png" alt="Webserver" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="webserver.jpg" alt="Webserver" style="object-fit:contain; width:15cm;                   height:auto;">
 <body dir="ltr" lang="es">
 <h1>Servidor web</h1>
 <p>Juggluco incluye un servidor web con el que otras apps pueden recibir valores de glucosa desde Juggluco. Puede usarse con relojes xDrip y con algunas apps Nightscout.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> El servidor web solo funciona con Juggluco en primer plano y la pantalla encendida.</blockquote>
+
 <p>Las apps diseñadas para usar el servidor web de xDrip suelen ser fáciles de configurar: basta con activar <i>Activo</i>. Después pueden recibir glucosa desde <code>localhost</code> en el puerto <code>17580</code>. URL de servidor Nightscout: <code><a href="http://127.0.0.1:17580">http://127.0.0.1:17580</a></code>.</p>
 <p>Algunos seguidores de Nightscout también pueden usarlo. xDrip, Diabox, una app de <a href="https://github.com/dabear/FloatingGlucose/releases">glucosa flotante para Windows</a> y el widget <a href="https://github.com/kashamalasha/nightscout-widget-electron">Owlet</a> para Windows, Linux y macOS pueden funcionar por HTTP si <i>Solo local</i> no está activado. En macOS también ocurre con Nightscout Menu Bar, Gluco Status y Gluco Tracker. <a href="https://github.com/someoneAnyone/Nightscouter">Nightscouter</a> y <a href="https://github.com/jonfawcett/LoopFollow">LoopFollow</a> para iOS, y <a href="https://github.com/nightscout/nightguard">Nightguard</a> para iOS y WatchOS, también pueden usarlo por HTTP.</p>
 <p>Si quieres acceder a Juggluco desde Internet, debes reenviar un puerto en tu módem o router. Consulta, por ejemplo, estas referencias o la ayuda de <i>Clon → Añadir conexión</i>.</p>

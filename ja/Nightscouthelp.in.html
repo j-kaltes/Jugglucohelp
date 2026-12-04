@@ -16,9 +16,11 @@
 		pre { font-family: "Liberation Mono", monospace; background: transparent }
 	</style>
 </head>
- <img src="webserver.png" alt="Webserver" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="webserver.jpg" alt="Webserver" style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="ja" dir="ltr"><h1 class="western">Web サーバー</h1>
 <p style="line-height: 100%; margin-bottom: 0in">Juggluco は、他のアプリが Juggluco から血糖値を受信できる Web サーバーを内蔵しています。xDrip ウォッチや一部の Nightscout アプリで使用できます。</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Web サーバーは Juggluco がフォアグラウンドにあり、画面がオンのときだけ動作します。</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in">xDrip Web サーバーを使用するように作られたアプリの利用は比較的簡単です。有効をチェックするだけです。その後、127.0.0.1 のポート 17580 で血糖値を受信できます。Nightscout サーバー URL: http://127.0.0.1:17580
 </p>
 <p style="line-height: 100%; margin-bottom: 0in">また、一部の Nightscout フォロワーもこれを使用できます。「<i>local only</i>」が設定されていない場合、xDrip、Diabox、<a href="https://github.com/dabear/FloatingGlucose/releases">Windows Floating Glucose</a> アプリ、Windows、Linux、macOS のウィジェット (<a href="https://github.com/kashamalasha/nightscout-widget-electron">Owlet</a>) を http で使用できます。MacOS では Nightscout Menu Bar、Gluco Status、Gluco Tracker (すべて Apple Store 内) でも同様です。<a href="https://github.com/someoneAnyone/Nightscouter">Nightscouter</a>、<a href="https://github.com/jonfawcett/LoopFollow">LoopFollow</a> (IOS)、<a href="https://github.com/nightscout/nightguard">Nightguard</a> (IOS と WatchOS) でも http のみが必要です。</p>

@@ -121,38 +121,46 @@ function setbaseurl(){
    setbaseurl();
    </script> 
 </head>
- <img src="floatingglucoseconfig.png"  style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="floatingglucoseconfig.jpg"  style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="en-US" dir="ltr"><p><a href="https://www.juggluco.nl/Jugglucohelp/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/floatingconfig.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/floatingconfig.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/floatingconfig.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/floatingconfig.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/floatingconfig.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/floatingconfig.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/floatingconfig.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/floatingconfig.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/floatingconfig.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/floatingconfig.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/floatingconfig.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/floatingconfig.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/floatingconfig.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/floatingconfig.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/floatingconfig.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/floatingconfig.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/floatingconfig.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/floatingconfig.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">Floating glucose</h1>
-<p>Here you can set the font size and foreground and background color
+<p>Here you can set the font size <sup><small><font face="monospace">[Android]</font></small></sup> and foreground and background color
 of the floating glucose. 
 </p>
-<p><b>Touchable</b>: when set you can move the floating glucose with
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> The Size, Transparent and Touchable options are Android-only; on iOS floating glucose uses Picture in Picture.</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Touchable</b>: when set you can move the floating glucose with
 your finger and make it small by long pressing it (without moving). When
 touchable is unset, touch input goes to the window beneath the
 floating glucose, so you can use the app under the floating glucose.
 You can also make the floating glucose untouchable by <b>double
-tapping</b> it.</p>
-<p><b>Transparent:</b> background invisible.</p>
+tapping</b> it.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Transparent:</b> background invisible.</p>
 <p><b>Above</b>: keep the floating glucose visible even when Juggluco is in the foreground.</p>
 <p><b>Time</b>: timestamp of the glucose value.</p>
 <p><b>Active</b>: turn it on.</p>
 <p>You can turn on and off Floating glucose with left middle
 menu-&gt;Float. 
 </p>
-<p>You can switch to Juggluco by tapping the <b>arrow side</b> of the
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> You can switch to Juggluco by tapping the <b>arrow side</b> of the
 floating glucose. Double tapping the glucose value side results in
 the floating glucose becoming untouchable. <b>Long pressing</b> the
 glucose value results in the display of only a small glucose value so
 you can interact with what is underneath, tapping the small display
 enlarges it again. Moving while touching the glucose value side,
-<b>moves</b> the floating glucose.</p>
-<p>To display over other apps Juggluco needs a special permission. On
+<b>moves</b> the floating glucose.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> To display over other apps Juggluco needs a special permission. On
 WearOS and also Android Automotive you need to use adb to give this
 permission:</p>
 <p style="margin-bottom: 0in"><b>adb shell pm grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW</b></p>
-<p style="background: transparent">On some watches (for example
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="background: transparent"><sup><small><font face="monospace">[Android]</font></small></sup> On some watches (for example
 TicWatch Pro), you can also allow it with: Android/WearOS
 settings-&gt;Apps &amp; notifications-&gt; App
-info-&gt;Juggluco-&gt;Advanced-&gt;Display over other apps.</p>
+info-&gt;Juggluco-&gt;Advanced-&gt;Display over other apps.</p></blockquote>
+
 </body>
 </html>

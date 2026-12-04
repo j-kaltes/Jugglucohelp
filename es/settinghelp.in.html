@@ -9,15 +9,17 @@
     code, pre { white-space: pre-wrap; }
   </style>
 </head>
- <img src="settings.png" alt="Setttings" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="settings.jpg" alt="Setttings" style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="es" dir="ltr">
 <h1>Ajustes</h1>
 <h2>Unidad</h2>
 <p>Selecciona si los valores de glucosa deben mostrarse en mmol/L o en mg/dL.</p>
 <h2>Sonido NFC</h2>
 <p>Emite un sonido durante el escaneo, además de la vibración.</p>
-<h2>Escanear inicia la app</h2>
+<h2>Escanear inicia la app <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Si esta opción está activada, la app se iniciará cuando escanees un sensor por NFC, aunque Juggluco no esté visible. Si varias apps tienen activado este comportamiento, Android mostrará un selector para elegir qué app quieres usar. En la práctica, a veces elegir una no funciona y tampoco sirve marcarla para usarla la próxima vez. En ese caso no podrás escanear sin una app en primer plano. Si desactivas esta opción en Juggluco, al menos puede ser posible que otra app sí se active de esta forma.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Antes de escanear por NFC, selecciona NFC en el menú izquierdo.</blockquote>
+
 <p>Si tienes acceso root, también puedes desactivar la activación por NFC de la app LibreLink de Abbott (no funciona con Libre 3). Hazte root en <code>adb shell</code> o <code>termux</code> y escribe:</p>
 <pre>pm disable com.freestylelibre.app.nl/com.librelink.app.ui.common.NFCScanActivity</pre>
 <p>En LibreLink 2.7.1 y versiones anteriores había que usar:</p>
@@ -30,11 +32,19 @@
 <p>Antes de llamar al servicio de atención de Abbott, puedes volver a activarla con:</p>
 <pre>pm enable com.freestylelibre.app.nl</pre>
 <h2>Notificación de glucosa</h2>
-<p>Antes se llamaba <i>Glucosa en la barra de estado de Android</i>. Si está activada, los valores de glucosa que llegan por Bluetooth se muestran discretamente en una notificación y en la barra de estado de Android. Si la desactivas, en vez de un número se muestra un punto, y la notificación no dirá más que <i>Conectar con sensor</i> o <i>Intercambiar datos</i>. Android obliga a que una app que permanece funcionando en segundo plano tenga una notificación visible; de lo contrario la detiene con facilidad. Juggluco solo desactiva la notificación cuando <i>Sensor por Bluetooth</i> está desactivado y no hay conexiones de <i>Clon</i>.</p>
-<p>En algunos teléfonos, el valor de glucosa solo se muestra en la barra de estado de Android después de cambiar también los ajustes de notificaciones de Android. En un Realme GT 5G, por ejemplo, tienes que ir a lista de apps → Juggluco → gestionar notificaciones, tocar <i>glucoseNotification</i> y desactivar <i>Set to Silent</i>. Entonces aparecerá activado <i>Mostrar en la barra de estado</i>.</p>
-<p>También puedes recibir una notificación de Android seleccionando <i>Notificar</i> en el menú central izquierdo. En ese caso la notificación puede enviarse a algunos relojes inteligentes, si están configurados para ello. Esto funciona con relojes Garmin; no sé si funciona con otros. Las alarmas también generan notificaciones.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Antes se llamaba <i>Glucosa en la barra de estado de Android</i>. Si está activada, los valores de glucosa que llegan por Bluetooth se muestran discretamente en una notificación y en la barra de estado de Android. Si la desactivas, en vez de un número se muestra un punto, y la notificación no dirá más que <i>Conectar con sensor</i> o <i>Intercambiar datos</i>. Android obliga a que una app que permanece funcionando en segundo plano tenga una notificación visible; de lo contrario la detiene con facilidad. Juggluco solo desactiva la notificación cuando <i>Sensor por Bluetooth</i> está desactivado y no hay conexiones de <i>Clon</i>.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> En algunos teléfonos, el valor de glucosa solo se muestra en la barra de estado de Android después de cambiar también los ajustes de notificaciones de Android. En un Realme GT 5G, por ejemplo, tienes que ir a lista de apps → Juggluco → gestionar notificaciones, tocar <i>glucoseNotification</i> y desactivar <i>Set to Silent</i>. Entonces aparecerá activado <i>Mostrar en la barra de estado</i>.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> También puedes recibir una notificación de Android seleccionando <i>Notificar</i> en el menú central izquierdo. En ese caso la notificación puede enviarse a algunos relojes inteligentes, si están configurados para ello. Esto funciona con relojes Garmin; no sé si funciona con otros. Las alarmas también generan notificaciones.</p></blockquote>
+
 <h2>Glucosa flotante</h2>
 <p>Cuando activas esta opción, aparece constantemente en la pantalla una pequeña imagen con el valor actual de glucosa, independientemente de qué app esté en primer plano. La primera vez que la actives, Android te llevará a una lista de apps donde debes conceder a Juggluco permiso para <i>mostrarse sobre otras apps</i>.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Tamaño, Transparente y Tocable solo están disponibles en Android; iOS usa imagen dentro de imagen para la glucosa flotante.</blockquote>
+
 <h2>Alarmas</h2>
 <p>Configura las alarmas de glucosa alta y baja, la alarma por pérdida de señal y la notificación de valor disponible.</p>
 <h2>Etiquetas numéricas</h2>
@@ -43,7 +53,7 @@
 <p>Diferentes formas de enviar datos de Juggluco a otras apps o servidores. Para enviar datos a relojes, ve a menú izquierdo → <i>Reloj</i>.</p>
 <h2>Recordatorios</h2>
 <p>Permite indicar que debe sonar una alarma si no has introducido cierta cantidad de comida o medicación dentro de un determinado intervalo de tiempo.</p>
-<h2>Escaneo de Google</h2>
+<h2>Escaneo de Google <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Escanea la matriz de datos de los envases de sensores Sibionics y de los aplicadores Dexcom G7/ONE+, así como el código QR del menú central izquierdo → <i>Clon</i>, con el escáner de códigos de Google. Si esta opción está desactivada, se usa zXing. En la mayoría de los dispositivos el escaneo de Google funciona mejor, pero a veces no funciona. Cuando falla con un error, siempre se usa zXing, pero a veces el escaneo de Google simplemente no funciona sin devolver un error.</p>
 <h2>Pantalla</h2>
 <p>Todo tipo de ajustes relacionados con la forma en que se muestran los datos, desde el rango objetivo hasta el idioma.</p>

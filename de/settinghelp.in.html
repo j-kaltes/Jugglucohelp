@@ -19,7 +19,7 @@
 		h2.ctl { font-family: "Mangal"; font-size: 16pt }
 	</style>
 </head>
- <img src="settings.png" alt="Setttings" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="settings.jpg" alt="Setttings" style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="de-DE" dir="ltr"><h1 class="western" align="left">Einstellungen</h1>
 <h2 class="western" align="left">Einheit</h2>
 <p align="left" style="margin-bottom: 0in">Wählen Sie, ob die
@@ -27,7 +27,7 @@ Glukosewerte in mmol/L oder mg/dL angegeben werden sollen.</p>
 <h2 class="western" align="left">Nfc-Ton</h2>
 <p align="left">Erzeugen Sie beim Scannen zusätzlich zur Vibration
 einen Ton.</p>
-<h2 class="western" align="left">Scannen startet App</h2>
+<h2 class="western" align="left">Scannen startet App <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p align="left">Wenn diese Option aktiviert ist, wird diese App
 gestartet, wenn Sie einen Sensor über NFC scannen, auch wenn diese
 App nicht angezeigt wird. Wenn mehrere Apps diese Einstellung haben,
@@ -38,6 +38,8 @@ werden soll, auch nicht. In diesem Fall können Sie also nicht
 scannen, ohne dass eine App im Vordergrund ist. Wenn man das in
 dieser App ausschaltet, kann zumindest eine App auf diese Weise
 aktiviert werden.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Vor dem NFC-Scan zuerst NFC im linken Menü auswählen.</blockquote>
+
 <p align="left">Wenn Sie Root-Zugriff haben, können Sie auch die
 NFC-Aktivierung von Abbotts Librelink-App deaktivieren (funktioniert
 nicht mit Libre3).</p>
@@ -68,20 +70,24 @@ gesamte App deaktivieren:</p>
 aktivieren Sie ihn erneut mit:</p>
 <p align="left">pm enable com.freestylelibre.app.de</p>
 <h2 class="western" align="left">Glukosebenachrichtigung</h2>
-<p align="left" style="margin-bottom: 0in">(Früher &quot;<i>Glukose
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p align="left" style="margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> (Früher &quot;<i>Glukose
 in der Statusleiste von Android&quot;</i> genannt). Wenn die
 Glukosewerte über Bluetooth gestreamt werden, werden sie in einer
 Benachrichtigung und in der Android-Statusleiste angezeigt. Auf
 einigen Smartphones wird der Glukosewert nur in der
 Android-Statusleiste angezeigt, nachdem man die
-Benachrichtigungseinstellungen des Androiden geändert hat.</p>
-<p style="margin-bottom: 0in">Sie können auch eine
+Benachrichtigungseinstellungen des Androiden geändert hat.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> Sie können auch eine
 Android-Benachrichtigung erhalten, indem Sie im linken mittleren Menü
 <i>Benachrichtigen</i> auswählen. In diesem Fall wird die
 Benachrichtigung an einige Smartwatches gesendet, wenn dies so
 konfiguriert ist. Das funktioniert mit Garmin-Uhren, ich weiß nicht,
 ob es mit anderen funktioniert. Alarme generieren auch
-Benachrichtigungen.</p>
+Benachrichtigungen.</p></blockquote>
+
 <h2 class="western">Schwebende Glukose</h2>
 <p style="margin-bottom: 0in">Wenn Sie diese einschalten, wird
 unabhängig davon, welche App im Vordergrund ist, ständig ein
@@ -89,6 +95,8 @@ kleines Bild mit dem aktuellen Glukosewert auf dem Bildschirm
 angezeigt. Wenn Sie es das erste Mal einschalten, werden Sie zu einer
 Liste von Apps weitergeleitet, in denen Sie Juggluco die Erlaubnis
 geben müssen, <b>über anderen Apps angezeigt</b> zu werden.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Größe, Transparent und Berührbar gibt es nur unter Android; iOS verwendet Bild-in-Bild für schwebende Glukose.</blockquote>
+
 <h2 class="western" align="left"><b>Alarme</b></h2>
 <p align="left">Stellen Sie Alarme für hohen und niedrigen
 Glukosewert, Signalverlustalarm und Benachrichtigung über
@@ -110,7 +118,7 @@ Uhren-App gesendet.</p>
 Alarm ausgelöst werden soll, wenn Sie eine bestimmte Menge an
 Lebensmitteln oder Medikamenten nicht innerhalb einer bestimmten
 Zeitspanne eingegeben haben.</p>
-<h2 class="western">Google-Scan</h2>
+<h2 class="western">Google-Scan <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0in"><span lang="de-DE">Wenn
 aktiviert, scannt Juggluco die Datenmatrix auf Sibionics
 -Sensorpaketen und Dexcom G7/ONE+-Applikatoren sowie den QR-Code im

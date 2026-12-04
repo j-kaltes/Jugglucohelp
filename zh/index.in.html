@@ -46,7 +46,7 @@ footer { margin-top: 2rem; font-size: .85rem; opacity: .7; }
       <span class="desc">Juggluco 由 Jaap Korthals Altes 编写 除了标准的安卓库，还使用了以下内容： Abbott FreeStyle Libre 传感器的 NFC 和蓝牙命令以及 FreeStyle Libre 传感器的解释算法。</span>
     </li>
     <li>
-      <a href="battery.html">保持运行</a>
+      <a href="battery.html">保持运行</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">通常，当安卓设备未使用时，它会进入省电模式以减少能耗。如果您需要通过蓝牙或TCP/IP可靠地接收葡萄糖值，您需要为Juggluco关闭电池优化。许多设备有额外的电池优化、后台活动和开机启动设置，需要更改。您可以在安卓设置-&gt;电池下找到它们。参见 https://dontkillmyapp.com 。 在使用Watch 4或5时，您必须在Galaxy Wearable配套应用中 允许后台活动 ，在手表设置-&gt;应用-&gt;Juggluco中。</span>
     </li>
     <li>
@@ -98,7 +98,7 @@ footer { margin-top: 2rem; font-size: .85rem; opacity: .7; }
       <span class="desc">选择报警或通知的铃声以及持续多少秒。 （几）分钟不连续报警 ：如果低或高血糖水平持续，报警不会立即再次响起。您可以指定如果条件持续，多少分钟后应再次生成报警。 声音 ：发出声音。 默认声音 ：使用默认声音。 选择声音 ：选择一个铃声。在一些三星手机上，预装的铃声选择器应用程序会崩溃，因此您必须安装一个不同的铃声应用程序，该应用程序可以被其他应用程序使用，例如： https://play.google.com/store/apps/details?id=com.centralparkapps.ringo.</span>
     </li>
     <li>
-      <a href="disturbhelp.html">" 勿扰模式 "响铃</a>
+      <a href="disturbhelp.html">" 勿扰模式 "响铃</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">在某些设备上，铃声在" 勿扰模式 "下不会响。通过" 勿扰响铃 "，您可以指定是否应在警报响起前关闭" 勿扰模式 "。 警告：如果在 "勿扰模式" 下按 "播放" 时报警能正常响，则不要设置 "勿扰响铃" 。（勿扰响铃原理是关闭勿扰模式再响铃，"勿扰模式"无法自动关闭我也没能理解，应该是我翻译错了。）设置了"勿扰响铃"后，Juggluco在警报响起时会先关闭 "勿扰模式" 再播放闹钟。它不会再次打开 "勿扰模式" ，因为这样做会导致一个意外的副作用，即根据设定的时间表，" 勿扰模式 "无法自动关闭。</span>
     </li>
     <li>
@@ -186,23 +186,23 @@ footer { margin-top: 2rem; font-size: .85rem; opacity: .7; }
       <span class="desc">手表直接连接传感器 ：此选项使手表与传感器直接连接。仅在手表和手机同步时可更改此设置。使用“镜像 -&gt; 同步并重新初始化”在手机和手表上同步手表和手机。 初始化手表应用程序 ：在手表上安装Juggluco(Wear Os版)并运行后，需要按下此按钮。 恢复默认 ：将连接设置为其默认值。它包括左侧菜单 -&gt; 镜像 （手表上）和左中部菜单 -&gt; 镜像（手机上）中更改的设置。它包括诸如“仅激活”和“扫描”之类的设置。如果因淋浴或睡眠时不慎更改了设置，则可以按下此按钮。</span>
     </li>
     <li>
-      <a href="notificationpermission.html">通知</a>
+      <a href="notificationpermission.html">通知</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">除非 Juggluco 与 Freestyle Libre 0 传感器一起使用，否则 Juggluco 必须在后台保持活动状态，以便每分钟通过蓝牙直接从传感器或通过网络连接接收一次血糖读数。为了防止应用程序被安卓杀死，安卓要求应用程序显示通知，以便用户知道应用程序在后台存在。文本“连接传感器”或“交换数据”描述了 Juggluco 为什么必须在后台保持活动状态。 Juggluco 还使用通知来显示当前血糖值和变化方向箭头。</span>
     </li>
     <li>
-      <a href="locationpermission.html">Location</a>
+      <a href="locationpermission.html">Location</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">以前，Juggluco 需要位置权限来找到 FreeStyle Libre 2 传感器的蓝牙设备地址。现在 Juggluco 在大多数设备上使用另一种方法来获取设备地址，不再需要位置权限。 Juggluco 仍然在 Android 6、7 和 7.1 上使用旧方法，因此仍然需要位置权限。</span>
     </li>
     <li>
-      <a href="nearbypermission.html">附近设备权限</a>
+      <a href="nearbypermission.html">附近设备权限</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">Juggluco 需要附近设备权限才能通过蓝牙从 Freestyle Libre 2 和 3 传感器接收血糖值。如果 Juggluco 从另一部手机或手表上运行的 Juggluco 接收这些血糖值，Juggluco 就不需要这个权限。 对于手表，Juggluco 通过该手表的配套应用连接，因此 Juggluco 本身不需要这个权限就可以连接到手表。</span>
     </li>
     <li>
-      <a href="flashpermission.html">Flash</a>
+      <a href="flashpermission.html">Flash</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">有人说，使用手机的闪光灯需要相机权限。以前的版本的Juggluco会要求这个权限。但在我们测试的手机上，这个权限其实不是必须的，现在Juggluco不再要求这个权限了。如果你发现闪光灯不能用，或者使用闪光灯时手机出现问题，可以尝试打开这个权限。 如果不需要，你可以在Juggluco的设置里关闭这个权限。</span>
     </li>
     <li>
-      <a href="healthpermission.html">写入 血糖 的权限</a>
+      <a href="healthpermission.html">写入 血糖 的权限</a> <sup><small><font face="monospace">[Android]</font></small></sup>
       <span class="desc">（这个应该是健康授权，在较高的安卓版本写入读取健康数据需要授权，中国大陆的手机一般不涉及这个）为了能够将血糖值写入 健康连接(Health Connect) ，用户需要授予Juggluco权限将 血糖 写入健康连接。 除了在健康连接中接收血糖值外，这个权限不需要用于其他任何方面。在所有其他方面，Juggluco可以在没有这个权限的情况下运行。</span>
     </li>
   </ul>

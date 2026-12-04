@@ -13,7 +13,7 @@
 		h2.ctl { font-family: "Droid Sans Devanagari" }
 	</style>
 </head>
- <img src="addconnection.png" alt="Add Connection" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="addconnection.jpg" alt="Add Connection" style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="ja" dir="ltr"><h1>接続を追加</h1>
 <p style="line-height: 100%; margin-bottom: 0cm">Juggluco の別のインスタンスとの接続を指定します。1 つの端末上の Juggluco は IP/TCP 経由で別の端末上の Juggluco にデータを送信します。接続を確立するには、一方の Juggluco がポートを待ち受けし、もう一方がそのポートに接続する必要があります。この Juggluco インスタンスが待ち受けているポートは前の画面(左中メニュー → <a href="https://www.juggluco.nl/Jugglucohelp/connectionoverview.html">ミラー</a>)で指定されました。ここでは、この Juggluco インスタンスが能動的に接続する場合に接続するポートを指定します。この Juggluco インスタンスがポートを待ち受けできない場合は「<b>能動のみ</b>」を選択します。相手側がポートを待ち受けできない場合は「<b>受動のみ</b>」を選択し、それ以外は「<b>両方</b>」をチェックしたままにします。相手側の Juggluco は、ここで <i>能動のみ</i> を選択した場合は <i>受動のみ</i>、ここで <i>受動のみ</i> を選択した場合は <i>能動のみ</i>、ここで <i>両方</i> を選択した場合は <i>両方</i> を指定する必要があります。</p>
 <p style="line-height: 100%; margin-bottom: 0cm">この Juggluco インスタンスが能動的に接続する場合、接続先の IP を指定する必要があります。そのホストに複数の IP がある場合は複数指定します。例えば、2 台の端末がホームネットワーク経由で接続される場合と、ポータブルホットスポットとして直接接続される場合があるときなどです。
@@ -24,6 +24,8 @@
 <p style="line-height: 100%; margin-bottom: 0cm">「能動のみ」以外のすべての場合「<b>検出</b>」を選択できます。この場合、Juggluco に最初に接続してきた IP を相手側の IP として保存します。正しい端末が接続しているかを確認する方法は 2 つあります: IP をテストするには「<b>IP をテスト</b>」を選択します。「<b>ラベルをテスト</b>」を選択すると、両側が同じラベルを指定している場合のみ接続が確立されます。</p>
 <p style="line-height: 100%; margin-bottom: 0cm">このアプリをミラーアプリとして機能させたい場合は <b>受信元</b> を選択します。
 </p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> 受信側のミラー接続は、Juggluco が前面にあり画面が点灯している場合にのみ動作します。</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm">この端末を <b>送信側</b> にする場合は、どのデータを送信するかを指定する必要があります。</p>
 <p style="line-height: 100%; margin-bottom: 0cm"><b>記録</b>: 指定した用量、食事、運動データ。</p>
 <p style="line-height: 100%; margin-bottom: 0cm"><b>スキャン</b>: センサーのスキャンで受信したデータ(Libre 2 でのスキャンと履歴、Libre 3 では Bluetooth 経由でセンサーにアクセスするのに必要なデータのみ)。</p>

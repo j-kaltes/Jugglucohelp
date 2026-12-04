@@ -17,19 +17,29 @@
 		p { margin-bottom: 0.1in; background: transparent }
 	</style>
 </head>
- <img src="floatingglucoseconfig.png"  style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="floatingglucoseconfig.jpg"  style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="az-AZ" dir="ltr">
 <h1>Üzən qlükoza</h1>
-<p>Burada Üzən qlükoza pəncərəsinin şrift ölçüsünü, mətnin və fonun rəngini təyin edə bilərsiniz.</p>
-<p><b>Toxunula bilən</b>: aktiv olduqda Üzən qlükoza pəncərəsini barmağınızla hərəkət etdirə, hərəkət etdirmədən uzun müddət basaraq kiçildə bilərsiniz. Bu seçim söndürülübsə, toxunuşlar Üzən qlükoza pəncərəsinin altında qalan tətbiqə ötürülür və həmin tətbiqdən istifadə edə bilirsiniz. Üzən qlükoza pəncərəsinə <b>iki dəfə toxunmaqla</b> da onu toxunuşlara cavabsız edə bilərsiniz.</p>
-<p><b>Şəffaf</b>: fon görünməz olur.</p>
+<p>Burada Üzən qlükoza pəncərəsinin şrift ölçüsünü <sup><small><font face="monospace">[Android]</font></small></sup>, mətnin və fonun rəngini təyin edə bilərsiniz.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Ölçü, Şəffaf və Toxunula bilən yalnız Android-də mövcuddur; iOS şəkil içində şəkil rejimindən istifadə edir.</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Toxunula bilən</b>: aktiv olduqda Üzən qlükoza pəncərəsini barmağınızla hərəkət etdirə, hərəkət etdirmədən uzun müddət basaraq kiçildə bilərsiniz. Bu seçim söndürülübsə, toxunuşlar Üzən qlükoza pəncərəsinin altında qalan tətbiqə ötürülür və həmin tətbiqdən istifadə edə bilirsiniz. Üzən qlükoza pəncərəsinə <b>iki dəfə toxunmaqla</b> da onu toxunuşlara cavabsız edə bilərsiniz.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Şəffaf</b>: fon görünməz olur.</p>
 <p><b>Üstdə</b>: Juggluco ön planda olanda da Üzən qlükoza pəncərəsini göstərir.</p>
 <p><b>Vaxt</b>: qlükoza göstəricisinin vaxtını göstərir.</p>
 <p><b>Aktiv</b>: Üzən qlükoza funksiyasını aktivləşdirir.</p>
 <p>Bu funksiyanı sol orta menyu → Üzən pəncərə bölməsindən də aktivləşdirə və söndürə bilərsiniz.</p>
-<p>Üzən qlükoza pəncərəsinin <b>ox olan tərəfinə</b> toxunaraq Juggluco-ya keçə bilərsiniz. Qlükoza göstəricisi olan tərəfə iki dəfə toxunduqda pəncərə toxunuşlara cavab vermir. Göstəricinin üzərinə <b>uzun müddət basdıqda</b> yalnız kiçik qlükoza göstəricisi görünür və altındakı tətbiqlə işləmək mümkün olur; kiçik göstəriciyə toxunmaq onu yenidən böyüdür. Göstərici olan tərəfə toxunub barmağınızı hərəkət etdirməklə pəncərəni <b>köçürə</b> bilərsiniz.</p>
-<p>Juggluco-nun digər tətbiqlərin üzərində görünməsi üçün xüsusi icazə tələb olunur. Wear OS və Android Automotive sistemlərində bu icazəni vermək üçün <code>adb</code> istifadə edilməlidir:</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Üzən qlükoza pəncərəsinin <b>ox olan tərəfinə</b> toxunaraq Juggluco-ya keçə bilərsiniz. Qlükoza göstəricisi olan tərəfə iki dəfə toxunduqda pəncərə toxunuşlara cavab vermir. Göstəricinin üzərinə <b>uzun müddət basdıqda</b> yalnız kiçik qlükoza göstəricisi görünür və altındakı tətbiqlə işləmək mümkün olur; kiçik göstəriciyə toxunmaq onu yenidən böyüdür. Göstərici olan tərəfə toxunub barmağınızı hərəkət etdirməklə pəncərəni <b>köçürə</b> bilərsiniz.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Juggluco-nun digər tətbiqlərin üzərində görünməsi üçün xüsusi icazə tələb olunur. Wear OS və Android Automotive sistemlərində bu icazəni vermək üçün <code>adb</code> istifadə edilməlidir:</p></blockquote>
+
 <p><b>adb shell pm grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW</b></p>
-<p>Bəzi saatlarda (məsələn, TicWatch Pro) icazəni bu yolla da vermək olar: Android/Wear OS tənzimləmələri → Apps &amp; notifications → App info → Juggluco → Advanced → Display over other apps.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Bəzi saatlarda (məsələn, TicWatch Pro) icazəni bu yolla da vermək olar: Android/Wear OS tənzimləmələri → Apps &amp; notifications → App info → Juggluco → Advanced → Display over other apps.</p></blockquote>
+
 </body>
 </html>

@@ -11,14 +11,16 @@ code, pre { color:#fff; background:#222; padding:0.1em 0.25em; white-space:pre-w
 table.menu { border-collapse:collapse; margin:0.5em 0 1em 0; }
 table.menu td { border:none; padding:0.12em 0.8em 0.12em 0; color:#ffff6d; white-space:nowrap; }
 </style></head>
-<img src="settings.png" alt="Setttings" style="object-fit:contain; width:15cm;                   height:auto;">
+<img src="settings.jpg" alt="Setttings" style="object-fit:contain; width:15cm;                   height:auto;">
 <body><h1>Sozlamalar</h1>
 <h2>Birlik</h2>
 <p>Glyukoza qiymatlari <b>mmol/L</b> yoki <b>mg/dL</b> ko‘rinishida berilishini tanlaydi.</p>
 <h2>NFC tovushi</h2>
 <p>Skan vaqtida vibratsiyadan tashqari tovush ham chiqaradi.</p>
-<h2>Skanerlash ilovani ishga tushiradi</h2>
+<h2>Skanerlash ilovani ishga tushiradi <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Agar bu parametr belgilansa, sensor NFC orqali skan qilinganda Juggluco oldinda ko‘rinmayotgan bo‘lsa ham ishga tushadi. Agar bir nechta ilovada shu parametr yoqilgan bo‘lsa, Android qaysi ilovani ishlatishni tanlash oynasini ko‘rsatadi. Amalda bu tanlov har doim qulay ishlamaydi; shuning uchun ayrim holatlarda oldinda ilova bo‘lmasa skan qilib bo‘lmaydi. Juggluco da bu parametrni o‘chirib qo‘ysangiz, hech bo‘lmaganda bitta boshqa ilova shu yo‘l bilan ishga tushishi mumkin.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> NFC orqali skanerlashdan oldin chap menyuda NFC ni tanlang.</blockquote>
+
 <p>Agar root huquqi bo‘lsa, Abbott LibreLink ilovasining NFC orqali ishga tushishini adb shell yoki termux ichida o‘chirib qo‘yish mumkin (Libre 3 bilan ishlamaydi):</p>
 <pre>pm disable com.freestylelibre.app.nl/com.librelink.app.ui.common.NFCScanActivity</pre>
 <p>LibreLink 2.7.1 va undan past versiyalarda quyidagi buyruq kerak bo‘lgan:</p>
@@ -31,12 +33,20 @@ table.menu td { border:none; padding:0.12em 0.8em 0.12em 0; color:#ffff6d; white
 <p>Abbott mijozlar xizmatiga murojaat qilishdan oldin uni yana yoqish uchun:</p>
 <pre>pm enable com.freestylelibre.app.nl</pre>
 <h2>Glyukoza bildirishnomasi</h2>
-<p>(Ilgari <i>Android status panelida glyukoza</i> deb atalgan.) Yoqilgan bo‘lsa, Bluetooth orqali kelayotgan glyukoza qiymatlari sokin bildirishnomada va Android status panelida ko‘rsatiladi. O‘chirib qo‘yilsa, son o‘rniga nuqta ko‘rinadi va bildirishnomada faqat <i>Sensorga ulanish uchun</i> yoki <i>Ma’lumot almashish uchun</i> kabi umumiy matn turadi. Android fon rejimida ishlayotgan ilovadan shunday ko‘rinadigan bildirishnomani talab qiladi; aks holda ilovani osongina to‘xtatib qo‘yishi mumkin.</p>
-<p>Juggluco bu bildirishnomani faqat <i>Bluetooth orqali sensor</i> o‘chiq bo‘lganda va mirror ulanishlari bo‘lmaganda o‘chiradi.</p>
-<p>Ba’zi telefonlarda glyukoza qiymatini status panelida ko‘rsatish uchun Android bildirishnoma sozlamalarini o‘zgartirish kerak bo‘ladi. Masalan, Realme GT 5G da ilovalar ro‘yxati→Juggluco→manage notifications bo‘limiga kirib, <i>glucoseNotification</i> uchun <i>Set to Silent</i> ni o‘chirib qo‘yish kerak bo‘ladi. Shundan keyin <i>status panelida ko‘rsatish</i> yoqilgan holda ko‘rinadi.</p>
-<p>Chap o‘rta menyudagi <i>Bildirish</i> ham Android bildirishnomasini yuboradi. Shu yo‘l bilan ba’zi aqlli soatlarga ham bildirishnoma boradi; bu Garmin bilan ishlaydi. Signallar ham bildirishnoma yaratadi.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> (Ilgari <i>Android status panelida glyukoza</i> deb atalgan.) Yoqilgan bo‘lsa, Bluetooth orqali kelayotgan glyukoza qiymatlari sokin bildirishnomada va Android status panelida ko‘rsatiladi. O‘chirib qo‘yilsa, son o‘rniga nuqta ko‘rinadi va bildirishnomada faqat <i>Sensorga ulanish uchun</i> yoki <i>Ma’lumot almashish uchun</i> kabi umumiy matn turadi. Android fon rejimida ishlayotgan ilovadan shunday ko‘rinadigan bildirishnomani talab qiladi; aks holda ilovani osongina to‘xtatib qo‘yishi mumkin.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> Juggluco bu bildirishnomani faqat <i>Bluetooth orqali sensor</i> o‘chiq bo‘lganda va mirror ulanishlari bo‘lmaganda o‘chiradi.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Ba’zi telefonlarda glyukoza qiymatini status panelida ko‘rsatish uchun Android bildirishnoma sozlamalarini o‘zgartirish kerak bo‘ladi. Masalan, Realme GT 5G da ilovalar ro‘yxati→Juggluco→manage notifications bo‘limiga kirib, <i>glucoseNotification</i> uchun <i>Set to Silent</i> ni o‘chirib qo‘yish kerak bo‘ladi. Shundan keyin <i>status panelida ko‘rsatish</i> yoqilgan holda ko‘rinadi.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Chap o‘rta menyudagi <i>Bildirish</i> ham Android bildirishnomasini yuboradi. Shu yo‘l bilan ba’zi aqlli soatlarga ham bildirishnoma boradi; bu Garmin bilan ishlaydi. Signallar ham bildirishnoma yaratadi.</p></blockquote>
+
 <h2><a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html">Suzuvchi glyukoza</a></h2>
 <p>Bu parametr yoqilganda qaysi ilova oldinda bo‘lishidan qat’i nazar joriy glyukoza qiymatini ko‘rsatadigan kichik suzuvchi ko‘rinish ekranda doim turadi. Birinchi marta yoqqanda Juggluco ga <i>boshqa ilovalar ustida ko‘rsatish</i> ruxsatini berish kerak bo‘ladi.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> O‘lcham, Shaffof va Tegiladigan faqat Android’da mavjud; iOS tasvir ichida tasvir rejimidan foydalanadi.</blockquote>
+
 <h2><a href="https://www.juggluco.nl/Jugglucohelp/alarmhelp.html">Signallar</a></h2>
 <p>Yuqori va past glyukoza signallarini, signal yo‘qolishi signalini va qiymat yana mavjud bo‘lgani haqidagi bildirishnomani sozlaydi.</p>
 <h2><a href="https://www.juggluco.nl/Jugglucohelp/labelhelp.html">Miqdor yorliqlari</a></h2>
@@ -45,7 +55,7 @@ table.menu td { border:none; padding:0.12em 0.8em 0.12em 0; color:#ffff6d; white
 <p>Juggluco ma’lumotlarini boshqa ilovalar yoki serverlarga yuborishning turli usullari. Soatlarga yuborish uchun esa chap menyu→Watch bo‘limiga o‘tiladi.</p>
 <h2><a href="https://www.juggluco.nl/Jugglucohelp/reminders.html">Eslatmalar</a></h2>
 <p>Agar ma’lum vaqt ichida ma’lum miqdorda ovqat yoki dori kiritmasangiz signal berilishini belgilaydi.</p>
-<h2>Google skani</h2>
+<h2>Google skani <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Sibionics sensor qadoqlaridagi data-matrix ni, Dexcom G7/ONE+ aplikatorlaridagi data-matrix ni va chap o‘rta menyu→Mirror dagi QR kodni <a href="https://developers.google.com/ml-kit/vision/barcode-scanning/code-scanner">Google code scanner</a> bilan skan qiladi. Belgilanmagan bo‘lsa, <a href="https://github.com/zxing/zxing">zXing</a> ishlatiladi. Ko‘p qurilmalarda Google skani yaxshiroq ishlaydi, lekin ba’zan umuman ishlamaydi. Agar xato qaytarsa, zXing ishlatiladi; ba’zida esa Google skani xato qaytarmay turib ham natija bermaydi.</p>
 <h2><a href="https://www.juggluco.nl/Jugglucohelp/displayhelp.html">Ko‘rsatish</a></h2>
 <p>Ma’lumot ekranda qanday ko‘rinishiga oid barcha parametrlar shu yerda jamlangan — maqsad diapazonidan boshlab tilgacha.</p>

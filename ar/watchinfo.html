@@ -13,7 +13,7 @@
 		h2.ctl { font-family: "Droid Sans Devanagari" }
 	</style>
 </head>
- <img src="watches.png"  style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="watches.jpg"  style="object-fit:contain; width:15cm;                   height:auto;">
 
 <!--***********************************************************************************-->
 <!--***********************************************************************************-->
@@ -26,10 +26,10 @@
 <p style="line-height: 100%; margin-bottom: 0in"><span lang="en-US">عند تشغيل
 </span><span lang="en-US"><i>إشعار</i></span> <span lang="en-US">يُنشئ Android إشعارًا في كل مرة تصل فيها قيمة غلوكوز جديدة. وعلى بعض الساعات لا تُرسل الإشعارات إلى الساعة إلا عندما يُنشأ إشعار جديد، ولذلك يجب تشغيل </span><span lang="en-US"><i><b>منفصل</b></i></span><span lang="en-US">. ولهذه الساعات يجب أيضًا تشغيل </span><span lang="en-US"><i>منفصل</i></span>
 <span lang="en-US"> لكي تستقبل إشعارات الإنذار على الساعة.</span></p>
-<h2 class="western">Watchdrip</h2>
+<h2 class="western">Watchdrip <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0in">بتشغيل هذا الخيار، يرسل Juggluco قيم الغلوكوز إلى <a href="https://bigdigital.home.blog/2022/06/16/watchdrip-a-new-application-for-xdrip-watch-integration">Watchdrip+</a>.
 ويقوم Watchdrip+ بإرسال واجهات ساعات تعرض قيم الغلوكوز إلى ساعات MiBand/Amazfit.</p>
-<h2 class="western">GadgetBridge</h2>
+<h2 class="western">GadgetBridge <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p><a href="https://gadgetbridge.org/">GadgetBridge</a> يجعل من الممكن عرض معلومات الطقس على ساعات MiBand/Amazfit.
 وعند تشغيل خيار GadgetBridge، يرسل Juggluco قيم الغلوكوز إلى GadgetBridge على أنها معلومات طقس. وكانت لهذه الطريقة ميزة مقارنةً بـ Watchdrip لأنها أسرع بكثير، لكن عيبها أنها تعرض معلومات أقل. يضع Juggluco قيمة الغلوكوز وسهم الاتجاه في موضع الطقس. ويُعرض هذا الموضع تحت قسم الطقس في الساعة. ولم أجد أي واجهة ساعة تعرض هذا الموضع.
 فقط في <b>mmol/L</b>: يوضع الرقم قبل الفاصلة في درجة الحرارة العظمى، والرقم بعد الفاصلة في درجة الحرارة الصغرى. أما قيم <b>mg/dL</b> فهي كبيرة جدًا بالنسبة لدرجات الحرارة، ولذلك يوضع الرقم الأخير في درجة الحرارة الصغرى، وتوضع الأرقام السابقة له في درجة الحرارة العظمى. وهكذا تصبح القيمة <span dir="ltr">106 mg/dL</span>: درجة الحرارة العظمى 10، ودرجة الحرارة الصغرى 6.</p>
@@ -38,7 +38,7 @@
 <p style="line-height: 100%; margin-bottom: 0in"><span lang="en-US">Kerfstok
 هو تطبيق ساعة يتيح لك إدخال الكميات (مثل جرعات الأنسولين)،</span>
 <span lang="en-US">لكنه يعرض أيضًا قيمة الغلوكوز الحالية. وفور وصول قيمة غلوكوز جديدة، يرسلها Juggluco إلى Kerfstok. ولذلك يعرض Kerfstok دائمًا أحدث قيمة غلوكوز. ويمكن لـ Kerfstok أيضًا تسجيل جميع الأنشطة التي تدعمها Garmin وعرض السرعة والمسافة. انظر الساعة-&gt;حالة Kerfstok-&gt;المساعدة و<a href="https://www.juggluco.nl/Kerfstok">https://www.juggluco.nl/Kerfstok</a></span></p>
-<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">البث</a></h2>
+<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">البث</a> <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0in">يمكن للتطبيقات استقبال قيم الغلوكوز من إحدى رسائل بث الغلوكوز التي يرسلها Juggluco ثم إرسال هذه القيم إلى ساعة. فعلى سبيل المثال يمكن لـ G-Watch
 (<a href="https://play.google.com/store/apps/details?id=sk.trupici.g_watch">TizenOS</a>
 أو <a href="https://play.google.com/store/apps/details?id=sk.trupici.gwatch.wear">WearOS</a>)
@@ -52,6 +52,8 @@
 <a href="https://apps.garmin.com/en-US/apps/aaf6533b-bca1-4365-9131-9f882f6f148c">https://apps.garmin.com/en-US/apps/aaf6533b-bca1-4365-9131-9f882f6f148c</a>.
 يمكنك محاولة تشغيله في لحظة تجعله يطلب قيمة غلوكوز بعد توفرها مباشرة. أما حقول البيانات وواجهات الساعة فكانت ستكون الحل المثالي، لكن القيود التي تفرضها Garmin تجعل فائدتها محدودة. </span>
 </p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> لا يعمل خادم الويب وتطبيقات xDrip لساعات Garmin التي تستخدمه إلا عندما يكون Juggluco في المقدمة والشاشة قيد التشغيل.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in"><span lang="en-US">في السابق كان بإمكانك استخدام خادم الويب في Juggluco مع واجهة ساعة</span> <span lang="en-US">من أجل
 </span><span lang="en-US"><b>Fitbit</b></span><span lang="en-US">:
 <a href="https://glancewatchface.com/">https://glancewatchface.com</a>

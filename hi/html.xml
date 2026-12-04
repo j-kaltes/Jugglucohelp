@@ -97,6 +97,8 @@ NIGHTSCOUTURL/api/v1/entries</p>
 <p style="line-height: 100%; margin-bottom: 0in">Juggluco में एक वेब सर्वर
 शामिल है जिसके माध्यम से अन्य ऐप्स Juggluco से ग्लूकोज मान प्राप्त
 कर सकते हैं। इसका उपयोग xDrip घड़ियाँ और कुछ Nightscout ऐप्स कर सकते हैं।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> वेब सर्वर केवल तभी काम करता है जब Juggluco अग्रभूमि में हो और स्क्रीन चालू हो।</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in">xDrip वेब सर्वर का
 उपयोग करने के लिए बनाए गए ऐप्स का उपयोग करना अपेक्षाकृत आसान है।
 बस सक्रिय चेक करें। इसके बाद वे 127.0.0.1 के पोर्ट 17580 पर ग्लूकोज
@@ -391,6 +393,8 @@ Juggluco दूसरे पक्ष के IP के रूप में Juggl
 <p style="line-height: 100%; margin-bottom: 0cm">यदि आप चाहते हैं कि यह
 ऐप मिरर ऐप के रूप में काम करे तो <b>से प्राप्त करें</b> चुनें।
 </p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> डेटा प्राप्त करने वाला मिरर कनेक्शन केवल तब काम करता है जब Juggluco अग्रभूमि में हो और स्क्रीन चालू हो।</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm">यदि आप चाहते हैं कि यह
 डिवाइस डेटा का <b>प्रेषक</b> हो, तो आपको यह निर्दिष्ट करना होगा कि
 कौन सा डेटा भेजना है।</p>
@@ -569,7 +573,7 @@ Juggluco ऐप में ही अनुपस्थित है। जब �
 </string>
 <string name="battery" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/battery.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/battery.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/battery.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/battery.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/battery.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/battery.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/battery.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/battery.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/battery.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/battery.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/battery.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/battery.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/battery.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/battery.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/battery.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/battery.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/battery.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/battery.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/battery.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/battery.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/battery.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">काम करते रहना</h1>
+<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/battery.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/battery.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/battery.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/battery.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/battery.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/battery.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/battery.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/battery.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/battery.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/battery.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/battery.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/battery.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/battery.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/battery.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/battery.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/battery.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/battery.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/battery.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/battery.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/battery.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/battery.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">काम करते रहना <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p style="line-height: 100%; margin-bottom: 0in">सामान्यतः जब एक
 Android डिवाइस का उपयोग नहीं होता, तो यह कम ऊर्जा उपयोग करने के लिए
 डोज़ मोड में प्रवेश करता है। यदि आपको ब्लूटूथ या TCP/IP के माध्यम से
@@ -619,6 +623,8 @@ deviceidle disable</b></p>
 मेन्यू->सेंसर->ब्लूटूथ का उपयोग</i></span><span lang="hi-IN">"
 स्वचालित रूप से बंद हो जाता है जब स्ट्रीम मान IP/TCP के माध्यम से
 आते हैं।</span></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> डेटा प्राप्त करने वाला मिरर कनेक्शन केवल तब काम करता है जब Juggluco अग्रभूमि में हो और स्क्रीन चालू हो। जब Juggluco सीधे सेंसर से जुड़ा हो, तो भेजने वाला मिरर कनेक्शन पृष्ठभूमि में काम करता रहता है, क्योंकि हर ग्लूकोज मान प्राप्त होते ही भेजा जाता है।</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in">इस स्क्रीन पर,
 <i>wlan</i> के बाद, इस डिवाइस का स्थानीय wlan IP दिखाया जाता है, आपको
 इसे उस दूसरे डिवाइस पर निर्दिष्ट करना चाहिए जिससे आप अपने होम नेटवर्क
@@ -629,10 +635,12 @@ deviceidle disable</b></p>
 <a href="https://www.juggluco.nl/Jugglucohelp/addconnection.html">कनेक्शन
 जोड़ें</a></b></i> पर क्लिक करके आप निर्दिष्ट कर सकते हैं कि किन
 होस्ट से कनेक्ट करना है और कैसे कनेक्ट करना है।</p>
-<p style="line-height: 100%; margin-bottom: 0in">एक विश्वसनीय नेटवर्क
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="line-height: 100%; margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> एक विश्वसनीय नेटवर्क
 कनेक्शन Android पर सभी प्रकार के बैटरी ऑप्टिमाइज़ेशन और पृष्ठभूमि
 प्रतिबंधों से बाधित होता है, <b><a href="https://www.juggluco.nl/Jugglucohelp/battery.html">डोज़
-मोड</a></b> दबाना आपको इसे बदलने में मदद करता है।</p>
+मोड</a></b> दबाना आपको इसे बदलने में मदद करता है।</p></blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in">यदि Juggluco एक मिरर
 ऐप के रूप में कार्य करता है (Juggluco चलाने वाले किसी अन्य डिवाइस से
 ग्लूकोज मान प्राप्त करना), तो आप एक डायलॉग पर पहुंचने के लिए
@@ -699,7 +707,7 @@ Android एमुलेटर और Genymotion के तहत, पिंच �
 <string name="disturbhelp" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/disturbhelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/disturbhelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/disturbhelp.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/disturbhelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/disturbhelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/disturbhelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/disturbhelp.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/disturbhelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/disturbhelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/disturbhelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/disturbhelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/disturbhelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/disturbhelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/disturbhelp.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/disturbhelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/disturbhelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/disturbhelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/disturbhelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/disturbhelp.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/disturbhelp.html?lang=en">en</a>&emsp;&emsp;</p><h1>"<i>Do not disturb</i>"
-एक्सेस</h1>
+एक्सेस <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p><meta name="created" content="00:00:00">कुछ डिवाइसों पर, "<i>Do not
 disturb</i>" मोड के दौरान अलार्म काम नहीं करते। "<i>बाधा</i>" से
 आप निर्दिष्ट कर सकते हैं कि अलार्म बजाने से पहले "<i>Do not
@@ -715,14 +723,16 @@ disturb"</i><i> </i>बंद कर देगा। यह <i>"Do not disturb"<
 </string>
 <string name="flashpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/flashpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/flashpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/flashpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/flashpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/flashpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/flashpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/flashpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/flashpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/flashpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/flashpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/flashpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/flashpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/flashpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/flashpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/flashpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/flashpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/flashpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/flashpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/flashpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/flashpermission.html?lang=en">en</a>&emsp;&emsp;</p><p style="line-height: 100%; margin-bottom: 0in">
+<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/flashpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/flashpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/flashpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/flashpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/flashpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/flashpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/flashpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/flashpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/flashpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/flashpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/flashpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/flashpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/flashpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/flashpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/flashpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/flashpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/flashpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/flashpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/flashpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/flashpermission.html?lang=en">en</a>&emsp;&emsp;</p>
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="line-height: 100%; margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> 
 कभी-कभी दावा किया जाता है कि कुछ स्मार्टफ़ोन पर फ्लैश लाइट के उपयोग
 के लिए कैमरा अनुमति की आवश्यकता होती है। इसी कारण से Juggluco ने
 पिछले संस्करणों में उस अनुमति के लिए पूछा था। परीक्षण किए गए फोन पर
 यह अनुमति आवश्यक नहीं है और Juggluco अब इसके लिए नहीं पूछता।
 यदि फ्लैश काम नहीं करता या फ्लैश का उपयोग करते समय आपका स्मार्टफ़ोन
 क्रैश हो जाता है या अजीब व्यवहार करता है, तो आप इसे चालू करने का
-प्रयास कर सकते हैं।</p>
+प्रयास कर सकते हैं।</p></blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in">आप इसे Juggluco के लिए
 Android सेटिंग्स में फिर से बंद कर सकते हैं।</p>
 <p style="line-height: 100%; margin-bottom: 0in"><br/>
@@ -733,37 +743,47 @@ Android सेटिंग्स में फिर से बंद कर स
 <string name="floatingconfig" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/floatingconfig.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/floatingconfig.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/floatingconfig.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/floatingconfig.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/floatingconfig.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/floatingconfig.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/floatingconfig.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/floatingconfig.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/floatingconfig.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/floatingconfig.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/floatingconfig.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/floatingconfig.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/floatingconfig.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/floatingconfig.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/floatingconfig.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/floatingconfig.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/floatingconfig.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/floatingconfig.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">फ्लोटिंग ग्लूकोज</h1>
-<p>यहाँ आप फ्लोटिंग ग्लूकोज का फ़ॉन्ट आकार और अग्रभूमि तथा पृष्ठभूमि
+<p>यहाँ आप फ्लोटिंग ग्लूकोज का फ़ॉन्ट आकार <sup><small><font face="monospace">[Android]</font></small></sup> और अग्रभूमि तथा पृष्ठभूमि
 रंग सेट कर सकते हैं।
 </p>
-<p><b>स्पर्शनीय</b>: सेट होने पर आप फ्लोटिंग ग्लूकोज को अपनी उंगली से
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> आकार, पारदर्शी और स्पर्शनीय केवल Android पर उपलब्ध हैं; iOS पिक्चर इन पिक्चर का उपयोग करता है।</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>स्पर्शनीय</b>: सेट होने पर आप फ्लोटिंग ग्लूकोज को अपनी उंगली से
 हिला सकते हैं और इसे लंबा दबाकर (बिना हिलाए) छोटा कर सकते हैं।
 जब स्पर्शनीय अनसेट होता है, तो टच इनपुट फ्लोटिंग ग्लूकोज के नीचे की
 विंडो पर जाता है, इसलिए आप फ्लोटिंग ग्लूकोज के नीचे के ऐप का उपयोग
 कर सकते हैं। आप फ्लोटिंग ग्लूकोज को <b>डबल टैप</b> करके भी
-अस्पर्शनीय बना सकते हैं।</p>
-<p><b>पारदर्शी:</b> पृष्ठभूमि अदृश्य।</p>
+अस्पर्शनीय बना सकते हैं।</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> <b>पारदर्शी:</b> पृष्ठभूमि अदृश्य।</p>
 <p><b>ऊपर</b>: फ्लोटिंग ग्लूकोज Juggluco के ऊपर भी मौजूद।</p>
 <p><b>समय</b>: ग्लूकोज मान का टाइमस्टैम्प।</p>
 <p><b>सक्रिय</b>: इसे चालू करें।</p>
 <p>आप फ्लोटिंग ग्लूकोज को बायां मध्य मेन्यू-&gt;फ्लोट से चालू और
 बंद कर सकते हैं।
 </p>
-<p>आप फ्लोटिंग ग्लूकोज के <b>तीर की ओर</b> टैप करके Juggluco पर स्विच
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> आप फ्लोटिंग ग्लूकोज के <b>तीर की ओर</b> टैप करके Juggluco पर स्विच
 कर सकते हैं। ग्लूकोज मान की ओर डबल टैप करने से फ्लोटिंग ग्लूकोज
 अस्पर्शनीय हो जाता है। ग्लूकोज मान को <b>लंबा दबाने</b> से केवल एक
 छोटा ग्लूकोज मान प्रदर्शित होता है ताकि आप नीचे जो है उसके साथ
 बातचीत कर सकें, छोटे डिस्प्ले को टैप करना इसे फिर से बड़ा करता है।
 ग्लूकोज मान की ओर छूते हुए हिलाना फ्लोटिंग ग्लूकोज को <b>हिलाता</b>
-है।</p>
-<p>अन्य ऐप्स के ऊपर प्रदर्शित होने के लिए Juggluco को एक विशेष अनुमति
+है।</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> अन्य ऐप्स के ऊपर प्रदर्शित होने के लिए Juggluco को एक विशेष अनुमति
 चाहिए। WearOS और Android Automotive पर भी आपको यह अनुमति देने के लिए
-adb का उपयोग करना होगा:</p>
+adb का उपयोग करना होगा:</p></blockquote>
+
 <p style="margin-bottom: 0in"><b>adb shell pm grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW</b></p>
-<p style="background: transparent">कुछ घड़ियों (उदाहरण के लिए
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="background: transparent"><sup><small><font face="monospace">[Android]</font></small></sup> कुछ घड़ियों (उदाहरण के लिए
 TicWatch Pro) पर, आप इसे इससे भी अनुमति दे सकते हैं: Android/WearOS
 settings-&gt;Apps &amp; notifications-&gt; App
-info-&gt;Juggluco-&gt;Advanced-&gt;Display over other apps।</p>
+info-&gt;Juggluco-&gt;Advanced-&gt;Display over other apps।</p></blockquote>
+
 ]]>
 </string>
 <string name="garminconfig" >
@@ -810,6 +830,8 @@ Libreview अकाउंट का ई-मेल पता और पासव�
 सेंसर स्कैन करने के लिए उपयोग किया जाएगा। इस तरह, Juggluco Abbott के
 Libre 3 ऐप द्वारा उपयोग किए जाने वाले अकाउंट से अलग Libreview अकाउंट
 को डेटा भेजता है।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> NFC से स्कैन करने से पहले बाएँ मेनू में NFC चुनें।</blockquote>
+
 ]]>
 </string>
 <string name="getlib" >
@@ -909,8 +931,8 @@ Libreview→<a href="https://www.juggluco.nl/Jugglucohelp/librenumhelp.html">म
 मधुमेह वाले लोगों द्वारा रक्त ग्लूकोज के नियंत्रण के लिए एक
 एप्लेट है। यह Freestyle Libre (0 और 2) सेंसर (NFC के माध्यम से) स्कैन कर
 सकता है और </font><font color="#4f81bd"><i><b>Freestyle
-Libre 2</i></b></font><font color="#ffffff">,</font> <font color="#4f81bd"><i><b>2+</b></i></font><font color="#ffffff">,</font> <font color="#4f81bd"><i><b>3</b></i></font><font color="#ffffff">,</font> <font color="#4f81bd"><i><b>3+</b></i></font><font color="#ffffff">,</font> <font color="#4f81bd"><i><b>Sibionics GS1Sb</b></i></font><font color="#ffffff">,
-</font><font color="#4f81bd"><i><b>Dexcom G7/ONE+</b></i></font><font color="#ffffff">, </font><font color="#4f81bd"><i><b>Accu-Chek SmartGuide</b></i></font><font color="#ffffff">, </font><font color="#4f81bd"><i><b>CareSens Air</b></i></font> <font color="#ffffff">और</font> <font color="#4f81bd"><i><b>Linx/Lumiflex/Aidex X</b></i></font> <font color="#ffffff">सेंसर से (ब्लूटूथ के माध्यम से) ग्लूकोज मान प्राप्त कर सकता है।</font></p>
+Libre 2</i></b></font><font color="#ffffff">,</font> <font color="#4f81bd"><i><b>2+</b></i></font><font color="#ffffff">,</font> <font color="#4f81bd"><i><b>3</b></i></font><font color="#ffffff">,</font> <font color="#4f81bd"><i><b>3+</b></i></font><font color="#ffffff">,</font> <font color="#4f81bd"><i><b>Sibionics GS1Sb <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></b></i></font><font color="#ffffff">,
+</font><font color="#4f81bd"><i><b>Dexcom G7/ONE+</b></i></font><font color="#ffffff">, </font><font color="#4f81bd"><i><b>Accu-Chek SmartGuide</b></i></font><font color="#ffffff">, </font><font color="#4f81bd"><i><b>CareSens Air <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></b></i></font> <font color="#ffffff">और</font> <font color="#4f81bd"><i><b>Linx/Lumiflex/Aidex X</b></i></font> <font color="#ffffff">सेंसर से (ब्लूटूथ के माध्यम से) ग्लूकोज मान प्राप्त कर सकता है।</font></p>
 <p style="line-height: 115%; margin-bottom: 0cm"><font color="#ffffff">जब
 प्रोग्राम पहली बार चलाया जाता है, तो आप एक Freestyle Libre
 </font><font color="#ffffff"><b>2</b></font><font color="#ffffff">
@@ -929,7 +951,9 @@ ID प्राप्त करें"</a> दबाएं और स्कै�
 के लिए FreeStyle Libre 3 रीडर या USA Libre ऐप से शुरू किए गए Libre 3
 सेंसर को अपने पास लेना संभव नहीं है। उल्लिखित सभी सेंसर Juggluco के साथ
 उपयोग किए जा सकते हैं जब वे किसी अन्य ऐप से सक्रिय नहीं किए गए हों।</font></p>
-<p><font color="#ffffff"><font color="#4f81bd"><i><b>Sibionics GS1Sb</b></i></font>, <font color="#4f81bd"><i><b>Dexcom G7/ONE+</b></i></font>, <font color="#4f81bd"><i><b>Accu-Chek SmartGuide</b></i></font>, <font color="#4f81bd"><i><b>CareSens Air</b></i></font> या <font color="#4f81bd"><i><b>Linx/Lumiflex/Aidex X</b></i></font> सेंसर से कनेक्ट होने के लिए आपको उनके डेटा मैट्रिक्स को बाएं मेन्यू->फोटो से स्कैन करना होगा।
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><font color="#ffffff"><font color="#ffffff"><sup><small><font face="monospace">[iOS]</font></small></sup></font> NFC से स्कैन करने से पहले बाएँ मेनू में NFC चुनें।</font></blockquote>
+
+<p><font color="#ffffff"><font color="#4f81bd"><i><b>Sibionics GS1Sb <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></b></i></font>, <font color="#4f81bd"><i><b>Dexcom G7/ONE+</b></i></font>, <font color="#4f81bd"><i><b>Accu-Chek SmartGuide</b></i></font>, <font color="#4f81bd"><i><b>CareSens Air <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></b></i></font> या <font color="#4f81bd"><i><b>Linx/Lumiflex/Aidex X</b></i></font> सेंसर से कनेक्ट होने के लिए आपको उनके डेटा मैट्रिक्स को बाएं मेन्यू->फोटो से स्कैन करना होगा।
 Dexcom G7/ONE+ सेंसर ब्लूटूथ के माध्यम से पेयर किए जाते हैं, जिसे आपको
 अधिकांश फोन पर स्वीकार करना होता है। सहमति आपको बहुत तेज़ी से देनी होती है
 अन्यथा आपको फिर से 5 मिनट प्रतीक्षा करनी होगी। तो स्क्रीन को बंद होने से
@@ -1058,6 +1082,8 @@ Libre 3 सेंसर इतिहास मान ब्लूटूथ स�
 चालू करता है। अन्य ऐप्स के ऊपर स्क्रीन पर मौजूद एक ग्लूकोज मान।
 <a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html" onclick="location.href=this.href+\'?unit=\'+unitstr;return false;">सेटिंग्स
 में आप इसका रंग और आकार बदल सकते हैं।</a></span></font></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><font color="#ffffff"><font color="#ffffff"><sup><small><font face="monospace">[iOS]</font></small></sup></font> आकार, पारदर्शी और स्पर्शनीय केवल Android पर उपलब्ध हैं; iOS पिक्चर इन पिक्चर का उपयोग करता है।</font></blockquote>
+
 <p style="line-height: 100%; orphans: 0; widows: 0; margin-top: 0.2cm; margin-bottom: 0.2cm; background: transparent; page-break-after: avoid">
 <font color="#ffffff"><font size="3" style="font-size: 12pt"><i>मेन्यू
 1: बायां</i></font></font></p>
@@ -1067,7 +1093,7 @@ Libre 3 सेंसर इतिहास मान ब्लूटूथ स�
 <a href="https://www.juggluco.nl/Jugglucohelp/sensorhelp.html">सेंसर</a><br><br>
 <a href="https://www.juggluco.nl/Jugglucohelp/settinghelp.html" onclick="location.href=this.href+\'?unit=\'+unitstr;return false;">सेटिंग्स</a><br><br>
 फोटो<br><br>
-बंद</tt></font></p>
+बंद <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></tt></font></p>
 <p style="line-height: 115%; margin-bottom: 0cm"><font color="#ffffff"><span lang="hi-IN">
 </span></font><font color="#4f81bd"><font face="Cambria, serif"><span lang="hi-IN"><b>बाएं
 मेन्यू</b></span></font></font><font color="#ffffff"><span lang="hi-IN">
@@ -1086,7 +1112,7 @@ Libre 3 सेंसर इतिहास मान ब्लूटूथ स�
 में, आप देख सकते हैं कि सेंसर से कनेक्शन कैसे चल रहा है। </span></font><font color="#4f81bd"><font face="Cambria, serif"><span lang="hi-IN"><b>मेन्यू</b></span></font></font><font color="#ffffff">
 </font><font color="#ffffff"><span lang="hi-IN">को छुएं ताकि सभी उल्लिखित
 मेन्यू एक ही समय में इस तरह से दिखाए जाएं जिसे talkback द्वारा पढ़ा जा सके।
-बंद का उपयोग</span></font><font color="#ffffff">
+बंद <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font> का उपयोग</span></font><font color="#ffffff">
 </font><font color="#ffffff"><span lang="hi-IN">Juggluco से बाहर निकलने के लिए किया जा सकता है।</span></font></p>
 <p style="line-height: 115%; margin-bottom: 0cm"><br/>
 
@@ -1355,7 +1381,7 @@ Sibionics सेंसर के ग्लूकोज मान भी शा�
 </string>
 <string name="locationpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/locationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/locationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/locationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/locationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/locationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/locationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/locationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/locationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/locationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/locationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/locationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/locationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/locationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/locationpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/locationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/locationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/locationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/locationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/locationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/locationpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1>स्थान अनुमति</h1>
+<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/locationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/locationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/locationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/locationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/locationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/locationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/locationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/locationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/locationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/locationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/locationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/locationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/locationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/locationpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/locationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/locationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/locationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/locationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/locationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/locationpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1>स्थान अनुमति <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p style="margin-bottom: 0in">Android 6 से 11 चलाने वाले डिवाइसों को
 ब्लूटूथ डिवाइस खोजने के लिए स्थान अनुमति की आवश्यकता होती है।
 ब्लूटूथ डिवाइसों के लिए यह स्कैन <b>Sibionics</b> और <b>Dexcom</b>
@@ -1391,7 +1417,7 @@ Sibionics सेंसर के ग्लूकोज मान भी शा�
 </string>
 <string name="nearbypermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/nearbypermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/nearbypermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/nearbypermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/nearbypermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/nearbypermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/nearbypermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/nearbypermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/nearbypermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/nearbypermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/nearbypermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/nearbypermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/nearbypermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/nearbypermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/nearbypermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/nearbypermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/nearbypermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/nearbypermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/nearbypermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/nearbypermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nearbypermission.html?lang=en">en</a>&emsp;&emsp;</p><h1>पास के डिवाइस अनुमति</h1>
+<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/nearbypermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/nearbypermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/nearbypermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/nearbypermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/nearbypermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/nearbypermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/nearbypermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/nearbypermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/nearbypermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/nearbypermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/nearbypermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/nearbypermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/nearbypermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/nearbypermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/nearbypermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/nearbypermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/nearbypermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/nearbypermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/nearbypermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nearbypermission.html?lang=en">en</a>&emsp;&emsp;</p><h1>पास के डिवाइस अनुमति <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p style="line-height: 100%; margin-bottom: 0in">Juggluco को Freestyle
 Libre 2 और 3 सेंसरों से ब्लूटूथ के माध्यम से ग्लूकोज मान प्राप्त
 करने के लिए पास के डिवाइस अनुमति की आवश्यकता है। यदि Juggluco ये
@@ -1420,6 +1446,8 @@ Libre 2 और 3 सेंसरों से ब्लूटूथ के म�
 के <b>बाद</b> की खुराकों तक सीमित कर सकते हैं। जब पेन की मेमोरी में
 सैकड़ों खुराकें मौजूद होती हैं, तो Juggluco द्वारा उन सभी को NFC के
 माध्यम से प्राप्त करने में 30 सेकंड से अधिक समय लग सकता है।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> NFC से स्कैन करने से पहले बाएँ मेनू में NFC चुनें।</blockquote>
+
 <p>कुछ रक्त ग्लूकोज मीटर ब्लूटूथ के माध्यम से Juggluco को फिंगर
 प्रिक रक्त ग्लूकोज मापन भेज सकते हैं। देखें बायां
 मेन्यू→सेटिंग्स→डेटा आदान-प्रदान→
@@ -1483,7 +1511,7 @@ Libre 2 और 3 सेंसरों से ब्लूटूथ के म�
 </string>
 <string name="notificationpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/notificationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/notificationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/notificationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/notificationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/notificationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/notificationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/notificationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/notificationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/notificationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/notificationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/notificationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/notificationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/notificationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/notificationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/notificationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/notificationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/notificationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/notificationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/notificationpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1>सूचनाएं</h1>
+<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/notificationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/notificationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/notificationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/notificationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/notificationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/notificationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/notificationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/notificationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/notificationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/notificationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/notificationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/notificationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/notificationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/notificationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/notificationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/notificationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/notificationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/notificationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/notificationpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1>सूचनाएं <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p>जब तक Juggluco का उपयोग Freestyle Libre 0 सेंसर के साथ नहीं किया
 जाता, Juggluco को ब्लूटूथ के माध्यम से सीधे सेंसर से या नेटवर्क
 कनेक्शन के माध्यम से हर मिनट एक ग्लूकोज रीडिंग प्राप्त करने के लिए
@@ -1718,7 +1746,8 @@ Watch 5 और उच्चतर पर इसे सेट करने की
 इस बग को ठीक नहीं करता। इस विकल्प के बिना, ग्लूकोज मान 1 के बजाय
 2 मिनट के अंतराल पर प्राप्त होंगे। Watch 5 से Ultra हमेशा Libre 2
 सेंसरों से दो मिनट के अंतराल पर मान प्राप्त करेंगे।</p>
-<p>⏰: Juggluco को Dexcom G7 और ONE+ सेंसरों से कनेक्ट होने के सही
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> ⏰: Juggluco को Dexcom G7 और ONE+ सेंसरों से कनेक्ट होने के सही
 समय को सुनिश्चित करने के लिए एक अलार्म क्लॉक फंक्शन का उपयोग करने
 दें। इसके बिना, जब डिवाइस उपयोग में नहीं होने पर गहरी नींद में होता है,
 तो यह कभी-कभी सेंसर से पुनः कनेक्ट होने के लिए नहीं जागेगा और यह
@@ -1726,7 +1755,8 @@ Watch 5 और उच्चतर पर इसे सेट करने की
 समस्या रात के बीच में थी, शायद क्योंकि मैं बहुत कम हिला। बाद में
 बैकफ़िल और धीमी जागृति के कारण, मैंने इसे घड़ी और फोन पर नहीं देखा,
 केवल लॉग फ़ाइलों में। मेरे फोन को इस सेटिंग की आवश्यकता नहीं है
-और जब चालू होती है तो यह खराब प्रदर्शन करता है।</p>
+और जब चालू होती है तो यह खराब प्रदर्शन करता है।</p></blockquote>
+
 <p style="border: none; padding: 0in"><i><b>अनुमति</b></i>:
 Juggluco के पिछले संस्करणों को सेंसर का डिवाइस पता खोजने के लिए
 स्थान अनुमति की आवश्यकता थी। यह मेरे उपयोग किए जाने वाले सेंसरों के
@@ -1772,7 +1802,7 @@ Android द्वारा एक ऐप को एक निश्चित स
 करने की अनुमति सीमित है। यदि यह अधिक करता है, तो Android बस अनुरोध
 को छोड़ देता है। आप केवल ब्लूटूथ बंद और चालू कर सकते हैं, जो इस
 गिनती को रीसेट करता है।</p>
-<p><b>रीसेट</b>: केवल Sibionics 2। एक ट्रांसमीटर में सेंसर बदलते
+<p><b>रीसेट</b>: केवल Sibionics 2 <sup><small><font face="monospace">[Android]</font></small></sup>। एक ट्रांसमीटर में सेंसर बदलते
 समय इस बटन को दबाया जाना चाहिए। या तो जब Juggluco पुराने सेंसर से
 जुड़ा है और/या जब Juggluco नए सेंसर से जुड़ा है। जब ट्रांसमीटर पहले
 ही किसी अन्य ऐप द्वारा रीसेट हो चुका है तो आपको इसे नहीं दबाना चाहिए।</p>
@@ -1782,7 +1812,8 @@ Android द्वारा एक ऐप को एक निश्चित स
 Watch4 पर Freestyle Libre 2 सेंसरों के साथ आवश्यक लगता है, पर
 Freestyle Libre 3 सेंसरों के साथ नहीं और मेरे द्वारा आज़माए गए किसी
 भी स्मार्टफ़ोन पर नहीं।</p>
-<p style="border: none; padding: 0in"><b>Android</b>: Juggluco के बजाय
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="border: none; padding: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> <b>Android</b>: Juggluco के बजाय
 Android को सेंसर से कनेक्शन बनाने दें। इसका उपयोग न करें! अधिकांश
 मामलों में एक कनेक्शन स्थापित होने में अधिक समय लगेगा। यह विकल्प एक
 टूटे Android 13 संस्करण के कारण पेश किया गया था, जो बाद में ठीक हो
@@ -1792,7 +1823,8 @@ Android को सेंसर से कनेक्शन बनाने द�
 और आप ब्लूटूथ बंद और चालू करके इसे फिर से काम में ला सकते हैं। जब
 आप एक ही फोन पर एक साथ दो ऐप्स के साथ यूरोपीय Libre 2 सेंसर से
 कनेक्ट करने का प्रयास करते हैं (जो केवल तब संभव है), तो आप उस स्थिति
-में भी आ सकते हैं।</p>
+में भी आ सकते हैं।</p></blockquote>
+
 <p style="border: none; padding: 0in"><i><b>जानकारी</b></i>: सेंसर
 का आरंभ और अंत समय और अंतिम स्कैन और स्ट्रीम समय देता है।</p>
 <p style="border: none; padding: 0in">Low Energy ब्लूटूथ के माध्यम से
@@ -1871,7 +1903,7 @@ Libreview को कैसे भेजी जानी चाहिए। स�
 या mg/dL में।</p>
 <h2 class="western">NFC ध्वनि</h2>
 <p>कंपन के अलावा स्कैनिंग के दौरान ध्वनि बनाएं।</p>
-<h2 class="western">स्कैनिंग ऐप शुरू करती है</h2>
+<h2 class="western">स्कैनिंग ऐप शुरू करती है <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>यदि चेक किया गया है, तो जब आप NFC के माध्यम से एक सेंसर स्कैन करते
 हैं, तो यह ऐप शुरू हो जाएगा भले ही यह ऐप प्रदर्शित नहीं है।
 यदि कई ऐप्स में यह सेटिंग है, तो Android एक चयनकर्ता प्रदर्शित करेगा
@@ -1880,6 +1912,8 @@ Libreview को कैसे भेजी जानी चाहिए। स�
 करता। तो इस मामले में आप अग्रभूमि में एक ऐप के बिना स्कैन नहीं कर
 सकते। इस ऐप में इसे बंद करने से, यह संभव हो जाएगा कि कम से कम एक ऐप
 इस तरह सक्रिय हो सके।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> NFC से स्कैन करने से पहले बाएँ मेनू में NFC चुनें।</blockquote>
+
 <p>यदि आपके पास root पहुंच है, तो आप Abbott के Librelink ऐप का NFC
 सक्रियण भी अक्षम कर सकते हैं (Libre3 के साथ काम नहीं करता):</p>
 <p>adb shell या termux में root बनें, और टाइप करें:</p>
@@ -1904,7 +1938,8 @@ Librelink का एक पुराना संस्करण भी उप�
 सकते हैं:</p>
 <p>pm enable com.freestylelibre.app.nl</p>
 <h2 class="western">ग्लूकोज सूचना</h2>
-<p style="margin-bottom: 0in">(पहले "<i>Android स्टेटस बार में
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> (पहले "<i>Android स्टेटस बार में
 ग्लूकोज</i>" कहा जाता था)। यदि सेट है, तो ब्लूटूथ के माध्यम से
 स्ट्रीम हो रहे ग्लूकोज मान चुपचाप एक सूचना और Android स्टेटस बार में
 प्रदर्शित होते हैं। यदि आप इसे बंद करते हैं, तो एक संख्या के बजाय,
@@ -1913,18 +1948,23 @@ Librelink का एक पुराना संस्करण भी उप�
 में चलने वाला एक ऐप, Android द्वारा इस तरह की दृश्य सूचना रखने के लिए
 बाध्य है (अन्यथा यह Android द्वारा आसानी से बंद हो जाता है)।
 Juggluco केवल तब सूचना बंद करता है, जब "<i>ब्लूटूथ के माध्यम से
-सेंसर</i>" बंद होता है और कोई मिरर कनेक्शन नहीं होते।</p>
-<p style="margin-bottom: 0in">कुछ स्मार्टफ़ोन पर, ग्लूकोज मान Android
+सेंसर</i>" बंद होता है और कोई मिरर कनेक्शन नहीं होते।</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> कुछ स्मार्टफ़ोन पर, ग्लूकोज मान Android
 स्टेटस बार में केवल Android की सूचना सेटिंग्स बदलने के बाद ही दिखाया
 जाता है। Realme GT 5G पर उदाहरण के लिए, आपको applist-&gt;Juggluco-&gt;manage notifications,
 glucoseNotification पर टैप और "Set to Silent" बंद करना होगा।
-"Display in status bar" अब चालू दिखाया जाएगा।</p>
-<p style="margin-bottom: 0in">आप बायां मध्य मेन्यू में <i>सूचित
+"Display in status bar" अब चालू दिखाया जाएगा।</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> आप बायां मध्य मेन्यू में <i>सूचित
 करें</i> का चयन करके भी एक Android सूचना प्राप्त कर सकते हैं।
 उस स्थिति में सूचना कुछ स्मार्टवॉच को भेजी जाएगी, यदि इसे उस तरह
 कॉन्फ़िगर किया गया है। यह Garmin घड़ियों के साथ काम करता है, मुझे
 नहीं पता कि यह किसी और चीज़ के साथ काम करता है। अलार्म भी सूचनाएं
-उत्पन्न करते हैं।</p>
+उत्पन्न करते हैं।</p></blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html" onclick="location.href=this.href+\'?unit=\'+unitstr;return false;">फ्लोटिंग
 ग्लूकोज</a></h2>
 <p>जब आप इसे चालू करते हैं, तो वर्तमान ग्लूकोज मान वाली एक छोटी छवि
@@ -1932,6 +1972,8 @@ glucoseNotification पर टैप और "Set to Silent" बंद करन�
 यदि आप इसे पहली बार चालू करते हैं, तो आपको ऐप्स की सूची पर भेजा जाएगा
 जिसमें आपको Juggluco को <b>अन्य ऐप्स के ऊपर प्रदर्शित करने</b> की
 अनुमति देनी होगी।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> आकार, पारदर्शी और स्पर्शनीय केवल Android पर उपलब्ध हैं; iOS पिक्चर इन पिक्चर का उपयोग करता है।</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/alarmhelp.html">अलार्म</a></h2>
 <p>अधिक और कम ग्लूकोज अलार्म, सिग्नल हानि अलार्म और मान उपलब्ध सूचना
 सेट करें।</p>
@@ -1951,7 +1993,7 @@ glucoseNotification पर टैप और "Set to Silent" बंद करन�
 <p style="margin-bottom: 0in">निर्दिष्ट करें कि यदि आपने एक निश्चित
 समय अवधि के भीतर एक निश्चित मात्रा में भोजन या दवा दर्ज नहीं की तो
 एक अलार्म बजना चाहिए।</p>
-<h2 class="western">Google स्कैन</h2>
+<h2 class="western">Google स्कैन <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0in">Sibionics सेंसर
 पैकेजों पर और Dexcom G7/ONE+ ऐप्लिकेटर पर डेटा मैट्रिक्स और बायां
 मध्य मेन्यू→मिरर के QR कोड को
@@ -2182,12 +2224,12 @@ not disturb</span></i></span><span lang="hi-IN"><span style="font-weight: normal
 चालू करना होगा। इन घड़ियों के लिए आपको घड़ी पर अलार्म सूचनाएं
 प्राप्त करने के लिए </span><span lang="hi-IN"><i>अलग</i></span>
 <span lang="hi-IN">भी चालू करना होगा।</span></p>
-<h2 class="western">Watchdrip</h2>
+<h2 class="western">Watchdrip <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0in">इसे चालू करके,
 Juggluco <a href="https://bigdigital.home.blog/2022/06/16/watchdrip-a-new-application-for-xdrip-watch-integration">Watchdrip+</a>
 को ग्लूकोज मान भेजता है। Watchdrip+ MiBand/Amazfit घड़ियों को वॉच फेस
 भेजता है, जो ग्लूकोज मान दिखाते हैं।</p>
-<h2 class="western">GadgetBridge</h2>
+<h2 class="western">GadgetBridge <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p><a href="https://gadgetbridge.org/">GadgetBridge</a> MiBand/Amazfit
 घड़ियों पर मौसम की जानकारी प्रदर्शित करना संभव बनाता है।
 Gadgetbridge विकल्प चालू होने पर, Juggluco GadgetBridge को इस बहाने
@@ -2216,7 +2258,7 @@ Kerfstok Garmin द्वारा समर्थित सभी गतिव�
 और गति और दूरी प्रदर्शित कर सकता है। देखें
 घड़ी-&gt;Kerfstok स्थिति-&gt; मदद और
 <a href="https://www.juggluco.nl/Kerfstok">https://www.juggluco.nl/Kerfstok</a></span></p>
-<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">ब्रॉडकास्ट</a></h2>
+<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">ब्रॉडकास्ट</a> <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0in">ऐप्स Juggluco द्वारा
 भेजे गए ग्लूकोज ब्रॉडकास्टों में से एक से ग्लूकोज मान प्राप्त कर
 सकते हैं और इन ग्लूकोज मानों को एक घड़ी को भेज सकते हैं।
@@ -2255,6 +2297,8 @@ xDrip के माध्यम से यह अक्सर 10 मिनट �
 आदर्श समाधान होंगे, पर Garmin द्वारा लगाए गए प्रतिबंध उन्हें बहुत कम
 मूल्य का बनाते हैं। </span>
 </p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> वेब सर्वर और उसका उपयोग करने वाले Garmin xDrip घड़ी ऐप केवल तब काम करते हैं जब Juggluco अग्रभूमि में हो और स्क्रीन चालू हो।</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in"><span lang="hi-IN">पहले
 आप </span><span lang="hi-IN"><b>Fitbit</b></span><span lang="hi-IN">
 के लिए एक वॉच फेस के साथ Juggluco में वेब सर्वर का उपयोग कर सकते थे:
@@ -2529,7 +2573,7 @@ Insulin Aspart का Blood Insulin Concentration वक्र उपयोग �
 </string>
 <string name="healthpermission" >
 <![CDATA[
-<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/healthpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/healthpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/healthpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/healthpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/healthpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/healthpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/healthpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/healthpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/healthpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/healthpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/healthpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/healthpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/healthpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/healthpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/healthpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/healthpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/healthpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1><i>रक्त ग्लूकोज</i> लिखने की अनुमति</h1>
+<p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/healthpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/healthpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/healthpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/healthpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/healthpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/healthpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/healthpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/healthpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/healthpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/healthpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/healthpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/healthpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/healthpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/healthpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/healthpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/healthpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/healthpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1><i>रक्त ग्लूकोज</i> लिखने की अनुमति <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p><b>Health Connect</b> में ग्लूकोज मान लिखने में सक्षम होने के लिए,
 उपयोगकर्ता को Juggluco को Health Connect में <b>रक्त ग्लूकोज</b>
 लिखने की अनुमति देनी होगी।
@@ -2552,19 +2596,21 @@ Insulin Aspart का Blood Insulin Concentration वक्र उपयोग �
 <string name="exchangehelp" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/exchangehelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/exchangehelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/exchangehelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/exchangehelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/exchangehelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/exchangehelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/exchangehelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/exchangehelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/exchangehelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/exchangehelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/exchangehelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/exchangehelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/exchangehelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/exchangehelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/exchangehelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/exchangehelp.html?lang=en">en</a>&emsp;&emsp;</p><h1>डेटा आदान-प्रदान</h1>
-<h2 class="western">Health Connect</h2>
+<h2 class="western">Health Connect <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>प्रत्येक मिनट के ग्लूकोज मानों को
 <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata">Health
 Connect</a> पर भेजें। आप इन ग्लूकोज मानों तक अन्य ऐप को पहुंच दे
 सकते हैं, उदाहरण के लिए
 <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.fitness">Google
 Fit</a>। अन्य ऐप्स फिर से Google Fit के डेटा तक पहुंच सकते हैं।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco Health Connect के बजाय Apple Health का उपयोग करता है।</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/libreview.html">Libreview</a></h2>
 <p>Freestyle Libre 2 और 3 ग्लूकोज मानों और मात्राओं को Libreview पर
 भेजने और Freestyle Libre 3 सेंसर सक्रियण के दौरान उपयोग की गई
 account id प्राप्त करने के लिए Libreview से कनेक्ट करें। सेटिंग्स
 बदलने के लिए छुएं।</p>
-<h2 class="western">पैच्ड Libre</h2>
+<h2 class="western">पैच्ड Libre <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>पैच्ड Libre ब्रॉडकास्ट के साथ स्वयं कुछ गलत नहीं है, पर xDrip मानों
 को संशोधित करता है जब यह उन्हें पैच्ड Libre ब्रॉडकास्ट से प्राप्त
 करता है। क्योंकि उपयोगकर्ता इस ब्रॉडकास्ट का उपयोग केवल इसी तरह
@@ -2572,7 +2618,7 @@ account id प्राप्त करने के लिए Libreview से 
 <p>xDrip मानों को संशोधित नहीं करता जब यह EverSense ब्रॉडकास्ट से
 ग्लूकोज मान प्राप्त करता है या यदि Juggluco में वेब सर्वर का उपयोग
 एक Nightscout डेटा स्रोत के रूप में किया जाता है।</p>
-<h2 class="western"><a name="eversense"></a>EverSense</h2>
+<h2 class="western"><a name="eversense"></a>EverSense <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>एक और ग्लूकोज ब्रॉडकास्ट। इसका उपयोग xDrip को हर मिनट एक ग्लूकोज
 मान भेजने के लिए किया जा सकता है। xDrip में आपको
 <i>Hardware Data Source</i> के रूप में “<i>640G/EverSense</i>” सेट
@@ -2592,13 +2638,13 @@ readingNearTimeStamp(startTime, margin);<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}</p>
 <p>पैच्ड Libre ब्रॉडकास्ट पर लाभ यह है कि xDrip ग्लूकोज मानों को
 किसी अनिर्दिष्ट तरीके से परिवर्तित नहीं करता।</p>
-<h2 class="western">xDrip ब्रॉडकास्ट</h2>
+<h2 class="western">xDrip ब्रॉडकास्ट <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>वही ब्रॉडकास्ट भेजें जो xDrip में "<i>Settings-&gt;Inter-app
 settings-&gt;Broadcast locally"</i> के साथ चालू है। AndroidAPS जैसे ऐप्स
 इसे सुनते हैं। मूल xDrip ब्रॉडकास्ट के विपरीत जो हर 5 मिनट में
 ब्रॉडकास्ट होता था, Juggluco इस ब्रॉडकास्ट को हर मिनट ब्रॉडकास्ट
 करता है।</p>
-<h2 class="western">Glucodata ब्रॉडकास्ट</h2>
+<h2 class="western">Glucodata ब्रॉडकास्ट <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>एक नया ब्रॉडकास्ट जिसका कार्य xDrip ब्रॉडकास्ट के समान है।
 एक सरल उदाहरण ऐप जो प्राप्त ग्लूकोज मानों को logcat में लिखता है
 आप यहाँ पा सकते हैं: <a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Glucose
@@ -2610,6 +2656,8 @@ broadcasts</a>। यदि आप G-Watch में Juggluco को डेट�
 सर्वर</a></h2>
 <p>वेब सर्वर जिसका उपयोग xDrip घड़ियों और कुछ Nightscout ऐप्स के
 साथ किया जा सकता है। पहले xDrip वेबसर्वर कहा जाता था।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> वेब सर्वर केवल तभी काम करता है जब Juggluco अग्रभूमि में हो और स्क्रीन चालू हो।</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/NightPost.html">अपलोडर</a></h2>
 <p>Nightscout सर्वर पर अपलोड करें।</p>
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/connectionoverview.html">मिरर/क्लोन</a></h2>
@@ -2705,9 +2753,10 @@ Android एमुलेटर पर Juggluco चलाते हैं। ज�
 तक चलकर स्क्रीन को कुछ सेंटीमीटर स्क्रॉल करना आवश्यक हो जाता है।
 जब “<i>अभी क्लैंप</i>” चालू होता है, तो यह ध्यान भटकाव और आवश्यक
 नहीं होता।</p>
-<h2 class="western">भाषा</h2>
+<h2 class="western">भाषा <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="margin-bottom: 0in">Juggluco चुनी गई भाषा में प्रदर्शित होता है।
 जब कोई भाषा कोड चुना नहीं गया है, तो सिस्टम भाषा का उपयोग किया जाता है।</p>
+<p><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco की भाषा बदलने के लिए iOS में ऐप-विशिष्ट भाषा सेटिंग्स का उपयोग करें।</p>
 <h2 class="western"></h2>
 ]]>
 </string>
@@ -2953,17 +3002,19 @@ b का मान कैलिब्रेशन से निर्धार�
 रक्त ग्लूकोज और CGM ग्लूकोज के बीच निकाले गए सर्वोत्तम फिट की ओर
 अधिक झुके होते हैं।</p>
 <p>इतिहास मान स्वयं उस क्षण कैलिब्रेट नहीं किए जा सकते। मानों का
-कैलिब्रेशन Libre के लिए 21 मिनट बाद और CareSense Air सेंसर के लिए
+कैलिब्रेशन Libre के लिए 21 मिनट बाद और CareSense Air <sup><small><font face="monospace">[Android]</font></small></sup> सेंसर के लिए
 31 मिनट बाद निष्पादित होने के लिए प्रोग्राम किया गया है, लेकिन यह
 अक्सर उसके बाद होता है। साथ ही, स्ट्रीम कैलिब्रेशन बाद के समय में
 दोहराया जाता है ताकि अगला CGM उपयोग किया जा सके।</p>
 <p><i><b>सक्रिय</b></i>:</p>
 <p>जब सक्रिय सेट है, तो कैलिब्रेटेड ग्लूकोज मानों का उपयोग अलार्म,
-ब्रॉडकास्ट, Health connect, Juggluco में Nightscout/xDrip वेबसर्वर,
+ब्रॉडकास्ट <sup><small><font face="monospace">[Android]</font></small></sup>, Health connect <sup><small><font face="monospace">[Android]</font></small></sup>, Juggluco में Nightscout/xDrip वेबसर्वर,
 घड़ियों को भेजे गए ग्लूकोज मान और फ्लोटिंग ग्लूकोज के लिए किया जाता है।
 Juggluco के दाईं ओर कैलिब्रेटेड मान बड़े फ़ॉन्ट में प्रदर्शित होता है
 और उसके बाद छोटे फ़ॉन्ट में बिना कैलिब्रेशन वाला मान होता है।
 इसका उपयोग Libreview को भेजने के लिए कभी नहीं किया जाता।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco Health Connect के बजाय Apple Health का उपयोग करता है।</blockquote>
+
 <p>कैलिब्रेटेड ग्लूकोज मानों के वक्र का प्रदर्शन दाएं मध्य मेन्यू में
 “स्ट्रीम” और “इतिहास” से पहले चालू किया जाता है। कच्चे
 मान “स्ट्रीम” और “इतिहास” के बाद चेकबॉक्स से चालू और बंद
@@ -3001,7 +3052,7 @@ Juggluco के दाईं ओर कैलिब्रेटेड मान 
 मानों के कैलिब्रेशन दिखाएं। स्ट्रीम वह मान है जो मापन के क्षण ही
 दिखाया जाता है और अलार्म और ब्रॉडकास्ट के लिए उपयोग किया जाता है।</p>
 <p style="line-height: 100%; margin-bottom: 0cm"><b>इतिहास</b>: इतिहास
-मानों के कैलिब्रेशन दिखाएं (केवल Freestyle Libre और CareSens Air
+मानों के कैलिब्रेशन दिखाएं (केवल Freestyle Libre और CareSens Air <sup><small><font face="monospace">[Android]</font></small></sup>
 पर मौजूद)। इतिहास मान बाद में बनाए गए संशोधित मान हैं जैसे कि वे
 Librelink और CareSens Air ऐप्स में प्रदर्शित होते हैं।</p>
 <p style="line-height: 100%; margin-bottom: 0cm">कैलिब्रेटेड वक्रों
@@ -3172,6 +3223,8 @@ Sibionics और Linx/Lumiflex/Aidex X सेंसरों के लिए �
 उपयोग कर सकते हैं, पर यदि आपने किसी अन्य फोन पर Juggluco के साथ सेंसर
 को स्कैन किया है, तो सेंसर वापस पाने के लिए हमेशा NFC के माध्यम से
 सेंसर को फिर से स्कैन करना आवश्यक है।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> NFC से स्कैन करने से पहले बाएँ मेनू में NFC चुनें।</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0in"><br/>
 
 </p>
@@ -3181,6 +3234,8 @@ Sibionics और Linx/Lumiflex/Aidex X सेंसरों के लिए �
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/webpageshelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/webpageshelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/webpageshelp.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/webpageshelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/webpageshelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/webpageshelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/webpageshelp.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/webpageshelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/webpageshelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/webpageshelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/webpageshelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/webpageshelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/webpageshelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/webpageshelp.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/webpageshelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/webpageshelp.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/webpageshelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/webpageshelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/webpageshelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/webpageshelp.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/webpageshelp.html?lang=en">en</a>&emsp;&emsp;</p><h1>वेब पेज</h1>
 <p>यहाँ आप Juggluco के वेब सर्वर पर फ़ाइलें और डायरेक्टरियाँ अपलोड कर सकते हैं। इस तरह आप अपने या किसी तृतीय पक्ष के html और JavaScript का उपयोग कर सकते हैं, जो Juggluco के डेटा का उपयोग करते हैं।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> वेब सर्वर केवल तभी काम करता है जब Juggluco अग्रभूमि में हो और स्क्रीन चालू हो।</blockquote>
+
 <p>यहाँ अपलोड की गई फ़ाइलें और डायरेक्टरियाँ Juggluco वेब सर्वर में <b>additions</b>
 के अंतर्गत उपलब्ध हैं। जब आप “<i>mypage.html</i>” नाम की फ़ाइल अपलोड करते हैं, तो इस फ़ाइल को
 <a href="http://127.0.0.1:17580/additions/mypage.html">http://127.0.0.1:17580/additions/mypage.html</a>
@@ -3205,9 +3260,11 @@ Sibionics और Linx/Lumiflex/Aidex X सेंसरों के लिए �
 <p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/activities.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/activities.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/activities.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/activities.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/activities.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/activities.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/activities.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/activities.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/activities.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/activities.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/activities.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/activities.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/activities.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/activities.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/activities.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/activities.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/activities.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/activities.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/activities.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/activities.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/activities.html?lang=en">en</a>&emsp;&emsp;</p>
 <h1>गतिविधियाँ</h1>
 <p>Juggluco को <b>Health Connect</b> से रिकॉर्ड की गई गतिविधियाँ प्राप्त करने दें। इसका उपयोग करने के लिए Samsung Health, Strava या Garmin Connect जैसे अन्य ऐप को इस तरह सेट करें कि वे गतिविधियाँ Health Connect को भेजें।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco Health Connect के बजाय Apple Health का उपयोग करता है।</blockquote>
+
 <p><b>गतिविधियों से मान बनाएँ</b>: प्रत्येक गतिविधि के लिए किसी लेबल के अंतर्गत मान बनाने के लिए <i>लेबल</i> की सेटिंग का उपयोग करें।</p>
 <p><b>लेबल</b>: Health Connect द्वारा पहचाने जाने वाले प्रत्येक गतिविधि प्रकार के लिए आप Juggluco में लेबल और उसके अंतर्गत सहेजा जाने वाला गतिविधि माप चुन सकते हैं। कुछ न चुनने पर <i>गतिविधि</i> लेबल और अवधि माप का उपयोग होगा।</p>
-<p><b>यहाँ से प्राप्त करें</b>: वह तारीख और समय चुनें जहाँ से Health Connect से गतिविधियाँ प्राप्त की जाएँ। पुराने फ़ोन पर केवल Juggluco को Health Connect की अनुमति मिलने से पहले के अधिकतम 30 दिनों की गतिविधियों तक पहुँच हो सकती है।</p>
+<p><b>यहाँ से प्राप्त करें</b>: वह तारीख और समय चुनें जहाँ से Health Connect से गतिविधियाँ प्राप्त की जाएँ। पुराने फ़ोन पर केवल Juggluco को Health Connect की अनुमति मिलने से पहले के अधिकतम 30 दिनों की गतिविधियों तक पहुँच हो सकती है। <sup><small><font face="monospace">[Android]</font></small></sup></p>
 <p><b>सहेजें</b>: सेटिंग में किए गए बदलाव सहेजें।</p>
 <p><b>प्राप्त करें</b>: Health Connect से डेटा अभी प्राप्त करें।</p>
 <p><b>स्वचालित प्राप्ति</b>: Juggluco को नियमित अंतराल पर Health Connect से डेटा प्राप्त करने के लिए सेट करें।</p>
@@ -3219,6 +3276,8 @@ Sibionics और Linx/Lumiflex/Aidex X सेंसरों के लिए �
 <p><a href="https://www.juggluco.nl/Jugglucohelp/hi/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/assignActivity.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/assignActivity.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/assignActivity.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/assignActivity.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/assignActivity.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/assignActivity.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/assignActivity.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/assignActivity.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/assignActivity.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/assignActivity.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/assignActivity.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/assignActivity.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/assignActivity.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/assignActivity.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/assignActivity.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/assignActivity.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/assignActivity.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/assignActivity.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/assignActivity.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/assignActivity.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/assignActivity.html?lang=en">en</a>&emsp;&emsp;</p>
 <h1>गतिविधियों से मान बनाना</h1>
 <p>Health Connect से प्राप्त गतिविधि से किसी निश्चित लेबल के अंतर्गत मान बनाने का तरीका सेट करें।</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco Health Connect के बजाय Apple Health का उपयोग करता है।</blockquote>
+
 <p>सबसे पहले संबंधित Health Connect गतिविधि प्रकार दिखता है। Juggluco में मान के लिए लेबल चुनें या <i>नया लेबल</i> बनाएँ।</p>
 <p>चुनें कि इस लेबल के अंतर्गत गतिविधि का कौन-सा माप सहेजा जाए।</p>
 <p><b>इस पर पूर्णांकित करें:</b> पूर्णांकन का अंतर निर्धारित करें: 1 रखने पर केवल पूर्णांक दिखेंगे और 0.1 रखने पर दशमलव के बाद एक अंक दिखेगा।</p>

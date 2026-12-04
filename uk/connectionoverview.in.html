@@ -13,15 +13,19 @@
 		a.ctl:link { so-language: zxx }
 	</style>
 </head>
-<img src="mirroroverview.png" style="object-fit:contain; width:15cm;                   height:auto;"><body>
+<img src="mirroroverview.jpg" style="object-fit:contain; width:15cm;                   height:auto;"><body>
 <h1>Клон</h1>
 <p style="margin-bottom: 0cm; line-height: 100%"><span lang="en-US">Надсилайте дані на інший пристрій або отримуйте їх з нього. Можна підключитися до пристрою Android із Juggluco,</span> <span lang="en-US">щоб відображати дані так само, як тут.</span> <span lang="en-US">Після отримання даних сканування дзеркальний пристрій також може </span><span lang="en-US">підключитися</span><span lang="en-US">
 </span><span lang="en-US">до</span><span lang="en-US"> датчика через Bluetooth. Щоб із датчиком зв’язувався лише один пристрій, параметр «</span><span lang="en-US"><i>ліве меню→Датчик→Використовуйте Bluetooth</i></span><span lang="en-US">» автоматично вимикається, коли потокові значення надходять через IP/TCP.</span></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> З’єднання для отримання даних працює лише тоді, коли Juggluco на передньому плані й екран увімкнено. Коли Juggluco безпосередньо підключено до датчика, з’єднання для надсилання даних працює у фоновому режимі, оскільки кожне значення глюкози надсилається одразу після отримання.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm">На цьому екрані після «WLAN» показано локальну IP-адресу Wi-Fi цього пристрою. Уведіть її на іншому пристрої в домашній мережі, до якого підключаєтеся, або на модемі для віддаленого підключення.</p>
 <p style="line-height: 100%; margin-bottom: 0cm">Після поля <i>Port</i>
 можна змінити TCP-порт, на якому ця програма очікує з’єднань.</p>
 <p style="line-height: 100%; margin-bottom: 0cm">Натиснувши <a class="western" href="https://www.juggluco.nl/Jugglucohelp/addconnection.html"><i><b>Додати підключення</b></i></a> , можна вказати вузли для підключення та спосіб зв’язку.</p>
-<p style="margin-bottom: 0cm; line-height: 100%">В Android надійні мережеві з’єднання порушуються різними оптимізаціями батареї й фоновими обмеженнями. Кнопка <a class="western" href="https://www.juggluco.nl/Jugglucohelp/battery.html"><b>Режим дрімоти?</b></a> допомагає змінити ці налаштування.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm; line-height: 100%"><sup><small><font face="monospace">[Android]</font></small></sup> В Android надійні мережеві з’єднання порушуються різними оптимізаціями батареї й фоновими обмеженнями. Кнопка <a class="western" href="https://www.juggluco.nl/Jugglucohelp/battery.html"><b>Режим дрімоти?</b></a> допомагає змінити ці налаштування.</p></blockquote>
+
 <p style="margin-bottom: 0cm; line-height: 100%"><b>Клон надсилає суми:</b>Якщо ця програма отримує значення ліків, їжі й активності від Juggluco на іншому пристрої, тут не слід додавати або змінювати їх. Увімкнення цього параметра забороняє такі дії.</p>
 <p style="line-height: 100%; margin-bottom: 0cm"><b>Синхронізувати</b> надсилає нові дані підключеному пристрою, якщо вони є, або запитує нові дані. 
 </p>

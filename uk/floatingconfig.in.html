@@ -17,22 +17,30 @@
 		p { margin-bottom: 0.1in; background: transparent }
 	</style>
 </head>
-<img src="floatingglucoseconfig.png" style="object-fit:contain; width:15cm;                   height:auto;"><body>
+<img src="floatingglucoseconfig.jpg" style="object-fit:contain; width:15cm;                   height:auto;"><body>
 <h1 class="western">Плав. глюкоза</h1>
-<p>Тут можна налаштувати розмір шрифту, колір тексту й тла плаваючого значення глюкози. 
+<p>Тут можна налаштувати розмір шрифту <sup><small><font face="monospace">[Android]</font></small></sup>, колір тексту й тла плаваючого значення глюкози. 
 </p>
-<p><b>Доторкається</b>: коли параметр увімкнено, плаваюче значення можна переміщати пальцем і зменшувати тривалим натисканням без руху. Коли його вимкнено, дотики передаються вікну під плаваючим значенням, тому програмою під ним можна користуватися. Зробити плаваюче значення недоступним для дотиків можна також <b>подвійним торканням</b> .</p>
-<p><b>Прозорий:</b> невидиме тло.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Розмір, прозорість і дотик доступні лише в Android; iOS використовує режим «картинка в картинці».</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Доторкається</b>: коли параметр увімкнено, плаваюче значення можна переміщати пальцем і зменшувати тривалим натисканням без руху. Коли його вимкнено, дотики передаються вікну під плаваючим значенням, тому програмою під ним можна користуватися. Зробити плаваюче значення недоступним для дотиків можна також <b>подвійним торканням</b> .</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Прозорий:</b> невидиме тло.</p>
 <p><b>Вище</b>: залишати плаваюче значення видимим, навіть коли Juggluco на передньому плані.</p>
 <p><b>Час</b>: часова позначка значення глюкози.</p>
 <p><b>Активний</b>: увімкнути.</p>
 <p>Параметр «Плав. глюкоза» можна вмикати й вимикати через ліве середнє меню→Плавати. 
 </p>
-<p>Перейти до Juggluco можна, торкнувшись <b>сторони зі стрілкою</b> плаваючого вікна. Подвійне торкання сторони зі значенням глюкози робить вікно недоступним для дотиків. <b>Тривале натискання</b> значення глюкози залишає лише маленьке число, щоб можна було взаємодіяти з елементами під ним. Торкніться маленького вікна, щоб знову його збільшити. Рух пальця по стороні зі значенням
-<b>переміщує</b> плаваюче вікно.</p>
-<p>Для відображення поверх інших програм Juggluco потрібен спеціальний дозвіл. На Wear OS і Android Automotive його слід надати через adb:</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Перейти до Juggluco можна, торкнувшись <b>сторони зі стрілкою</b> плаваючого вікна. Подвійне торкання сторони зі значенням глюкози робить вікно недоступним для дотиків. <b>Тривале натискання</b> значення глюкози залишає лише маленьке число, щоб можна було взаємодіяти з елементами під ним. Торкніться маленького вікна, щоб знову його збільшити. Рух пальця по стороні зі значенням
+<b>переміщує</b> плаваюче вікно.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> Для відображення поверх інших програм Juggluco потрібен спеціальний дозвіл. На Wear OS і Android Automotive його слід надати через adb:</p>
 <p style="margin-bottom: 0in"><b>adb shell pm
 grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW</b></p>
-<p style="background: transparent">На деяких годинниках, наприклад TicWatch Pro, дозвіл також можна надати в Android/Wear OS: Налаштування→Програми й сповіщення→Відомості про програму→Juggluco→Додатково→Показ поверх інших програм.</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="background: transparent"><sup><small><font face="monospace">[Android]</font></small></sup> На деяких годинниках, наприклад TicWatch Pro, дозвіл також можна надати в Android/Wear OS: Налаштування→Програми й сповіщення→Відомості про програму→Juggluco→Додатково→Показ поверх інших програм.</p></blockquote>
+
 
 </body></html>

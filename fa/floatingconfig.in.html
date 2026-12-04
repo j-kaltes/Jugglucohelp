@@ -18,18 +18,26 @@
 		p { margin-bottom: 0.1in; background: transparent }
 	</style>
 <style>body{direction:rtl;text-align:right;line-height:1.8} p,td,th{direction:rtl;text-align:right} bdi,code,pre{unicode-bidi:isolate}</style></head>
-<img src="floatingglucoseconfig.png" style="object-fit:contain; width:15cm;                   height:auto;"/>
+<img src="floatingglucoseconfig.jpg" style="object-fit:contain; width:15cm;                   height:auto;"/>
 <body dir="rtl" lang="fa-IR"><h1 class="western">نمایش شناور گلوکز</h1>
-<p>در این صفحه اندازهٔ قلم و رنگ نوشته و پس‌زمینهٔ «نمایش شناور گلوکز» را تنظیم می‌کنید.</p>
-<p>«قابل لمس»: وقتی فعال باشد، می‌توانید نمایش شناور را با انگشت جابه‌جا کنید یا با لمس طولانی بدون حرکت، آن را کوچک کنید. وقتی خاموش باشد، لمس از نمایش شناور عبور می‌کند و برنامهٔ زیر آن قابل استفاده است. با دو بار لمس نمایش شناور نیز می‌توان حالت غیرقابل‌لمس را فعال کرد.</p>
-<p>«شفاف»: پس‌زمینه دیده نمی‌شود.</p>
+<p>در این صفحه اندازهٔ قلم <sup><small><font face="monospace">[Android]</font></small></sup> و رنگ نوشته و پس‌زمینهٔ «نمایش شناور گلوکز» را تنظیم می‌کنید.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> اندازه، شفاف و قابل لمس فقط در Android موجودند؛ iOS از تصویر در تصویر استفاده می‌کند.</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> «قابل لمس»: وقتی فعال باشد، می‌توانید نمایش شناور را با انگشت جابه‌جا کنید یا با لمس طولانی بدون حرکت، آن را کوچک کنید. وقتی خاموش باشد، لمس از نمایش شناور عبور می‌کند و برنامهٔ زیر آن قابل استفاده است. با دو بار لمس نمایش شناور نیز می‌توان حالت غیرقابل‌لمس را فعال کرد.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> «شفاف»: پس‌زمینه دیده نمی‌شود.</p>
 <p>«روی برنامه»: نمایش شناور حتی وقتی Juggluco در پیش‌زمینه است نیز دیده شود.</p>
 <p>«زمان»: زمان مربوط به مقدار گلوکز را نمایش بده.</p>
 <p>«فعال»: نمایش شناور را روشن کنید.</p>
 <p>با «منوی میانی سمت چپ ← نمایش شناور» می‌توانید آن را روشن یا خاموش کنید.</p>
-<p>با لمس طرفِ پیکانِ نمایش شناور به Juggluco برمی‌گردید. دو بار لمس طرفِ عدد گلوکز، نمایش شناور را غیرقابل‌لمس می‌کند. لمس طولانی عدد گلوکز آن را کوچک می‌کند تا بتوانید با برنامهٔ زیرش کار کنید؛ با لمس نمایش کوچک دوباره بزرگ می‌شود. با لمس و کشیدن طرفِ عدد گلوکز می‌توانید نمایش شناور را جابه‌جا کنید.</p>
-<p>برای نمایش روی سایر برنامه‌ها، Juggluco به مجوز ویژه‌ای نیاز دارد. در Wear OS و Android Automotive باید آن را با دستور adb بدهید:</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> با لمس طرفِ پیکانِ نمایش شناور به Juggluco برمی‌گردید. دو بار لمس طرفِ عدد گلوکز، نمایش شناور را غیرقابل‌لمس می‌کند. لمس طولانی عدد گلوکز آن را کوچک می‌کند تا بتوانید با برنامهٔ زیرش کار کنید؛ با لمس نمایش کوچک دوباره بزرگ می‌شود. با لمس و کشیدن طرفِ عدد گلوکز می‌توانید نمایش شناور را جابه‌جا کنید.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> برای نمایش روی سایر برنامه‌ها، Juggluco به مجوز ویژه‌ای نیاز دارد. در Wear OS و Android Automotive باید آن را با دستور adb بدهید:</p>
 <p style="margin-bottom: 0in"><code>adb shell pm grant tk.glucodata android.permission.SYSTEM_ALERT_WINDOW</code></p>
-<p style="background: transparent">در بعضی ساعت‌ها (مانند TicWatch Pro) از این مسیر هم می‌توان مجوز داد: «تنظیمات Android/Wear OS ← برنامه‌ها و اعلان‌ها ← اطلاعات برنامه ← Juggluco ← پیشرفته ← نمایش روی سایر برنامه‌ها».</p>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="background: transparent"><sup><small><font face="monospace">[Android]</font></small></sup> در بعضی ساعت‌ها (مانند TicWatch Pro) از این مسیر هم می‌توان مجوز داد: «تنظیمات Android/Wear OS ← برنامه‌ها و اعلان‌ها ← اطلاعات برنامه ← Juggluco ← پیشرفته ← نمایش روی سایر برنامه‌ها».</p></blockquote>
+
 </body>
 </html>

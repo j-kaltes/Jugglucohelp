@@ -15,7 +15,7 @@
 <p style="border: none; padding: 0cm">The spinner contains the name
 of the sensor. If Juggluco is using more than one sensor at the same
 time, you can select the sensor for which to show information.</p>
-<p style="border: none; padding: 0cm"><a href="https://www.juggluco.nl/Jugglucohelp/battery.html"><i><b>Doze
+<p style="border: none; padding: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> <a href="https://www.juggluco.nl/Jugglucohelp/battery.html"><i><b>Doze
 mode</b></i></a> leads you to a screen with information on how to
 disable battery optimizations for Juggluco, that can prevent Juggluco
 from functioning.</p>
@@ -28,12 +28,15 @@ values to LibreView, instead of averages of the stream values. The
 disadvantage is that it is slower. This can be an issue on WearOS
 watches. This option has no effect on Libre 3 and US/CA/AU/KR Libre 2
 sensors; they always receive history values via Bluetooth.</p>
-<p><b>Bug</b>: only present on WearOS for Libre 3. This needs to be
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Bug</b>: only present on WearOS for Libre 3. This needs to be
 set on Samsung Galaxy Watch 5 and higher, until Samsung fixes this
 bug. Without this option, glucose values will be received 2 instead
 of 1 minute apart. Samsung Galaxy Watch 5 through Ultra always
-receive Libre 2 values spaced two minutes apart.</p>
-<p>⏰: Let Juggluco use an alarm clock function to ensure the
+receive Libre 2 values spaced two minutes apart.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> ⏰: Let Juggluco use an alarm clock function to ensure the
 correct timing of connecting to Dexcom G7 and ONE+ sensors. Without
 it, when the device is in deep sleep when not used, it will sometimes
 not awake to reconnect to the sensor and it will not immediately
@@ -46,7 +49,8 @@ Libre 3 you can delay reconnection attempts with this option, but in
 a totally different way and for different reasons: it is reported to
 result in less connection loss under Samsung Galaxy Watch9. It was
 made with the idea that fewer connection attempts could improve
-connectivity, but possibly it is because the timer wakes the device.</p>
+connectivity, but possibly it is because the timer wakes the device.</p></blockquote>
+
 <p style="border: none; padding: 0cm"><i><b>Permission</b></i>:
 Before Android 12 location permission was needed for searching for
 Bluetooth devices. Android 12 and later have a <i>Nearby devices</i>
@@ -89,7 +93,7 @@ app is allowed by Android to scan for devices within a certain time
 period is restricted. If it does more, Android just drops the
 request. The only thing you can do is turn Bluetooth off and on,
 which resets this count.</p>
-<p><b>Reset</b>: Sibionics 2 only. When switching sensor in a
+<p><b>Reset</b>: Sibionics 2 <sup><small><font face="monospace">[Android]</font></small></sup> only. When switching sensor in a
 transmitter this button should be pressed. Either when Juggluco is
 connected to the old sensor and/or when Juggluco is connect to the
 new sensor. You shouldn’t press it when the transmitter already was
@@ -99,7 +103,8 @@ the effort spent contacting the sensor, in the hope of fewer
 connection errors. May use more battery. Seems to be needed on Watch4
 with Freestyle Libre 2 sensors, but not with Freestyle Libre 3
 sensors and on none of the smartphones I tried it on.</p>
-<p style="border: none; padding: 0cm"><b>Android</b>: Let Android
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="border: none; padding: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> <b>Android</b>: Let Android
 instead of Juggluco make the connection with the sensor. Don’t use
 it! In most cases it will take longer before a connection is
 established. This option was added to work around a bug in an Android
@@ -109,7 +114,8 @@ that no connection errors or sensor errors are shown, but also no
 values are received and you can get it working again by turning off
 and on Bluetooth. Connecting a European Libre 2 sensor to two apps on
 the same phone simultaneously (which is only possible for that
-variant) can also produce this state.</p>
+variant) can also produce this state.</p></blockquote>
+
 <p style="border: none; padding: 0cm"><i><b>Info</b></i>: Gives start
 and end times and last scan and stream times of sensor.</p>
 <p style="border: none; padding: 0cm">To connect to a FreeStyle Libre

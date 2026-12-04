@@ -18,19 +18,23 @@
 		h1.ctl { font-family: "Droid Sans Devanagari"; font-size: 24pt; font-weight: bold }
 	</style>
 </head>
-<img src="floatingglucoseconfig.png" style="object-fit:contain; width:15cm; height:auto;">
+<img src="floatingglucoseconfig.jpg" style="object-fit:contain; width:15cm; height:auto;">
 <body lang="tr-TR" link="#000080" vlink="#800000" dir="ltr"><h1 class="western">Yüzen Glikoz</h1>
-<p>Burada yüzen glikozun yazı tipi boyutunu,ön plan ve arka plan
+<p>Burada yüzen glikozun yazı tipi boyutunu <sup><small><font face="monospace">[Android]</font></small></sup>,ön plan ve arka plan
 rengini ayarlayabilirsiniz. 
 </p>
-<p><b>Dokunulabilir</b>: Ayarlandığında, yüzen glikozu
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Boyut, Şeffaf ve Dokunulabilir yalnızca Android’de kullanılabilir; iOS resim içinde resim kullanır.</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Dokunulabilir</b>: Ayarlandığında, yüzen glikozu
 parmağınızla hareket ettirebilir ve uzun süre basarak (hareket
 ettirmeden) küçültebilirsiniz. Dokunma özelliği
 ayarlanmadığında, dokunmatik giriş, yüzen glikozun altındaki
 pencereye gider. Böylece yüzen glikozun altındaki uygulamayı
 kullanabilirsiniz. Ayrıca yüzen glikozu <b>çift dokunarak</b>
-dokunulmaz hale getirebilirsiniz.</p>
-<p><b>Şeffaf:</b> Arka plan görünmez.</p>
+dokunulmaz hale getirebilirsiniz.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Şeffaf:</b> Arka plan görünmez.</p>
 <p><b>Üstte</b>: Yüzen glikoz aynı zamanda Juggluco'nun üstünde
 de gösterilir.</p>
 <p><b>Zaman</b>: Glikoz değerinin zaman damgası.</p>
@@ -49,14 +53,18 @@ görüntülenmesiyle sonuçlanır, böylece altındaki uygulamayla
 etkileşime girebilirsiniz. Küçülen ekrana dokunmak onu tekrar
 büyütür. Glikoz değeri tarafına dokunurken hareket etmek, yüzen
 glikozu <b>hareket ettirir</b>.</p>
-<p>Juggluco'nun diğer uygulamalar üzerinde görüntülenmesi için
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Juggluco'nun diğer uygulamalar üzerinde görüntülenmesi için
 özel bir izne ihtiyaç vardır. WearOS ve Android Automotive'de bu
-izni vermek için adb kullanmanız gerekir:</p>
+izni vermek için adb kullanmanız gerekir:</p></blockquote>
+
 <p style="margin-bottom: 0cm"><b>adb shell pm grant tk.glucodata
 android.permission.SYSTEM_ALERT_WINDOW</b></p>
-<p>Bazı saatlerde (örneğin TicWatch Pro) buna şu şekilde de izin
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Bazı saatlerde (örneğin TicWatch Pro) buna şu şekilde de izin
 verebilirsiniz: Android/WearOS ayarlar &gt; Uygulamalar ve
 bildirimler &gt; Uygulama bilgisi &gt; Juggluco &gt; Gelişmiş &gt;
-Diğer uygulamaların üzerinde görüntüle.</p>
+Diğer uygulamaların üzerinde görüntüle.</p></blockquote>
+
 </body>
 </html>

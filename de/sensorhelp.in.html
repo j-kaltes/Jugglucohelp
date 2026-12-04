@@ -16,10 +16,12 @@
 Spinner enthält den Namen des Sensors.&nbsp;Wenn Juggluco
 gleichzeitig mehr als einen Sensor verwendet, können Sie auswählen,
 für welchen Sensor Informationen angezeigt werden sollen.</font></p>
-<p style="border: none; padding: 0in"><font face="times new roman"><i><b>Doze-Modus</b></i></font>
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="border: none; padding: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> <font face="times new roman"><i><b>Doze-Modus</b></i></font>
 <font face="times new roman">führt Sie zu einem Bildschirm mit
 Informationen zum Deaktivieren der Batterieoptimierung für Juggluco,
-die die Funktion von Juggluco verhindern können.</font></p>
+die die Funktion von Juggluco verhindern können.</font></p></blockquote>
+
 <p style="border: none; padding: 0in"><font face="times new roman"><i><b>Berechtigung</b></i></font><font face="times new roman">:
 Frühere Versionen von Juggluco benötigten eine
 Standortberechtigung, um die Geräteadresse des Sensors zu
@@ -45,8 +47,11 @@ Durchschnittswerte der Streamwerte gesendet. Der Nachteil ist, dass
 es langsamer ist. Dies kann bei WearOS-Uhren ein Problem sein. Diese
 Option ist für Libre 3-Sensoren und US Libre 2-Sensoren immer
 aktiviert.</p>
-<p><b>Bug</b>: Nur unter WearOS für Libre 3 vorhanden. Dies muss auf der Samsung Galaxy Watch 5 und höher eingestellt werden, bis Samsung diesen Fehler behebt. Ohne diese Option werden die Glukosewerte im Abstand von 2 statt 1 Minute empfangen.</p>
-<p>⏰: Lassen Sie Juggluco eine Weckerfunktion verwenden, um den
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Bug</b>: Nur unter WearOS für Libre 3 vorhanden. Dies muss auf der Samsung Galaxy Watch 5 und höher eingestellt werden, bis Samsung diesen Fehler behebt. Ohne diese Option werden die Glukosewerte im Abstand von 2 statt 1 Minute empfangen.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> ⏰: Lassen Sie Juggluco eine Weckerfunktion verwenden, um den
 richtigen Zeitpunkt für die Verbindung mit Dexcom G7/ONE+-Sensoren
 sicherzustellen. Wenn sich das Gerät sonst im Tiefschlaf befindet
 und nicht verwendet wird, wacht es manchmal nicht auf, um sich wieder
@@ -55,7 +60,8 @@ Glukosewert. Meine WearOS-Uhr hatte dieses Problem mitten in der
 Nacht, wahrscheinlich weil ich mich sehr wenig bewegte. Aufgrund des
 anschließenden Auffüllens und des langsamen Erwachens habe ich es
 nicht auf der Uhr und auf dem Telefon gesehen, sondern nur in den
-Protokolldateien.</p>
+Protokolldateien.</p></blockquote>
+
 <p><b>Entkoppeln</b>: Linx/Lumiflex/Aidex X-Sensoren merken sich das Smartphone oder die Smartwatch, mit der sie gekoppelt sind, und lassen sich nicht mit anderen Geräten verbinden. Durch Drücken von „Entkoppeln“ wird ein Befehl an den Sensor gesendet. Bei erfolgreicher Ausführung können sich andere Smartphones oder Smartwatches wieder mit dem Sensor verbinden. Wenn Sie über das linke Menü → Uhren → WearOS-Konfigurieren → „Direkte Sensor-…“ den Sensor von der Smartwatch auf die Smartwatch übertragen, wird die Kopplung automatisch aufgehoben. In diesem Fall sollten Sie nicht die Option „Entkoppeln“ verwenden.</p>
 <p><b>Löschen</b>: (Diese Taste ist nur bei Verbindung mit Linx/Lumiflex/Aidex X-Sensoren vorhanden.) Durch Drücken dieser Taste werden alle Glukosewerte vom Sensor gelöscht und der Sensor wie ein neuer Sensor neu gestartet. Dadurch kann der Sensor länger als 15 Tage verwendet werden. Bei meinem Test waren die nach Ablauf des Sensorzeitraums empfangenen Werte jedoch völlig unbrauchbar und wiesen nur etwa die Hälfte der Werte des parallel verwendeten Libre 3-Sensors auf.</p>
 <p style="border: none; padding: 0in"><font face="times new roman"><b>Vergessen</b>:
@@ -76,7 +82,7 @@ Batterieleistung verbraucht. Scheint auf Watch4 mit Freestyle Libre
 2-Sensoren benötigt zu werden, aber nicht mit Freestyle Libre
 3-Sensoren und auf keinem der Smartphones, auf denen ich es
 ausprobiert habe.</font></p>
-<p style="border: none; padding: 0in"><font face="times new roman"><i><b>Android</b></i></font><font face="times new roman">:
+<p style="border: none; padding: 0in"><sup><small><font face="monospace">[Android]</font></small></sup> <font face="times new roman"><i><b>Android</b></i></font><font face="times new roman">:
 Lassen Sie Android anstelle von Juggluco die Verbindung mit dem
 Sensor herstellen.</font></p>
 <p style="border: none; padding: 0in"><font face="times new roman"><i><b>Info</b></i></font>&nbsp;<font face="times new roman">:

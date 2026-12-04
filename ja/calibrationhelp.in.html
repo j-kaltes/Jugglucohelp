@@ -7,7 +7,7 @@
 	<meta name="created" content="2025-07-25T10:30:51.021840728"/>
 	<meta name="changed" content="2026-01-05T15:24:45.157863963"/>
 </head>
- <img src="CalibrationSettings.png" alt="Calibration Settings" style="object-fit:contain; width:15cm;                   height:auto;">
+ <img src="CalibrationSettings.jpg" alt="Calibration Settings" style="object-fit:contain; width:15cm;                   height:auto;">
 <body lang="ja" dir="ltr"><h1>校正</h1>
 <p>Juggluco 10.0.0 以降は、センサーを校正する機能を備えています。</p>
 <p><i><b>血糖値</b></i>: 指先穿刺による血糖測定を表すラベルを指定します。これにより、そのラベルで入力されたすべての血糖値が校正に使用されます。ただし、左中メニュー → <a href="https://www.juggluco.nl/Jugglucohelp/newamount.html">新規記録</a>で「<i>除外</i>」をチェックして入力した血糖値は校正に使用されません。変化率が(絶対的に)大きすぎる場合は自動的に除外されます。</p>
@@ -24,9 +24,11 @@
 <p>このとき <b>a</b> は 1 と異なる値になり得ます。多様な校正があることが重要です。例えば、すべての血糖測定が血糖値 90 mg/dL (5 mmol/L) 付近で行われ、センサー値が 54 mg/dL から 180 mg/dL (3 mmol/L から 10 mmol/L) に分布している場合、これらの値は <b>a</b> の値を推定するのに十分多様ではありません。</p>
 <p>Juggluco は血糖測定値をその古さに応じて重み付けします。現在の血糖値の重みは 1 で、古い血糖値の重みは小さくなります。校正も重み付けされ、古い校正の影響は小さくなります。これにより、a は時間とともに 1 に、b は時間とともに 0 に近づきます。</p>
 <p>使用された血糖測定値の合計重みが、校正にどれだけの重みが与えられるかを決定します。最近の血糖測定値が多いほど、校正済み血糖値はこれらの測定値から推定された血糖値と CGM (持続血糖モニタリング) 血糖値の最良適合に近くなります。</p>
-<p>履歴値は瞬時には校正できません。値の校正は Libre センサーでは 21 分後、CareSens Air センサーでは 31 分後に実行されるよう設定されていますが、それより遅くなることが多いです。また、ストリーム校正は次の CGM 値が利用できるように後で繰り返されます。</p>
+<p>履歴値は瞬時には校正できません。値の校正は Libre センサーでは 21 分後、CareSens Air <sup><small><font face="monospace">[Android]</font></small></sup> センサーでは 31 分後に実行されるよう設定されていますが、それより遅くなることが多いです。また、ストリーム校正は次の CGM 値が利用できるように後で繰り返されます。</p>
 <p><i><b>有効</b></i>:</p>
-<p>有効が設定されている場合、校正済み血糖値はアラーム、ブロードキャスト、Health Connect、Juggluco の Nightscout/xDrip Web サーバー、ウォッチへの送信血糖値、フローティング血糖に使用されます。Juggluco の右側には校正済み値が大きなフォントで表示され、その後に未校正値が小さなフォントで表示されます。Libreview への送信には決して使用されません。</p>
+<p>有効が設定されている場合、校正済み血糖値はアラーム、ブロードキャスト <sup><small><font face="monospace">[Android]</font></small></sup>、Health Connect <sup><small><font face="monospace">[Android]</font></small></sup>、Juggluco の Nightscout/xDrip Web サーバー、ウォッチへの送信血糖値、フローティング血糖に使用されます。Juggluco の右側には校正済み値が大きなフォントで表示され、その後に未校正値が小さなフォントで表示されます。Libreview への送信には決して使用されません。</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco は Health Connect の代わりに Apple Health を使用します。</blockquote>
+
 <p>校正済み血糖値の曲線の表示は、右中メニューの「ストリーム」と「履歴」の前のスイッチでオン/オフを切り替えます。生の値は「ストリーム」と「履歴」の後のチェックボックスでオン/オフを切り替えます。</p>
 <p><i><b>すべての値</b></i><b>:</b> 一部の値には校正済み値がありません。「<i>すべての値</i>」がチェックされていない場合、校正済み値の曲線には何も表示されません。「<i>すべての値</i>」がチェックされている場合、未校正値が表示されます。これにより、右中メニュー → ストリームで生の値をオフにしても、すべての値を見られます。</p>
 <p><br/>

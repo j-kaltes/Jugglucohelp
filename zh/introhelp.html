@@ -142,10 +142,10 @@ function setbaseurl(){
    setbaseurl();
    </script> 
   <base href="https://www.juggluco.nl/Jugglucohelp/" id="baseurl" target="_blank"></head>
-  <img src="left.png" style="object-fit:contain; width:15cm;                   height:auto;margin: 1cm 1cm 1cm 1cm;">
-    <img src="leftmiddle.png" style="object-fit:contain; width:15cm;                   height:auto;margin: 1cm 1cm 1cm 1cm;">
-    <img src="rightmiddle.png" style="object-fit:contain; width:15cm;                   height:auto;margin: 1cm 1cm 1cm 1cm;">
-    <img src="right.png" style="object-fit:contain; width:15cm;                   height:auto;margin: 1cm 1cm 1cm 1cm;">
+  <img src="left.jpg" style="object-fit:contain; width:15cm;                   height:auto;margin: 1cm 1cm 1cm 1cm;">
+    <img src="leftmiddle.jpg" style="object-fit:contain; width:15cm;                   height:auto;margin: 1cm 1cm 1cm 1cm;">
+    <img src="rightmiddle.jpg" style="object-fit:contain; width:15cm;                   height:auto;margin: 1cm 1cm 1cm 1cm;">
+    <img src="right.jpg" style="object-fit:contain; width:15cm;                   height:auto;margin: 1cm 1cm 1cm 1cm;">
   
 <!--***********************************************************************************-->
 <!--***********************************************************************************-->
@@ -159,6 +159,8 @@ function setbaseurl(){
                  color="#4f81bd"><font face="Calibri, serif"><i><b>和 3</b></i></font></font>
           传感器的血糖值。</font></p>
           <p style="line-height: 115%; margin-bottom: 0in"><font color="#ffffff">当程序首次运行时，你可以（在初始化之后）通过将其靠近智能手机的NFC传感器来扫描Freestyle Libre <b>2</b> 传感器。之后，Juggluco将尝试与Freestyle Libre 2传感器建立蓝牙连接，并在不进行扫描的情况下每分钟接收一次血糖值。</font></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><font color="#ffffff"><font color="#ffffff"><sup><small><font face="monospace">[iOS]</font></small></sup></font> 通过 NFC 扫描前，请先选择左侧菜单中的 NFC。</font></blockquote>
+
           <p style="line-height: 115%; margin-bottom: 0in"><font color="#ffffff">要接管已激活的FreeStyle Libre <b>3</b> 传感器（我不知道中国大陆是否可用），你需要在 <a href="https://www.juggluco.nl/Jugglucohelp/zh/libreview.html">设置->Libreview</a> 中指定你用于激活传感器的Libreview账户信息，按下 <a href="https://www.juggluco.nl/Jugglucohelp/zh/getaccountidhelp.html">"获取账户ID"</a> 并等待账户ID到达后再进行扫描。</font></p>
           <p style="line-height: 115%; margin-bottom: 0in"><font color="#ffffff"><span
                  lang="en-US">该程序包含四个</span> <font color="#4f81bd"><font
@@ -214,6 +216,8 @@ function setbaseurl(){
                face="Cambria, serif"><span lang="en-US"><b>导出</b></span></font></font><span lang="en-US">会将数据以.csv（制表符分隔值）格式保存到文件中。</span><font color="#4f81bd"><font face="Cambria, serif"><span
                  lang="en-US"><b>镜像</b></span></font></font> <span lang="en-US">可以通过IP/TCP将数据发送到运行此应用程序的不同设备上，以显示相同的信息。</span><font color="#4f81bd"><font face="Cambria, serif"><span lang="en-US"><b>列表</b></span></font></font><span lang="en-US">提供了输入数字的列表。如果Juggluco通过蓝牙接收到足够的血糖值，你可以通过点击</span><font color="#4f81bd"><font face="Cambria, serif"><span
                  lang="en-US"><b>统计</b></span></font></font><span lang="en-US">来查看一些统计数据。它显示了在某些血糖范围内的测量百分比、血糖管理指标（HbA1c的预测指标）、血糖波动性以及每天每个时刻低于100%、95%、75%、50%、25%和0%的血糖值的总结图。</span><span lang="en-US">在</span><font color="#4f81bd"><font face="Cambria, serif"><span lang="en-US"><b>播报</b></span></font></font><span lang="en-US">中，你可以让Juggluco朗读传入的血糖值、触摸的图表元素或消息。<b>悬浮窗</b>打开</span><font color="#4f81bd"><font face="Cambria, serif"><span lang="en-US"><b>悬浮血糖</b></span></font></font><span lang="en-US">。一个在其他应用上方屏幕上显示的血糖值。<a href="https://www.juggluco.nl/Jugglucohelp/zh/floatingconfig.html" onclick= "location.href=this.href+'?unit='+unitstr;return false;"  >在设置中，你可以更改其颜色和大小。</a></span></font></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><font color="#ffffff"><font color="#ffffff"><sup><small><font face="monospace">[iOS]</font></small></sup></font> 大小、透明和可触摸仅在 Android 上可用；iOS 使用画中画显示悬浮血糖。</font></blockquote>
+
       <p style="line-height: 100%; orphans: 0; widows: 0; margin-top: 0.08in; margin-bottom: 0.08in; background: transparent; page-break-after: avoid">
       <font color="#ffffff"><font style="font-size: 12pt" size="3"><i>菜单 1: 左侧</i></font></font></p>
 <p><font color="#ffff6d"><tt>主菜单&nbsp;[&nbsp;]<br><br>
@@ -221,7 +225,7 @@ function setbaseurl(){
 <a href="https://www.juggluco.nl/Jugglucohelp/zh/sensorhelp.html">传感器</a><br><br>
 <a href="https://www.juggluco.nl/Jugglucohelp/zh/settinghelp.html" onclick="location.href=this.href+'?unit='+unitstr;return false;">设置</a><br><br>
 <a href="https://www.juggluco.nl/Jugglucohelp/zh/about.html">关于</a><br><br>
-关闭应用</tt></font></p>
+关闭应用 <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></tt></font></p>
 <p style="line-height: 115%; margin-bottom: 0in"><font color="#ffffff"><span
        lang="en-US">在</span><font color="#4f81bd"><font face="Cambria, serif"><span
            lang="en-US"><b>左侧菜单</b></span></font></font><span lang="en-US">中，
@@ -236,7 +240,7 @@ UI决定是否显示安卓控制和状态栏。在</span><font
            lang="en-US"><b>传感器</b></span></font></font><span lang="en-US">中，
 你可以查看与传感器的连接情况。点击</span><font
        color="#4f81bd"><font face="Cambria, serif"><span lang="en-US"><b>主菜单</b></span></font></font>
-<span lang="en-US">可以同时显示所有提到的菜单，以便talkback可以阅读。关闭应用可以用来退出Juggluco。</span></font></p>
+<span lang="en-US">可以同时显示所有提到的菜单，以便talkback可以阅读。关闭应用 <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font>可以用来退出Juggluco。</span></font></p>
 <p style="line-height: 115%; margin-bottom: 0in"><br>
 </p>
 <p style="line-height: 115%; margin-bottom: 0in"><br>

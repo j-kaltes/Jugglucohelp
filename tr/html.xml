@@ -104,6 +104,8 @@ aşağıdakilerden biri olabilir:</p>
 uygulamaların Juggluco\'dan glikoz değerlerini alabileceği bir web
 sunucusu içerir. xDrip saatleri ve bazı Nightscout uygulamaları
 tarafından kullanılabilir.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Web sunucusu yalnızca Juggluco ön plandayken ve ekran açıkken çalışır.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm">xDrip web sunucusunu
 kullanmak için yapılmış uygulamaları kullanmak nispeten
 kolaydır. Sadece<i> </i><i><b>Aktif</b></i><span style="font-style: normal"><b>
@@ -438,6 +440,8 @@ temas kurulur.</p>
 (ayna) uygulaması olarak çalışmasını istiyorsanız <b>Gelen</b>’i
 seçin. 
 </p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Veri alan ayna bağlantısı yalnızca Juggluco ön plandayken ve ekran açıkken çalışır.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm">Bu cihazın
 <b>gönderici</b> olmasını istiyorsanız, hangi verilerin
 gönderileceğini belirtmeniz gerekir.</p>
@@ -596,7 +600,7 @@ Bu durum mevcut veri bildirimi için geçerlidir.</p>
 <string name="battery" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/battery.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/battery.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/battery.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/battery.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/battery.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/battery.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/battery.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/battery.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/battery.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/battery.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/battery.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/battery.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/battery.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/battery.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/battery.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/battery.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/battery.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/battery.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/battery.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/battery.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/battery.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">
-Çalışmaya devam et</h1>
+Çalışmaya devam et <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p style="line-height: 100%; margin-bottom: 0cm">Normalde bir android
 cihaz kullanılmadığında, daha az enerji kullanmak için uyku
 moduna geçer. Bluetooth veya TCP/IP üzerinden glikoz değerlerini
@@ -644,6 +648,8 @@ sensörle iletişim kurduğundan emin olmak için, Akış değerleri
 IP/TCP üzerinden geldiğinde &quot;</span><span lang="tr-TR"><i>Sol
 Menü &gt; Sensör &gt; Bluetooth Kullan</i></span><span lang="tr-TR">&quot;
 otomatik olarak kapatılır.</span></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Veri alan ayna bağlantısı yalnızca Juggluco ön plandayken ve ekran açıkken çalışır. Juggluco doğrudan sensöre bağlıysa gönderen ayna bağlantısı arka planda çalışmaya devam eder, çünkü her glikoz değeri alınır alınmaz gönderilir.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm">Bu ekranda <i>wlan</i>\'dan
 sonra bu cihazın yerel wlan IP\'si gösterilir, bunu bağlandığınız
 ev ağınızdaki diğer cihazda (ya da uzaktan bağlanıyorsanız
@@ -654,10 +660,12 @@ değiştirebilirsiniz.</p>
 <p style="line-height: 100%; margin-bottom: 0cm"><a class="western" href="https://www.juggluco.nl/Jugglucohelp/tr/addconnection.html"><i><b>Bağlantı
 ekle</b></i></a>\'ye tıklayarak hangi ana bilgisayarlara nasıl
 bağlanacağınızı belirtebilirsiniz.</p>
-<p style="line-height: 100%; margin-bottom: 0cm">Güvenilir bir ağ
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="line-height: 100%; margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Güvenilir bir ağ
 bağlantısı Android\'de pil optimizasyonu ve arka plan kısıtlamaları
 nedeniyle kesintiye uğrarsa, <a class="western" href="https://www.juggluco.nl/Jugglucohelp/tr/battery.html"><b>Uyku
-modu</b></a>na basmak bunu değiştirmenize yardımcı olur.</p>
+modu</b></a>na basmak bunu değiştirmenize yardımcı olur.</p></blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm">Juggluco bir Ayna
 (klon) uygulaması olarak çalışıyorsa (Juggluco çalıştıran
 başka bir cihazdan glikoz değerlerini alıyorsa), düşük ve
@@ -719,7 +727,7 @@ Kontrol) basılarak simüle edilebilir.</p>
 <string name="disturbhelp" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/disturbhelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/disturbhelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/disturbhelp.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/disturbhelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/disturbhelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/disturbhelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/disturbhelp.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/disturbhelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/disturbhelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/disturbhelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/disturbhelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/disturbhelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/disturbhelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/disturbhelp.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/disturbhelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/disturbhelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/disturbhelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/disturbhelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/disturbhelp.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/disturbhelp.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">
-&quot;<i>Rahatsız </i><i>E</i><i>tmeyin</i>&quot; Modu</h1>
+&quot;<i>Rahatsız </i><i>E</i><i>tmeyin</i>&quot; Modu <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p><meta name="created" content="00:00:00">Bazı cihazlarda, alarmlar
 &quot;<i>Rahatsız Etmeyin</i>&quot; modu sırasında çalışmaz.
 &quot;<i>Rahatsız Etmeyin</i>&quot; ile alarm çalmadan önce
@@ -739,7 +747,7 @@ bir duruma sebep olur.</p>
 <string name="flashpermission" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/flashpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/flashpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/flashpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/flashpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/flashpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/flashpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/flashpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/flashpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/flashpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/flashpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/flashpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/flashpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/flashpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/flashpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/flashpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/flashpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/flashpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/flashpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/flashpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/flashpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">
-Flaş Kullanımı</h1>
+Flaş Kullanımı <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p style="line-height: 100%; margin-bottom: 0cm">Flaş kullanımının
 bazı akıllı telefonlarda kamera izni gerektirdiği iddia ediliyor.
 Bu nedenle Juggluco önceki sürümlerde bu izni istemişti. Test
@@ -759,17 +767,21 @@ daha sonra tekrar kamera iznini kapatabilirsiniz.</p>
 <string name="floatingconfig" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/floatingconfig.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/floatingconfig.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/floatingconfig.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/floatingconfig.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/floatingconfig.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/floatingconfig.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/floatingconfig.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/floatingconfig.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/floatingconfig.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/floatingconfig.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/floatingconfig.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/floatingconfig.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/floatingconfig.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/floatingconfig.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/floatingconfig.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/floatingconfig.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/floatingconfig.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/floatingconfig.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/floatingconfig.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">Yüzen Glikoz</h1>
-<p>Burada yüzen glikozun yazı tipi boyutunu,ön plan ve arka plan
+<p>Burada yüzen glikozun yazı tipi boyutunu <sup><small><font face="monospace">[Android]</font></small></sup>,ön plan ve arka plan
 rengini ayarlayabilirsiniz. 
 </p>
-<p><b>Dokunulabilir</b>: Ayarlandığında, yüzen glikozu
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Boyut, Şeffaf ve Dokunulabilir yalnızca Android’de kullanılabilir; iOS resim içinde resim kullanır.</blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Dokunulabilir</b>: Ayarlandığında, yüzen glikozu
 parmağınızla hareket ettirebilir ve uzun süre basarak (hareket
 ettirmeden) küçültebilirsiniz. Dokunma özelliği
 ayarlanmadığında, dokunmatik giriş, yüzen glikozun altındaki
 pencereye gider. Böylece yüzen glikozun altındaki uygulamayı
 kullanabilirsiniz. Ayrıca yüzen glikozu <b>çift dokunarak</b>
-dokunulmaz hale getirebilirsiniz.</p>
-<p><b>Şeffaf:</b> Arka plan görünmez.</p>
+dokunulmaz hale getirebilirsiniz.</p></blockquote>
+
+<p><sup><small><font face="monospace">[Android]</font></small></sup> <b>Şeffaf:</b> Arka plan görünmez.</p>
 <p><b>Üstte</b>: Yüzen glikoz aynı zamanda Juggluco\'nun üstünde
 de gösterilir.</p>
 <p><b>Zaman</b>: Glikoz değerinin zaman damgası.</p>
@@ -788,15 +800,19 @@ görüntülenmesiyle sonuçlanır, böylece altındaki uygulamayla
 etkileşime girebilirsiniz. Küçülen ekrana dokunmak onu tekrar
 büyütür. Glikoz değeri tarafına dokunurken hareket etmek, yüzen
 glikozu <b>hareket ettirir</b>.</p>
-<p>Juggluco\'nun diğer uygulamalar üzerinde görüntülenmesi için
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Juggluco\'nun diğer uygulamalar üzerinde görüntülenmesi için
 özel bir izne ihtiyaç vardır. WearOS ve Android Automotive\'de bu
-izni vermek için adb kullanmanız gerekir:</p>
+izni vermek için adb kullanmanız gerekir:</p></blockquote>
+
 <p style="margin-bottom: 0cm"><b>adb shell pm grant tk.glucodata
 android.permission.SYSTEM_ALERT_WINDOW</b></p>
-<p>Bazı saatlerde (örneğin TicWatch Pro) buna şu şekilde de izin
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> Bazı saatlerde (örneğin TicWatch Pro) buna şu şekilde de izin
 verebilirsiniz: Android/WearOS ayarlar &gt; Uygulamalar ve
 bildirimler &gt; Uygulama bilgisi &gt; Juggluco &gt; Gelişmiş &gt;
-Diğer uygulamaların üzerinde görüntüle.</p>
+Diğer uygulamaların üzerinde görüntüle.</p></blockquote>
+
 ]]>
 </string>
 <string name="garminconfig" >
@@ -849,6 +865,8 @@ kimliği yine de sensörü NFC aracılığıyla taramak için
 kullanılacaktır. Bu şekilde Juggluco, verileri Abbotts Libre 3
 uygulamasının kullandığından farklı bir Libreview hesabına
 gönderir.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> NFC ile taramadan önce sol menüden NFC’yi seçin.</blockquote>
+
 ]]>
 </string>
 <string name="getlib" >
@@ -928,7 +946,7 @@ diyabetli kişilerde kan şekerinin kontrolü için kullanılan bir
 uygulamadır. Freestyle Libre (0 ve 2) sensörlerini tarayabilir (NFC
 aracılığıyla) ve </font><font color="#4f81bd"><i><b>Freestyle
 Libre 2</b></i></font><font color="#ffffff"> ve </font><font color="#4f81bd"><i><b>3</b></i></font><font color="#ffffff">,
-</font><font color="#4f81bd"><i><b>Sibionics GS1Sb</b></i></font><font color="#ffffff">
+</font><font color="#4f81bd"><i><b>Sibionics GS1Sb <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></b></i></font><font color="#ffffff">
 ve </font><font color="#4f81bd"><i><b>Dexcom G7/ONE+</b></i></font><font color="#ffffff">
 sensörlerinden glikoz değerlerini alabilir.</font></p>
 <p style="line-height: 115%; margin-bottom: 0cm"><font color="#ffffff">Program
@@ -945,7 +963,9 @@ belirtmeniz, <a href="https://www.juggluco.nl/Jugglucohelp/tr/getaccountidhelp.h
 Kimliği Al&quot;</a>\'a basmanız ve taramadan önce Hesap Kimliğinin
 gelmesini beklemeniz gerekir. </font>
 </p>
-<p><font color="#ffffff"><font color="#4f81bd"><i><b>Sibionics GS1Sb</b></i></font>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><font color="#ffffff"><font color="#ffffff"><sup><small><font face="monospace">[iOS]</font></small></sup></font> NFC ile taramadan önce sol menüden NFC’yi seçin.</font></blockquote>
+
+<p><font color="#ffffff"><font color="#4f81bd"><i><b>Sibionics GS1Sb <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></b></i></font>
 ve <font color="#4f81bd"><i><b>Dexcom G7/ONE+</b></i></font>
 sensörlerine bağlanmak için <i>Sol Menü &gt; Fotoğraf</i> ile
 kutu üzerindeki veri matrisini taramanız gerekir. Dexcom G7/ONE+
@@ -1082,6 +1102,8 @@ Glikoz</b></span></font></font><font color="#ffffff"> </font><font color="#fffff
 üzerinde sürekli glikoz değerini gösteren küçük ekran açar.</span></font><font color="#ffffff">
 </font><a href="https://www.juggluco.nl/Jugglucohelp/tr/floatingconfig.html" onclick="location.href=this.href+\'?unit=\'+unitstr;return false;"><font color="#ffffff"><span lang="tr-TR">Ayarlar\'da
 renk ve boyutunu değiştirebilirsiniz.</span></font></a></p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><font color="#ffffff"><font color="#ffffff"><sup><small><font face="monospace">[iOS]</font></small></sup></font> Boyut, Şeffaf ve Dokunulabilir yalnızca Android’de kullanılabilir; iOS resim içinde resim kullanır.</font></blockquote>
+
 <p style="line-height: 100%; orphans: 0; widows: 0; margin-top: 0.2cm; margin-bottom: 0.2cm; background: transparent; page-break-after: avoid">
 <font color="#ffffff"><font size="3" style="font-size: 12pt"><i>Menü
 1: Sol Menü</i></font></font></p>
@@ -1091,7 +1113,7 @@ Menüler&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[&nbsp;]<br><br>
 <a href="https://www.juggluco.nl/Jugglucohelp/tr/sensorhelp.html">Sensör</a><br><br>
 <a href="https://www.juggluco.nl/Jugglucohelp/tr/settinghelp.html" onclick="location.href=this.href+\'?unit=\'+unitstr;return false;">Ayarlar</a><br><br>
 Fotoğraf<br><br>
-Kapat</tt></font></p>
+Kapat <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></tt></font></p>
 <p style="line-height: 115%; margin-bottom: 0cm"><font color="#4f81bd"><font face="Cambria, serif"><span lang="tr-TR"><b>Sol
 Menüde</b></span></font></font><font color="#ffffff"><span lang="tr-TR">
 şunları</span></font><font color="#ffffff"> </font><font color="#ffffff"><span lang="tr-TR">bulabilirsiniz:
@@ -1115,7 +1137,7 @@ menüleri aynı anda seslendirmek için </span></font><font color="#4f81bd"><fon
 dokun</span></font><font color="#ffffff"><span lang="tr-TR">un.</span></font><font color="#ffffff"><span lang="tr-TR">
 Juggluco’</span></font><font color="#ffffff"><span lang="tr-TR">dan</span></font><font color="#ffffff"><span lang="tr-TR">
 </span></font><font color="#ffffff"><span lang="tr-TR">ç</span></font><font color="#ffffff"><span lang="tr-TR">ıkmak
-için </span></font><font color="#4f81bd"><font face="Cambria, serif"><span lang="tr-TR"><b>Kapat</b></span></font></font><font color="#4f81bd"><font face="Cambria, serif"><span lang="tr-TR"><b>
+için </span></font><font color="#4f81bd"><font face="Cambria, serif"><span lang="tr-TR"><b>Kapat <font color="#ffffff"><sup><small><font face="monospace">[Android]</font></small></sup></font></b></span></font></font><font color="#4f81bd"><font face="Cambria, serif"><span lang="tr-TR"><b>
 </b></span></font></font><font color="#ffffff"><span lang="tr-TR">kullanıl</span></font><font color="#ffffff"><span lang="tr-TR">ır</span></font><font color="#ffffff"><span lang="tr-TR">.</span></font></p>
 ]]>
 </string>
@@ -1385,7 +1407,7 @@ gönderilmez.</p>
 <string name="locationpermission" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/locationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/locationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/locationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/locationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/locationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/locationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/locationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/locationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/locationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/locationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/locationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/locationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/locationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/locationpermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/locationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/locationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/locationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/locationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/locationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/locationpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">
-Konum İzni</h1>
+Konum İzni <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p style="margin-bottom: 0cm">Android 6 ila 11 çalıştıran
 cihazların Bluetooth cihazlarını bulmak için konum iznine
 ihtiyacı vardır. Bu izin <b>Sibionics</b> ve <b>Dexcom</b> için
@@ -1432,7 +1454,7 @@ ekleyebilirsiniz.</p>
 <string name="nearbypermission" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/nearbypermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/nearbypermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/nearbypermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/nearbypermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/nearbypermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/nearbypermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/nearbypermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/nearbypermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/nearbypermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/nearbypermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/nearbypermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/nearbypermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/nearbypermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/nearbypermission.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/nearbypermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/nearbypermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/nearbypermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/nearbypermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/nearbypermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nearbypermission.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">
-Yakındaki Cihazlar İzni</h1>
+Yakındaki Cihazlar İzni <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p style="line-height: 100%; margin-bottom: 0cm">Juggluco\'nun,
 Freestyle Libre 2 ve 3 sensörlerinden Bluetooth aracılığıyla
 glikoz değerlerini almak için <i>Y</i><i>akındaki Cihazlar İznine</i>
@@ -1462,6 +1484,8 @@ dozları belirli bir tarih ve saatten <b>sonraki</b> dozlarla
 sınırlayabilirsiniz. Kalemin hafızasında yüzlerce doz olduğunda,
 bunların hepsinin NFC aracılığıyla Juggluco tarafından alınması
 30 saniyeden fazla sürebilir.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> NFC ile taramadan önce sol menüden NFC’yi seçin.</blockquote>
+
 <p>Sol menü &gt; Ayarlar &gt; <a href="https://www.juggluco.nl/Jugglucohelp/tr/labelhelp.html">Sayı
 Etiketleri</a> altında bir öğünün karbonhidratlarını hangi
 etikete girdiğiniz de belirtilir. <i>Yeni miktar</i>\'da, bu etiket
@@ -1516,7 +1540,7 @@ silinebilir.</p>
 <string name="notificationpermission" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/notificationpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/notificationpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/notificationpermission.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/notificationpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/notificationpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/notificationpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/notificationpermission.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/notificationpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/notificationpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/notificationpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/notificationpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/notificationpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/notificationpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/notificationpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/notificationpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/notificationpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/notificationpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/notificationpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/notificationpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">
-Bildirimler</h1>
+Bildirimler <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p>Juggluco, Freestyle Libre 0 sensörleriyle kullanılmadığı
 sürece, Juggluco her dakika doğrudan sensörden Bluetooth veya bir
 ağ bağlantısı aracılığıyla glikoz ölçümü almak için arka
@@ -1731,7 +1755,8 @@ değerler gönderilecektir. Dezavantajı ise daha yavaş olmasıdır.
 Bu, WearOS saatlerinde bir sorun olabilir. Bu seçeneğin Libre 3 ve
 US Libre 2 sensörleri üzerinde hiçbir etkisi yoktur; geçmiş
 değerlerini her zaman Bluetooth aracılığıyla alırlar.</p>
-<p>⏰: Juggluco\'nun Dexcom G7 ve ONE+ sensörlerine bağlanmanın
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p><sup><small><font face="monospace">[Android]</font></small></sup> ⏰: Juggluco\'nun Dexcom G7 ve ONE+ sensörlerine bağlanmanın
 doğru zamanlamasını sağlamak için bir çalar saat işlevi
 kullanmasına izin verin. Bu olmadan, cihaz kullanılmayıp derin
 uykudayken bazen sensöre yeniden bağlanmak için uyanmaz ve hemen
@@ -1740,7 +1765,8 @@ yarısı, muhtemelen çok az hareket ettiğim için oldu.
 Sonrasındaki yavaş uyanma nedeniyle bunu saatte ve telefonda
 görmedim, yalnızca günlük dosyalarında gördüm. Telefonumun bu
 ayara ihtiyacı yok ve bu işlev açıldığında daha kötü
-performans gösteriyor gibi görünüyor.</p>
+performans gösteriyor gibi görünüyor.</p></blockquote>
+
 <p style="border: none; padding: 0cm"><i><b>İzin</b></i>:
 Juggluco\'nun önceki sürümleri, sensörün cihaz adresini bulmak
 için konum izni gerektiriyordu. Bu, kullandığım sensörler için
@@ -1771,7 +1797,8 @@ bağlantı hatası umuduyla sensörle temas çabasını artırır,
 ancak daha fazla pil gücü kullanabilir. Freestyle Libre 2 sensörlü
 Watch4\'te gerekli gibi görünüyor, ancak Freestyle Libre 3 sensörlü
 ve denediğim akıllı telefonların hiçbirinde gerekli değildi.</p>
-<p style="border: none; padding: 0cm"><b>Android</b>: Juggluco yerine
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="border: none; padding: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> <b>Android</b>: Juggluco yerine
 Android\'in sensörle bağlantı kurmasına izin verir. Kullanmayın!
 Çoğu durumda bir bağlantı kurulması daha uzun sürecektir. Bu
 seçenek, daha sonra onarılan bozuk bir Android 13 sürümü
@@ -1781,7 +1808,8 @@ gösterilmediği, ancak değerlerin de alınmadığı ve Bluetooth\'u
 kapatıp açarak tekrar çalıştırabileceğiniz anlamına gelir.
 Avrupa Libre 2 sensörünü aynı anda aynı telefonda iki
 uygulamayla bağlamaya çalıştığınızda (bu ancak o zaman
-mümkündür) siz de bu çözüme ihtiyaç duyabilirsiniz.</p>
+mümkündür) siz de bu çözüme ihtiyaç duyabilirsiniz.</p></blockquote>
+
 <p style="border: none; padding: 0cm"><i><b>Bilgi</b></i>: Sensörün
 başlangıç-bitiş zamanlarını ve son tarama-akış zamanlarını
 verir.</p>
@@ -1864,7 +1892,7 @@ gösterilecektir.</p>
 cinsinden verilmesini seçin.</p>
 <h2 class="western">NFC Sesi</h2>
 <p>Tarama sırasında titreşime ek olarak ses seçin.</p>
-<h2 class="western">Tarama uygulamayı başlatır</h2>
+<h2 class="western">Tarama uygulamayı başlatır <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>İşaretlenirse, uygulama açık olmasa bile NFC üzerinden bir
 sensörü taradığınızda uygulama başlatılır. Birden fazla
 uygulamada bu ayar varsa Android, kullanmak istediğiniz uygulamayı
@@ -1873,6 +1901,8 @@ yaramamışsa daha sonra da işe yaramayabilir. Bu durumda ön planda
 bir uygulama olmadan tarama yapamazsınız. Juggluco’da bu seçeneği
 kapatmak en azından başka bir uygulamanın bu şekilde
 etkinleştirilmesini mümkün kılacaktır.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> NFC ile taramadan önce sol menüden NFC’yi seçin.</blockquote>
+
 <p>Eğer root erişiminiz varsa, Abbott\'un Librelink uygulamasının
 NFC aktivasyonunu da devre dışı bırakabilirsiniz (Libre3 ile
 çalışmaz):</p>
@@ -1902,7 +1932,8 @@ bırakabilirsiniz:</p>
 yaparak yeniden etkinleştirebilirsiniz:</p>
 <p>pm enable com.freestylelibre.app.nl</p>
 <h2 class="western">Glikoz Bildirimi</h2>
-<p style="margin-bottom: 0cm">Daha önce &quot;<i>Android durum
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Daha önce &quot;<i>Android durum
 çubuğundaki Glikoz</i>&quot; olarak adlandırılıyordu.
 Ayarlanırsa, Bluetooth üzerinden akan glikoz değerleri bir
 bildirimde ve Android durum çubuğunda sessizce görüntülenir.
@@ -1913,20 +1944,25 @@ Arka planda çalışmaya devam eden bir uygulama, Android tarafından
 böyle bir bildirime sahip olmak zorunda bırakılır (aksi takdirde
 Android tarafından kolayca durdurulur). Juggluco bildirimi yalnızca
 &quot;<i>Sensör Bluetooth üzerinden</i>&quot; kapalı olduğunda ve
-hiçbir ayna bağlantısı olmadığında kapatır.</p>
-<p style="margin-bottom: 0cm">Bazı telefonlarda, glikoz değeri
+hiçbir ayna bağlantısı olmadığında kapatır.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Bazı telefonlarda, glikoz değeri
 yalnızca bildirim ayarlarını değiştirdikten sonra durum
 çubuğunda gösterilir. Örneğin Realme GT 5G\'de, <i>Uygulama
 Listesi</i><i> &gt; Juggluco &gt; </i><i>B</i><i>ildirimleri </i><i>Y</i><i>önet</i>\'e
 gitmeniz, <i>Glikoz Bildirimi</i>\'ne tıklamanız ve &quot;<i>Sessiz\'e
 Ayarla&quot;</i>yı kapatmanız gerekir. <i>&quot;Durum çubuğunda
-görüntüle&quot;</i> artık açık olarak gösterilecektir.</p>
-<p style="margin-bottom: 0cm">Ayrıca orta sol menüde <i>Bildir</i>\'i
+görüntüle&quot;</i> artık açık olarak gösterilecektir.</p></blockquote>
+
+
+<blockquote class="platform-note android" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><p style="margin-bottom: 0cm"><sup><small><font face="monospace">[Android]</font></small></sup> Ayrıca orta sol menüde <i>Bildir</i>\'i
 seçerek bir android bildirimi alabilirsiniz. Bu durumda bildirim, bu
 şekilde yapılandırılmışsa bazı akıllı saatlere
 gönderilecektir. Bu Garmin saatleriyle çalışır, başka bir şeyle
 çalışıp çalışmadığını bilmiyorum. Alarmlar da bildirim
-üretir.</p>
+üretir.</p></blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/tr/floatingconfig.html" onclick="location.href=this.href+\'?unit=\'+unitstr;return false;">Yüzen
 Glikoz</a></h2>
 <p>Bunu açtığınızda, ön planda hangi uygulama olursa olsun,
@@ -1934,6 +1970,8 @@ ekranda sürekli olarak mevcut glikoz değerine sahip küçük bir
 ekran bulunur. İlk kez açtığınızda, Juggluco\'ya <b>diğer
 uygulamaların üzerinde görüntüleme</b> izni vermeniz gereken bir
 uygulama listesine yönlendirileceksiniz.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Boyut, Şeffaf ve Dokunulabilir yalnızca Android’de kullanılabilir; iOS resim içinde resim kullanır.</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/tr/alarmhelp.html">Alarmlar</a></h2>
 <p>Yüksek ve Düşük Glikoz Alarmları, Sinyal Kaybı Alarmı ve
 Mevcut Veri Bildirimi’ni ayarlayın.</p>
@@ -2160,12 +2198,12 @@ gönderilir, bunlar için </span><span lang="tr-TR"><i><b>Ayır </b></i></span><
 açmanız gerekir. Bu saatler için ayrıca alarm bildirimleri almak
 için </span><span lang="tr-TR">de </span><span lang="tr-TR"><i>Ayır</i></span>
 <span lang="tr-TR">\'ı açmanız gerekir.</span></p>
-<h2 class="western">Watchdrip</h2>
+<h2 class="western">Watchdrip <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Bunu açarak,
 Juggluco glikoz değerlerini <a href="https://bigdigital.home.blog/2022/06/16/watchdrip-a-new-application-for-xdrip-watch-integration">Watchdrip+</a>\'a
 gönderebilirsiniz. Watchdrip+, glikoz değerlerini gösteren saat
 yüzlerini MiBand/Amazfit saatlerine gönderir.</p>
-<h2 class="western">GadgetBridge</h2>
+<h2 class="western">GadgetBridge <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p><a href="https://gadgetbridge.org/">GadgetBridge</a>
 MiBand/Amazfit saatlerinde hava durumu bilgilerini görüntülemeyi
 mümkün kılar. Gadgetbridge seçeneği açıkken, Juggluco, hava
@@ -2200,7 +2238,7 @@ mesafeyi görüntüleyebilir. </span>
 &gt; </span><span lang="tr-TR">Yardım</span><span lang="tr-TR"> ve
 <a href="https://www.juggluco.nl/Kerfstok">https://www.juggluco.nl/Kerfstok</a></span>
 adresine bakınız.</p>
-<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Broadcast</a></h2>
+<h2 class="western"><a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Broadcast</a> <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="line-height: 100%; margin-bottom: 0cm">Uygulamalar,
 Juggluco tarafından gönderilen glikoz yayınlarının birinden
 glikoz değerlerini alabilir ve bu glikoz değerlerini bir saate
@@ -2240,6 +2278,8 @@ olduktan sonra bir glikoz değeri talep edecektir. Veri alanları ve
 saat yüzleri ideal çözüm olacaktır, ancak Garmin tarafından
 uygulanan kısıtlamalar bunları çok az değerli hale getiriyor.</span>
 </p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Web sunucusu ve onu kullanan Garmin xDrip saat uygulamaları yalnızca Juggluco ön plandayken ve ekran açıkken çalışır.</blockquote>
+
 <p style="line-height: 100%; margin-bottom: 0cm"><span lang="tr-TR">Daha
 önce Juggluco\'daki web sunucusunu bir saat yüzüyle
 kullanabiliyordunuz</span> <span lang="tr-TR"><b>Fitbit</b></span><span lang="tr-TR">
@@ -2536,7 +2576,7 @@ eğrisi kullanacaktır. Etiket hızlı etkili bir insülin anlamına gelmiyorsa 
 <string name="healthpermission" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/healthpermission.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/healthpermission.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/healthpermission.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/healthpermission.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/healthpermission.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/healthpermission.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/healthpermission.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/healthpermission.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/healthpermission.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/healthpermission.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/healthpermission.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/healthpermission.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/healthpermission.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/healthpermission.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/healthpermission.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/healthpermission.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/healthpermission.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">
-<i>Yazma İzni</i></h1>
+<i>Yazma İzni</i> <sup><small><font face="monospace">[Android]</font></small></sup></h1>
 <p><br/>
 <br/>
 
@@ -2564,17 +2604,19 @@ kullanılabilir.</p>
 <string name="exchangehelp" >
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/exchangehelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/exchangehelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/exchangehelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/exchangehelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/exchangehelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/exchangehelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/exchangehelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/exchangehelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/exchangehelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/exchangehelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/exchangehelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/exchangehelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/exchangehelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/exchangehelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/exchangehelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/exchangehelp.html?lang=en">en</a>&emsp;&emsp;</p><h1 class="western">Veri Değişimi</h1>
-<h2 class="western">Health Connect</h2>
+<h2 class="western">Health Connect <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Dakikalık glikoz değerlerini <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.healthdata">Health
 Connect</a>\'e gönderin. Diğer uygulamalara bu glikoz değerlerine
 erişim verebilirsiniz, örneğin <a href="https://play.google.com/store/apps/details?id=com.google.android.apps.fitness">Google
 Fit</a>. Diğer uygulamalar yine Google Fit\'ten veri alabilir.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco, Health Connect yerine Apple Health kullanır.</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/tr/libreview.html">Libreview</a></h2>
 <p>Freestyle Libre 2 ve 3 glikoz değerlerini ve miktarlarını
 Libreview\'e göndermek ve Freestyle Libre 3 sensör aktivasyonu
 sırasında kullanılan hesap kimliğini almak için Libreview ile
 bağlantı kurun. Ayarları değiştirmek için dokunun.</p>
-<h2 class="western">Yamalı Libre</h2>
+<h2 class="western">Yamalı Libre <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Yamalı Libre yayınını (aslen yamalanmış Alman Librelink
 uygulaması 2.3.0 tarafından gönderilir) kullanarak Bluetooth
 glikoz veri akışını her dakika xDrip\'e gönderin. xDrip\'te
@@ -2603,7 +2645,7 @@ fazla bilgi için: Sol Menü &gt; <a href="https://www.juggluco.nl/Jugglucohelp/
 yalnızca bir uygulama dinleyebilir, bu nedenle Juggluco\'dakini
 kullanmak istiyorsanız xDrip uygulamasında &quot;<i>xDrip
 webservice</i>&quot;i kapatmanız gerekir.</p>
-<h2 class="western"><a name="eversense"></a>EverSense</h2>
+<h2 class="western"><a name="eversense"></a>EverSense <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>Bir glikoz yayını daha. Her dakika xDrip\'e bir glikoz değeri
 göndermek için kullanılabilir. xDrip\'te <i>Donanım Veri Kaynağı</i>
 olarak “<i>640G/EverSense</i>” ayarlamanız gerekir. 
@@ -2623,13 +2665,13 @@ readingNearTimeStamp(startTime, margin);<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}</p>
 <p>Yamalı Libre yayınına göre avantajı, xDrip\'in glikoz
 değerlerini kendine göre dönüştürmemesidir.</p>
-<h2 class="western">xDrip Yayını</h2>
+<h2 class="western">xDrip Yayını <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>xDrip\'te açık olan aynı yayını &quot;<i>Ayarlar &gt;
 Uygulamalar arası ayarlar &gt; Yerel olarak yayınla&quot;</i>
 seçeneğiyle gönderin. AndroidAPS gibi uygulamalar bunu dinler. Her
 5 dakikada bir yayınlanan orijinal xDrip yayınının aksine,
 Juggluco bu yayını her dakikada yayınlar.</p>
-<h2 class="western">Glucodata broadcast</h2>
+<h2 class="western">Glucodata broadcast <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p>xDrip yayınıyla aynı işlevi gören yeni bir yayın. Alınan
 glikoz değerlerini logcat\'e yazan basit bir örnek uygulamayı
 burada bulabilirsiniz: <a href="https://www.juggluco.nl/Juggluco/glucosebroadcast.html">Glucose
@@ -2641,6 +2683,8 @@ göndermek istediğiniz uygulamaları kontrol edin.</p>
 server</a></h2>
 <p>xDrip saatleri ve bazı Nightscout uygulamalarıyla kullanılabilen
 web sunucusu. Daha önce xDrip web sunucusu olarak adlandırılıyordu.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Web sunucusu yalnızca Juggluco ön plandayken ve ekran açıkken çalışır.</blockquote>
+
 <h2 class="western"><a href="https://www.juggluco.nl/Jugglucohelp/tr/NightPost.html">Karşıya
 Yükleyici</a></h2>
 <p>Nightscout sunucusuna veri yükleyin.</p>
@@ -2743,9 +2787,10 @@ sağa doğru hareket eder, böylece birkaç saat sonra artık
 görünmez olur. Bu, bilgisayar başına gitmeyi ve ekranı birkaç
 santimetre kaydırmayı gerekli kılar. “<i>Ekranı Kilitle</i>”
 açıldığında, bu dikkat dağıtma artık gerekli değildir.</p>
-<h2 class="western">Dil</h2>
+<h2 class="western">Dil <sup><small><font face="monospace">[Android]</font></small></sup></h2>
 <p style="margin-bottom: 0cm">Juggluco seçilen dilde görüntülenir.
 Herhangi bir dil kodu seçilmediğinde, sistem dili kullanılır.</p>
+<p><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco’nun dilini değiştirmek için iOS’ta uygulamaya özel dil ayarlarını kullanın.</p>
 ]]>
 </string>
 <string name="loghelp" >
@@ -2887,6 +2932,8 @@ Tamam\\\'a basmak bağlantı için QR kod görüntüleyecektir. QR kodu diğer t
 <![CDATA[
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/webpageshelp.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/webpageshelp.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/webpageshelp.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/webpageshelp.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/webpageshelp.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/webpageshelp.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/webpageshelp.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/webpageshelp.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/webpageshelp.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/webpageshelp.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/webpageshelp.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/webpageshelp.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/webpageshelp.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/webpageshelp.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/webpageshelp.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/webpageshelp.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/webpageshelp.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/webpageshelp.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/webpageshelp.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/webpageshelp.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/webpageshelp.html?lang=en">en</a>&emsp;&emsp;</p><h1>Web sayfaları</h1>
 <p>Burada Juggluco web sunucusuna dosya ve dizin yükleyebilirsiniz. Böylece Juggluco verilerini kullanan kendi html ve JavaScript dosyalarınızı veya üçüncü taraflara ait olanları kullanabilirsiniz.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Web sunucusu yalnızca Juggluco ön plandayken ve ekran açıkken çalışır.</blockquote>
+
 <p>Buraya yüklenen dosya ve dizinlere Juggluco web sunucusunda <b>additions</b>
 altından erişilebilir. “<i>mypage.html</i>” adlı bir dosya yüklediğinizde, bu dosyayı bu telefondaki web tarayıcısında
 <a href="http://127.0.0.1:17580/additions/mypage.html">http://127.0.0.1:17580/additions/mypage.html</a>
@@ -2911,9 +2958,11 @@ Bir dizine girmek için dizine dokunun.
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/activities.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/activities.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/activities.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/activities.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/activities.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/activities.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/activities.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/activities.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/activities.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/activities.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/activities.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/activities.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/activities.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/activities.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/activities.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/activities.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/activities.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/activities.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/activities.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/activities.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/activities.html?lang=en">en</a>&emsp;&emsp;</p>
 <h1>Etkinlikler</h1>
 <p>Juggluco\'nun <b>Health Connect</b> üzerinden kaydedilmiş etkinlikleri almasını sağlayın. Bu özelliği kullanmak için Samsung Health, Strava veya Garmin Connect gibi diğer uygulamaları etkinlikleri Health Connect\'e gönderecek şekilde ayarlayın.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco, Health Connect yerine Apple Health kullanır.</blockquote>
+
 <p><b>Etkinliklerden miktar oluştur</b>: Her etkinlik için belirli bir etiket altında miktar oluşturmak üzere <i>Etiketler</i> ayarlarını kullanın.</p>
 <p><b>Etiketler</b>: Health Connect\'in tanıdığı her etkinlik türü için bir Juggluco etiketi ve bu etikete kaydedilecek ölçümü seçebilirsiniz. Hiçbir şey seçmezseniz <i>Etkinlik</i> etiketi ve süre kullanılır.</p>
-<p><b>Şu tarihten itibaren getir</b>: Health Connect\'ten etkinliklerin alınmaya başlayacağı tarih ve saati belirleyin. Eski telefonlarda erişim, Juggluco\'ya Health Connect izni verilmesinden önceki en fazla 30 günlük etkinliklerle sınırlı olabilir.</p>
+<p><b>Şu tarihten itibaren getir</b>: Health Connect\'ten etkinliklerin alınmaya başlayacağı tarih ve saati belirleyin. Eski telefonlarda erişim, Juggluco\'ya Health Connect izni verilmesinden önceki en fazla 30 günlük etkinliklerle sınırlı olabilir. <sup><small><font face="monospace">[Android]</font></small></sup></p>
 <p><b>Kaydet</b>: Ayar değişikliklerini kaydedin.</p>
 <p><b>Getir</b>: Health Connect\'ten verileri hemen alın.</p>
 <p><b>Otomatik veri alma</b>: Health Connect\'ten düzenli veri almayı programlayın.</p>
@@ -2925,6 +2974,8 @@ Bir dizine girmek için dizine dokunun.
 <p><a href="https://www.juggluco.nl/Jugglucohelp/tr/index.html">index</a></p><p><a href="https://www.juggluco.nl/Jugglucohelp/ar/assignActivity.html">ar</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/az/assignActivity.html">az</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/be/assignActivity.html">be</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/de/assignActivity.html">de</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/es/assignActivity.html">es</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fa/assignActivity.html">fa</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/fr/assignActivity.html">fr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/hi/assignActivity.html">hi</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/it/assignActivity.html">it</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ja/assignActivity.html">ja</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ko/assignActivity.html">ko</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/nl/assignActivity.html">nl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pl/assignActivity.html">pl</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/pt/assignActivity.html">pt</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/ru/assignActivity.html">ru</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/sv/assignActivity.html">sv</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/tr/assignActivity.html">tr</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uk/assignActivity.html">uk</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/uz/assignActivity.html">uz</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/zh/assignActivity.html">zh</a>&emsp;&emsp;<a href="https://www.juggluco.nl/Jugglucohelp/assignActivity.html?lang=en">en</a>&emsp;&emsp;</p>
 <h1>Etkinlik miktarı oluşturma</h1>
 <p>Health Connect\'ten alınan bir etkinlikten belirli bir etiket altında nasıl miktar oluşturulacağını ayarlayın.</p>
+<blockquote class="platform-note ios" style="border-left:3px solid #58a65c; margin:0.6em 0; padding:0.2em 0 0.2em 0.8em;"><sup><small><font face="monospace">[iOS]</font></small></sup> Juggluco, Health Connect yerine Apple Health kullanır.</blockquote>
+
 <p>Ekranın başında ilgili Health Connect etkinlik türü gösterilir. Juggluco\'ya eklenecek miktar için bir etiket seçin veya <i>Yeni etiket</i> oluşturun.</p>
 <p>Bu etiket altında saklanacak etkinlik ölçümünü seçin.</p>
 <p><b>Şuna yuvarla:</b> Yuvarlama adımını belirtin: 1 yalnızca tam sayıları, 0.1 ise virgülden sonra bir basamağı gösterir.</p>
